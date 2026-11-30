@@ -1,8 +1,31 @@
 {
-  "at": "2026-11-27T09:20:12.243Z",
-  "briefingDate": "2026-11-27",
+  "at": "2026-11-30T02:34:49.325Z",
+  "briefingDate": "2026-11-30",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-30.md",
+      "subject": "彭博财经早茶：以色列联合组阁遇阻；台湾地方选举民进党大胜",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6445,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-11-30.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-11-30.png"
+    },
+    {
+      "sourceId": "glassnode-insights",
+      "path": "web/content/inbox/glassnode-insights/2026-W48.md",
+      "skipped": true
+    },
+    {
+      "sourceId": "bloomberg-weekend-tea",
+      "path": "web/content/inbox/bloomberg-weekend-tea/2026-W48.md",
+      "subject": "彭博周末茶歇: 中国稳市信号增强",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 7296,
+      "mailbox": "[Gmail]/All Mail"
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-27.md",
@@ -19,11 +42,6 @@
       "skipped": true
     },
     {
-      "sourceId": "glassnode-insights",
-      "path": "web/content/inbox/glassnode-insights/2026-W48.md",
-      "skipped": true
-    },
-    {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-24.md",
       "skipped": true
@@ -31,11 +49,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-23.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-weekend-tea",
-      "path": "web/content/inbox/bloomberg-weekend-tea/2026-W47.md",
       "skipped": true
     },
     {
@@ -62,14 +75,14 @@
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-16.md",
       "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-13.md",
-      "skipped": true
     }
   ],
   "skipped": [
+    {
+      "reason": "weekly-exists",
+      "subject": "Last chance: 30% off Glassnode Advanced ends 1 December",
+      "path": "web/content/inbox/glassnode-insights/2026-W48.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 科威特指控伊朗袭击其重要设施；欧洲央行新掌门何许人",
@@ -86,9 +99,9 @@
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-25.md"
     },
     {
-      "reason": "weekly-exists",
+      "reason": "weekly-duplicate",
       "subject": "Bitcoin fell first, stocks are following",
-      "path": "web/content/inbox/glassnode-insights/2026-W48.md"
+      "from": "\"Glassnode\" <insights@glassnode.com>"
     },
     {
       "reason": "weekly-duplicate",
@@ -106,9 +119,9 @@
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-23.md"
     },
     {
-      "reason": "weekly-exists",
+      "reason": "weekly-duplicate",
       "subject": "彭博周末茶歇: 中美俄峰会",
-      "path": "web/content/inbox/bloomberg-weekend-tea/2026-W47.md"
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>"
     },
     {
       "reason": "exists-keep",
@@ -139,16 +152,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 美财长促英伟达高层改组；美伊“非战非和”僵局难破",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-16.md"
-    },
-    {
-      "reason": "weekly-duplicate",
-      "subject": "彭博周末茶歇：黄仁勋离职 AI界迎来巨变",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶：黄仁勋被迫下台；特朗普淡化美伊协议前景",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-13.md"
     }
   ]
 }
