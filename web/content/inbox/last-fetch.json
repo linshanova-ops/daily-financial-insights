@@ -1,17 +1,12 @@
 {
-  "at": "2026-11-30T02:34:49.325Z",
+  "at": "2026-11-30T09:18:30.713Z",
   "briefingDate": "2026-11-30",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-30.md",
-      "subject": "彭博财经早茶：以色列联合组阁遇阻；台湾地方选举民进党大胜",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6445,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-11-30.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-11-30.png"
+      "skipped": true
     },
     {
       "sourceId": "glassnode-insights",
@@ -21,10 +16,7 @@
     {
       "sourceId": "bloomberg-weekend-tea",
       "path": "web/content/inbox/bloomberg-weekend-tea/2026-W48.md",
-      "subject": "彭博周末茶歇: 中国稳市信号增强",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 7296,
-      "mailbox": "[Gmail]/All Mail"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -79,9 +71,19 @@
   ],
   "skipped": [
     {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶：以色列联合组阁遇阻；台湾地方选举民进党大胜",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-30.md"
+    },
+    {
       "reason": "weekly-exists",
       "subject": "Last chance: 30% off Glassnode Advanced ends 1 December",
       "path": "web/content/inbox/glassnode-insights/2026-W48.md"
+    },
+    {
+      "reason": "weekly-exists",
+      "subject": "彭博周末茶歇: 中国稳市信号增强",
+      "path": "web/content/inbox/bloomberg-weekend-tea/2026-W48.md"
     },
     {
       "reason": "exists-keep",
