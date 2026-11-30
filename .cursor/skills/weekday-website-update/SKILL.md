@@ -153,34 +153,9 @@ SCAN_LINKS_SKIP_FETCH=1 npm run verify-briefing
 
 Commit md + JSON together. PR `[skip netlify] content: publish YYYY-MM-DD daily briefing` — mark **ready**, not draft.
 
-Wait for **Briefing accuracy gate**. When green: merge to `main` (`gh pr merge` or `git checkout main && git merge && git push origin main` if `gh` is 403). Push to `main` fires Pages; if `latest.json` on Pages is still yesterday, dispatch **Deploy syravocado to GitHub Pages**. Confirm live `…/data/latest.json` `date` is `$TODAY`, then write the daily post below and stop.
+Wait for **Briefing accuracy gate**. When green: merge to `main` (`gh pr merge` or `git checkout main && git merge && git push origin main` if `gh` is 403). Push to `main` fires Pages; if `latest.json` on Pages is still yesterday, dispatch **Deploy syravocado to GitHub Pages**. Confirm live `…/data/latest.json` `date` is `$TODAY`, then stop.
 
-## Daily post (not on the website)
-
-After the live check, write the daily post from `$TODAY`'s published briefing in exactly this shape (same lines, same blank lines; only the `<…>` parts change):
-
-```text
-🥑牛油果日报｜<事实A>与<事实B>
-读世界，也读自己｜每天少一点噪音，多一点「原来如此」
-
-📚 <summary>
-
-读完先别急着行动。
-🗣️先回到身体：肩膀有没有抬起，呼吸有没有变浅。紧张常常先出现在这里，念头还没来得及解释。
-🧠再看念头：你是想再刷一条，还是想把页面关掉。这是在找确定感，还是信息已经够了。
-
-市场每天都在变，但你的反应模式，往往不变。看见它，就是改变的开始✨
-
-—— Avocadough🥑
-
-P.S. 本内容仅为公开信息整理，不构成任何投资建议或专业意见。
-```
-
-- Title: the day's two core facts as short noun phrases, plain and declarative, at most 15 Chinese characters (🥑 and ｜ not counted). No question, exclamation, suspense or invented claim. Example: “🥑牛油果日报｜英伟达换帅与油价上行”.
-- `<summary>` is 200–300 Chinese characters (punctuation, digits and Latin letters do not count). Carry one or two ideas, not a stack of numbers. Keep a figure only when it carries the idea. Stay neutral: no 驱动, nothing readable as investment advice. Use only facts and numbers already on the page; add no new claim, number, or source.
-- The three lines after `<summary>`, the closing line, and —— Avocadough🥑 stay verbatim. No hashtags. No site-promotion sentence.
-- Last line, verbatim: P.S. 本内容仅为公开信息整理，不构成任何投资建议或专业意见。
-- Do not put it in the briefing YAML or anywhere on the site. Do not save it anywhere (no store file, no repo file); put the post only in the run's final reply.
+Do not write or send a social post.
 
 ## Theme card
 
