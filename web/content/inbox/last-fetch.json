@@ -1,8 +1,18 @@
 {
-  "at": "2026-11-30T09:18:30.713Z",
-  "briefingDate": "2026-11-30",
+  "at": "2026-12-01T01:04:40.600Z",
+  "briefingDate": "2026-12-01",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-01.md",
+      "subject": "彭博财经早茶: 英伟达加强合规；中国限制腿式机器人出口",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6899,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-01.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-01.png"
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-30.md",
@@ -61,11 +71,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-17.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-16.md",
       "skipped": true
     }
   ],
@@ -149,11 +154,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶：华府封堵芯片管制漏洞；特朗普力挺黄仁勋",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-17.md"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶: 美财长促英伟达高层改组；美伊“非战非和”僵局难破",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-16.md"
     }
   ]
 }
