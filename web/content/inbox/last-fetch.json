@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-01T01:04:40.600Z",
+  "at": "2026-12-01T01:32:56.592Z",
   "briefingDate": "2026-12-01",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-01.md",
-      "subject": "彭博财经早茶: 英伟达加强合规；中国限制腿式机器人出口",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6899,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-01.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-01.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 英伟达加强合规；中国限制腿式机器人出口",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-01.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶：以色列联合组阁遇阻；台湾地方选举民进党大胜",
