@@ -133,11 +133,12 @@ async function rowFromYahoo({
 }
 
 async function fetchTreasuryRows() {
-  const year = new Date().getUTCFullYear();
-  const url = `https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/${year}/all?type=daily_treasury_yield_curve&field_tdr_date_value=${year}&page&_format=csv`;
+  // The all-year CSV 404s after the Treasury site move. Current-month file is newest row only on the 1st.
+  const url =
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv";
   const text = await fetchText(url);
   const lines = text.trim().split(/\r?\n/).filter(Boolean);
-  if (lines.length < 3) throw new Error("Treasury CSV too short");
+  if (lines.length < 2) throw new Error("Treasury CSV too short");
   const header = lines[0].split(",").map((h) => h.replace(/"/g, "").trim());
   const idx = (name) => header.indexOf(name);
   const cols = {
@@ -160,10 +161,16 @@ async function fetchTreasuryRows() {
       y30: Number(cells[cols.y30]),
     };
   };
-  const latest = parseRow(lines[1]);
-  const prev = parseRow(lines[2]);
+  const parsed = lines
+    .slice(1)
+    .map(parseRow)
+    .filter((r) => r.date)
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  const latest = parsed[0];
+  const prev = parsed[1] || null;
+  if (!latest) throw new Error("Treasury CSV has no dated row");
   const mk = (id, asset, key) => {
-    const change = formatBpChange(prev[key], latest[key]);
+    const change = prev ? formatBpChange(prev[key], latest[key]) : null;
     return {
       id,
       asset,
@@ -173,7 +180,7 @@ async function fetchTreasuryRows() {
       asOfDate: latest.date,
       source: {
         label: "U.S. Treasury",
-        href: `https://home.treasury.gov/resource-center/data-chart-center/interest-rates/textview?type=daily_treasury_yield_curve&field_tdr_date_value=${year}`,
+        href: url,
       },
     };
   };
