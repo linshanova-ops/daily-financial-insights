@@ -1,15 +1,22 @@
 {
-  "at": "2026-12-01T17:57:38.188Z",
+  "at": "2026-12-02T01:02:11.055Z",
   "briefingDate": "2026-12-02",
   "ok": true,
   "saved": [
     {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-02.md",
+      "subject": "彭博财经早茶: 黄仁勋听证会；北京提示机构勿大举卖股",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6562,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-02.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-02.png"
+    },
+    {
       "sourceId": "glassnode-insights",
       "path": "web/content/inbox/glassnode-insights/2026-W49.md",
-      "subject": "Bitcoin is back at support, and capitulation signals are piling up",
-      "from": "\"Glassnode\" <insights@glassnode.com>",
-      "chars": 2633,
-      "mailbox": "[Gmail]/All Mail"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -65,14 +72,14 @@
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-18.md",
       "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-17.md",
-      "skipped": true
     }
   ],
   "skipped": [
+    {
+      "reason": "weekly-exists",
+      "subject": "Bitcoin is back at support, and capitulation signals are piling up",
+      "path": "web/content/inbox/glassnode-insights/2026-W49.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 英伟达加强合规；中国限制腿式机器人出口",
@@ -152,11 +159,6 @@
       "reason": "weekly-duplicate",
       "subject": "Capitulation Underway",
       "from": "\"Glassnode\" <insights@glassnode.com>"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶：华府封堵芯片管制漏洞；特朗普力挺黄仁勋",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-17.md"
     }
   ]
 }
