@@ -14,7 +14,17 @@ const EARLY_ZH = "早期测试期，摘要从略。";
  */
 const SOURCE_EN = [
   ["彭博 Markets Daily China / 财经早茶", "Bloomberg Markets Daily China"],
+  ["彭博财经早茶 Dec 2", "Bloomberg Markets Daily China Dec 2"],
   ["彭博财经早茶", "Bloomberg Markets Daily China"],
+  ["华尔街见闻 12月2日早餐", "Wallstreetcn Dec 2 breakfast"],
+  ["美国财政部 12月1日", "US Treasury Dec 1"],
+  ["欧盟统计局 12月1日", "Eurostat Dec 1"],
+  ["第一财经 12月1日逆回购", "Yicai Dec 1 reverse repo"],
+  ["中国金融信息网 12月1日", "China Financial Information Network Dec 1"],
+  ["律动 12月1日", "BlockBeats Dec 1"],
+  ["CNBC 12月1日原油", "CNBC Dec 1 oil"],
+  ["CNBC 12月1日职位", "CNBC Dec 1 job openings"],
+  ["CICC 11月1日", "CICC Nov 1"],
   ["华尔街见闻 12月1日早餐", "Wallstreetcn Dec 1 breakfast"],
   ["华尔街见闻 11月30日美股", "Wallstreetcn Nov 30 US stocks"],
   ["华尔街见闻 11月30日铜", "Wallstreetcn Nov 30 copper"],
