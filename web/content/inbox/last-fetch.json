@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-02T01:02:11.055Z",
+  "at": "2026-12-02T01:21:09.291Z",
   "briefingDate": "2026-12-02",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-02.md",
-      "subject": "彭博财经早茶: 黄仁勋听证会；北京提示机构勿大举卖股",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6562,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-02.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-02.png"
+      "skipped": true
     },
     {
       "sourceId": "glassnode-insights",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 黄仁勋听证会；北京提示机构勿大举卖股",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-02.md"
+    },
     {
       "reason": "weekly-exists",
       "subject": "Bitcoin is back at support, and capitulation signals are piling up",
