@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-02T23:18:49.963Z",
+  "at": "2026-12-03T01:09:50.332Z",
   "briefingDate": "2026-12-03",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-03.md",
-      "subject": "彭博财经早茶: 日美财长或讨论汇率问题；黄仁勋参院作证前夕现身GTC",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6506,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-03.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-03.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -72,14 +67,14 @@
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-19.md",
       "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-18.md",
-      "skipped": true
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 日美财长或讨论汇率问题；黄仁勋参院作证前夕现身GTC",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-03.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 黄仁勋听证会；北京提示机构勿大举卖股",
@@ -159,16 +154,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶：美联储加息共识增强；腾讯AI支出挤压盈利",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-19.md"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶：英伟达终迎财报利好；字节芯片贷款或被搁置",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-18.md"
-    },
-    {
-      "reason": "weekly-duplicate",
-      "subject": "Capitulation Underway",
-      "from": "\"Glassnode\" <insights@glassnode.com>"
     }
   ]
 }
