@@ -13,6 +13,16 @@ const EARLY_ZH = "早期测试期，摘要从略。";
  * ponytail: static pairs, add a row when a new Chinese chip shows on the English page.
  */
 const SOURCE_EN = [
+  ["华尔街见闻 12月4日早餐", "Wallstreetcn Dec 4 breakfast"],
+  ["华尔街见闻 12月3日加密", "Wallstreetcn Dec 3 crypto"],
+  ["华尔街见闻 12月3日ISM", "Wallstreetcn Dec 3 ISM"],
+  ["第一财经 12月3日逆回购", "Yicai Dec 3 reverse repo"],
+  ["财新 12月3日潘功胜", "Caixin Dec 3 Pan"],
+  ["律动 12月3日ETF", "BlockBeats Dec 3 ETFs"],
+  ["CNBC 12月3日原油", "CNBC Dec 3 oil"],
+  ["美国财政部 12月3日", "US Treasury Dec 3"],
+  ["新华社 12月4日原油", "Xinhua Dec 4 oil"],
+  ["CICC 11月26日", "CICC Nov 26"],
   ["彭博 Markets Daily China / 财经早茶", "Bloomberg Markets Daily China"],
   ["彭博财经早茶 Dec 3", "Bloomberg Markets Daily China Dec 3"],
   ["彭博财经早茶 Dec 2", "Bloomberg Markets Daily China Dec 2"],
