@@ -1,8 +1,18 @@
 {
-  "at": "2026-12-03T01:27:32.228Z",
-  "briefingDate": "2026-12-03",
+  "at": "2026-12-04T01:17:23.184Z",
+  "briefingDate": "2026-12-04",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-04.md",
+      "subject": "彭博财经早茶: 黄仁勋听证会；DeepSeek或限开源模型发布",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6271,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-04.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-04.png"
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-03.md",
@@ -61,11 +71,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-20.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-19.md",
       "skipped": true
     }
   ],
@@ -149,11 +154,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶：Anthropic首秀表现稳健；阿里巴巴寄望自研芯片",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-20.md"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶：美联储加息共识增强；腾讯AI支出挤压盈利",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-19.md"
     }
   ]
 }
