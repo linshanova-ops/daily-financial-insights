@@ -23,6 +23,7 @@ const SOURCE_EN = [
   ["美国财政部 12月3日", "US Treasury Dec 3"],
   ["新华社 12月4日原油", "Xinhua Dec 4 oil"],
   ["CICC 11月26日", "CICC Nov 26"],
+  ["彭博财经早茶 Dec 4", "Bloomberg morning brief Dec 4"],
   ["彭博 Markets Daily China / 财经早茶", "Bloomberg Markets Daily China"],
   ["彭博财经早茶 Dec 3", "Bloomberg Markets Daily China Dec 3"],
   ["彭博财经早茶 Dec 2", "Bloomberg Markets Daily China Dec 2"],

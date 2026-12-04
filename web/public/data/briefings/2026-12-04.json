@@ -17,10 +17,6 @@
     "en": "US stocks were mixed, with the Nasdaq higher and the Dow ending a seven-day rise. Crude prices fell, and bitcoin fell after warnings that artificial intelligence could threaten current cryptography.",
     "zh": "美股涨跌不一，纳斯达克上涨，道指结束七连涨。原油下跌。人工智能可能威胁现行密码体系的警告出来之后，比特币下跌。"
   },
-  "singleSource": {
-    "en": "Markets Daily China for 4 December was not in the capture, so Markets at a glance is left empty.",
-    "zh": "12月4日的财经早茶没有进入本次抓取，所以市场一览留空。"
-  },
   "keySources": [
     {
       "label": "CNBC live blog",
@@ -159,6 +155,25 @@
       }
     }
   ],
+  "figures": [
+    {
+      "id": "bloomberg-chart-of-day",
+      "title": {
+        "en": "US initial jobless claims are the lowest since the 1960s, and the four-week average is at a multi-decade low",
+        "zh": "美国首次申领失业救济人数降至1960年代以来最低，四周移动平均值也在数十年低位"
+      },
+      "kind": "insight",
+      "imageSrc": "/inbox-charts/bloomberg-2026-12-04.png",
+      "analysis": {
+        "en": "The orange line is weekly initial claims and the black line is the four-week average. Both have been falling through 2026, and the orange line ends at the 27 November point, on the 180,000 gridline. The chart marks that low as the weakest since the 1960s, with the average at a multi-decade low of its own.",
+        "zh": "橙线是每周首次申领人数，黑线是四周移动平均值。两条线在2026年一路下行，橙线的终点落在11月27日、贴着18万的刻度。图上把这个低点标成1960年代以来最弱的读数，平均值自己也在数十年低位。"
+      },
+      "source": {
+        "label": "彭博财经早茶 Dec 4",
+        "href": "https://www.bloomberg.com/asia"
+      }
+    }
+  ],
   "summary": [
     {
       "text": {
@@ -286,8 +301,8 @@
     {
       "id": "oil",
       "title": {
-        "en": "Crude fell as US supply outweighed Gulf tanker attacks",
-        "zh": "美国供应盖过海湾袭击，原油下跌"
+        "en": "Crude stopped a two-day rise as year-end cutting outweighed the conflict",
+        "zh": "年末减仓盖过冲突升级，原油止步两连涨"
       },
       "grade": "STRONG",
       "assets": [
@@ -298,8 +313,8 @@
       ],
       "status": "continuing",
       "fact": {
-        "en": "Brent crude futures fell 2.5% to close at 92.94 dollars a barrel, and West Texas Intermediate crude fell 3% to settle at 84.36 dollars, CNBC reported. Xinhua reported the same two settles. US crude stocks rose and domestic output set a record, CNBC reported, citing the EIA, while attacks on tankers in the Gulf continued.",
-        "zh": "CNBC：布伦特原油期货收盘下跌2.5%至每桶92.94美元，西得克萨斯中质原油结算下跌3%至84.36美元。新华社报道了同一组结算价。CNBC引述美国能源信息署：美国原油库存上升，国内产量创纪录，同时海湾油轮袭击仍在继续。"
+        "en": "Brent crude futures fell 2.5% to close at 92.94 dollars a barrel, and West Texas Intermediate crude fell 3% to settle at 84.36 dollars, CNBC reported. Xinhua reported the same two settles. That ended a two-day rise.",
+        "zh": "CNBC：布伦特原油期货收盘下跌2.5%至每桶92.94美元，西得克萨斯中质原油结算下跌3%至84.36美元。新华社报道了同一组结算价。这结束了连涨两天。"
       },
       "factSources": [
         {
@@ -312,8 +327,8 @@
         }
       ],
       "mechanism": {
-        "en": "A larger US stockpile and record output outweighed another day of tanker attacks, so both crude benchmarks settled lower. Mizuho (3 December): the inventory build and the record production fit a forecast supply surplus, and that surplus is what weighed on the session. Brent and WTI both closed down.",
-        "zh": "美国库存更大、产量创纪录，盖过了又一天的油轮袭击，所以两个原油基准都结算下跌。瑞穗（12月3日）：库存增加和创纪录的产量符合供应过剩的预测，压住了这一天的价格。布伦特和WTI都收跌。"
+        "en": "Crude stopped a two-day rise because year-end position cutting outweighed a sharper US-Iran conflict. 财经早茶 (4 December): traders were cutting positions into year-end, and that cut mattered more for the session than the conflict. Brent and WTI both settled lower.",
+        "zh": "原油止步两连涨，因为年末减仓盖过了美伊冲突升级。财经早茶（12月4日）：交易员在年末减仓，这次减仓对当天的影响大于冲突。布伦特和WTI都结算下跌。"
       }
     },
     {
@@ -410,13 +425,293 @@
         "en": "The central bank is adding three-month cash while services are still expanding, and mainland equities did not rally on the announcement. PBOC (3 December): Pan said AI can raise investment and inflation in the near term, even where it may lower inflation later, so the policy problem is both. The cash addition is the liquidity effect of this operation.",
         "zh": "央行在服务业仍扩张的时候投放三个月资金，内地股市没有因为这个公告上涨。中国人民银行（12月3日）：潘功胜说人工智能短期内可能推高投资和通胀，之后也可能降低通胀，所以政策要同时看两边。这次投放影响的是流动性。"
       }
+    },
+    {
+      "id": "lme-copper",
+      "title": {
+        "en": "London copper extended its rebound after last month's drop",
+        "zh": "伦敦期铜在上月大跌之后延续反弹"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Copper",
+          "zh": "铜"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "London copper extended the rebound that followed last month's large drop, 财经早茶 reported. Gold jumped in the same session as investors left crypto for the metal.",
+        "zh": "财经早茶：伦敦期铜延续了上月大跌之后的反弹。同一天黄金跃升，投资者离开加密货币、转向这种金属。"
+      },
+      "factSources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "The rebound is still in place after last month's drop, so the copper move did not stop on Thursday. 财经早茶 (4 December): London copper extended that rebound, and gold jumped beside it as crypto money moved across. Copper is the metal that rebound is in.",
+        "zh": "上月大跌之后的反弹还在，所以铜的这波上涨在周四没有停。财经早茶（12月4日）：伦敦期铜延续了这波反弹，黄金也在旁边跃升，加密货币的资金转了过去。铜是这波反弹所在的金属。"
+      }
+    },
+    {
+      "id": "us-ai-rebound",
+      "title": {
+        "en": "The stall in the AI rebound did not last the session",
+        "zh": "AI反弹的停顿没有撑过这一天"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "US stocks",
+          "zh": "美股"
+        }
+      ],
+      "status": "retired",
+      "fact": {
+        "en": "Tech shares rebounded after Jensen Huang's Senate testimony, traders started buying dips again, and the S&P 500 was roughly unchanged, 财经早茶 reported.",
+        "zh": "财经早茶：黄仁勋在参议院作证之后科技股反弹，交易员重新逢低买入，标普500指数基本持平。"
+      },
+      "factSources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "The stall in the AI rebound did not last through Thursday. 财经早茶 (4 December): traders started buying the dip again after the testimony. US stocks are where that buying showed up.",
+        "zh": "AI反弹的停顿没有撑过周四。财经早茶（12月4日）：作证之后，交易员重新开始逢低买入。美股是这次买盘出现的地方。"
+      }
     }
   ],
+  "marketOverview": {
+    "items": [
+      {
+        "label": {
+          "en": "US stocks",
+          "zh": "美国股市"
+        },
+        "text": {
+          "en": "The S&P 500 was roughly flat. Tech shares rebounded after Huang's testimony, and traders started buying dips again.",
+          "zh": "标普500指数基本持平。黄仁勋作证之后科技股反弹，交易员重新逢低买入。"
+        }
+      },
+      {
+        "label": {
+          "en": "China ADRs",
+          "zh": "中概股"
+        },
+        "text": {
+          "en": "The Golden Dragon China Index fell. Yum China and Tencent Music were the biggest drags.",
+          "zh": "金龙中国指数下跌。百胜中国和腾讯音乐对指数拖累最大。"
+        }
+      },
+      {
+        "label": {
+          "en": "US Treasuries",
+          "zh": "美国债市"
+        },
+        "text": {
+          "en": "The Treasury rally reversed, and the tech rebound lifted risk appetite.",
+          "zh": "国债涨势逆转，科技股反弹提振了风险偏好。"
+        }
+      },
+      {
+        "label": {
+          "en": "FX",
+          "zh": "外汇市场"
+        },
+        "text": {
+          "en": "The Bloomberg dollar index made another 20-month high as the crypto selloff fed demand for a haven. The yen held its gain after the ministers' video call.",
+          "zh": "彭博美元指数再创20个月新高，加密货币抛售带来避险需求。日美财长视频讨论汇率之后，日元维持涨幅。"
+        }
+      },
+      {
+        "label": {
+          "en": "Europe",
+          "zh": "欧洲股债"
+        },
+        "text": {
+          "en": "German government bond gains narrowed as risk appetite returned. European stocks posted their longest winning run since August.",
+          "zh": "风险偏好回升，德国国债涨幅收窄。欧洲股市创下8月以来最长连涨。"
+        }
+      },
+      {
+        "label": {
+          "en": "Energy",
+          "zh": "能源"
+        },
+        "text": {
+          "en": "Oil stopped a two-day rise. Year-end position cutting outweighed a sharper US-Iran conflict.",
+          "zh": "油价止步两连涨。年末减仓盖过了美伊冲突升级。"
+        }
+      },
+      {
+        "label": {
+          "en": "Metals",
+          "zh": "金属"
+        },
+        "text": {
+          "en": "London copper extended its rebound after last month's drop. Gold jumped as the crypto selloff sent investors into the metal.",
+          "zh": "伦敦期铜在上月大跌之后延续反弹。加密货币暴跌，资金涌向黄金，金价跃升。"
+        }
+      }
+    ],
+    "source": {
+      "label": "彭博 Markets Daily China / 财经早茶",
+      "href": "https://www.bloomberg.com/asia"
+    }
+  },
   "globalRegime": {
-    "en": "US stocks were mixed, with cybersecurity and chip shares higher and the Dow lower. Crude settled down after a US inventory build. Bitcoin fell after cryptography warnings, and Treasury yields barely moved.",
-    "zh": "美股涨跌不一，网络安全和芯片股更高，道指更低。美国库存增加之后原油结算下跌。密码体系警告之后比特币下跌，美国国债收益率几乎没动。"
+    "en": "The S&P 500 was roughly flat and tech shares rebounded after the Senate hearing. Crude stopped a two-day rise. Bitcoin fell to a two-year low, and initial jobless claims are the lowest since the 1960s.",
+    "zh": "标普500基本持平，参议院听证之后科技股反弹。原油止步两连涨。比特币跌至两年低位，首次申领失业救济人数是1960年代以来最低。"
   },
   "globalChanged": [
+    {
+      "text": {
+        "en": "Jensen Huang was pressed hard in the Senate, and the flow of Nvidia chips into China was the focus. Lawmakers signaled the inquiry continues. Senate Democratic leader Schumer said Thursday's hearing was only the start, 财经早茶 reported.",
+        "zh": "财经早茶：黄仁勋在参议院听证会上遭严厉质询，英伟达芯片流入中国成为焦点。议员们暗示调查还会继续。参议院民主党领袖舒默说，周四的听证会只是开始。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Huang said the affair with Alice Huang lasted until around early 2026, and that he does not know whether Trump and other senior officials invested in Nvidia, 财经早茶 reported.",
+        "zh": "财经早茶：黄仁勋表示，与Alice Huang的婚外情持续到2026年初左右，他不知道特朗普和其他高官是否投资过英伟达。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Trump defended Huang and said the inquiry should end if Congress finds nothing. CBS reported that Commerce Secretary Lutnick and his deputy blocked the Nvidia chip-smuggling inquiry, 财经早茶 reported.",
+        "zh": "财经早茶：特朗普为黄仁勋辩护，称国会若未查出问题就应结束调查。据CBS报道，商务部长卢特尼克及其副手阻挠了英伟达芯片走私调查。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Nvidia reportedly granted a one-time stock award to some staff after the share drop, to keep people from leaving, 财经早茶 reported.",
+        "zh": "财经早茶：英伟达据悉在股价下跌后向部分员工发放一次性股票奖励，以防人才流失。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Worry that AI and quantum computing can break current cryptography sent bitcoin to a two-year low, near 50 thousand dollars, and a fear gauge rose to the highest since the FTX collapse, 财经早茶 reported.",
+        "zh": "财经早茶：人工智能和量子计算对加密技术安全性的威胁，把比特币打到两年低位，逼近5万美元，一项恐慌指标升至FTX崩盘以来最高。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Anthropic and Apple answered a US call to reform cryptography against AI risk, 财经早茶 reported.",
+        "zh": "财经早茶：Anthropic和苹果响应美国的呼吁，支持改革加密技术以应对人工智能风险。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Before the employment report, Trump said Fed Chair Warsh called and welcomed a large rise in jobs and new factories, 财经早茶 reported.",
+        "zh": "财经早茶：就业报告公布前，特朗普称接到美联储主席沃什来电，后者对就业岗位大幅增加以及新的制造业工厂表示赞赏。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "ISM said November services expanded at the fastest pace in nine months. Initial jobless claims fell to the lowest since 1969, which points to a firm labor market, 财经早茶 reported.",
+        "zh": "财经早茶：供应管理学会称，美国11月服务业扩张速度是九个月来最快。上周首次申领失业救济人数降至1969年以来最低，劳动力市场显得稳健。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Japanese and US finance ministers discussed the exchange rate and agreed to keep coordinating. Japan said Bessent did not criticize Japan on fiscal policy, 财经早茶 reported.",
+        "zh": "财经早茶：日本和美国财长讨论了汇率，并同意继续密切协调。日方称，贝森特没有在财政问题上批评日本。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Trump signed a bill that overhauls permits for US infrastructure and speeds energy projects, 财经早茶 reported.",
+        "zh": "财经早茶：特朗普签署一项全面改革美国基础设施项目审批程序的法案，能源项目审批会加快。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Cloud firm Nscale reportedly pushed its listing to next year, and financing for AI data centers is under more pressure, 财经早茶 reported.",
+        "zh": "财经早茶：云服务商Nscale据悉把上市推迟到明年，人工智能数据中心的融资压力加重。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Trump denied reports that he is looking for a replacement for Defense Secretary Hegseth, 财经早茶 reported.",
+        "zh": "财经早茶：特朗普否认正在物色人选接替国防部长海格塞斯。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
     {
       "text": {
         "en": "US companies announced 75,321 job cuts in November, up 5.6% from a year earlier and the highest November since 2022, 华尔街见闻 reported. The economy was the top reason, and artificial intelligence was next.",
@@ -440,30 +735,6 @@
           "href": "https://wallstreetcn.com/articles/3787325"
         }
       ]
-    },
-    {
-      "text": {
-        "en": "Jensen Huang told the Senate Banking Committee he does not know the details of the SEC inquiry and denied that the White House promised to shield Nvidia, 华尔街见闻 reported.",
-        "zh": "华尔街见闻：黄仁勋告诉参议院银行委员会，他不知道SEC调查的细节，并否认白宫承诺保护英伟达。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月4日早餐",
-          "href": "https://wallstreetcn.com/articles/3787325"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Eight technology companies jointly pushed a move to post-quantum cryptography after the NSA and CISA warned that new AI findings could threaten current cryptography, 华尔街见闻 reported.",
-        "zh": "华尔街见闻：美国国家安全局和基础设施安全机构警告人工智能的新发现可能威胁现有加密体系之后，八家科技公司联署推动后量子密码迁移。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月3日加密",
-          "href": "https://wallstreetcn.com/articles/3787263"
-        }
-      ]
     }
   ],
   "globalImplies": [
@@ -475,8 +746,8 @@
     },
     {
       "text": {
-        "en": "If US inventories keep rising while tanker attacks continue, crude can stay below the 3 December settle.",
-        "zh": "若美国库存继续上升、油轮袭击仍在继续，原油可以留在12月3日结算价下方。"
+        "en": "If year-end position cutting keeps outweighing the US-Iran conflict, crude can stay below Thursday's settle.",
+        "zh": "若年末减仓继续盖过美伊冲突，原油可以留在周四结算价下方。"
       }
     },
     {
@@ -495,6 +766,90 @@
     "zh": "央行将于12月4日投放8000亿元、91天资金。RatingDog服务业PMI升至51.4。华尔街见闻报道，周四内地股市仍然收跌。"
   },
   "chinaChanged": [
+    {
+      "text": {
+        "en": "DeepSeek said it may stop open-sourcing every model because of cyberattack risk, and it set up three layers of controls for systemic AI risk, 财经早茶 reported.",
+        "zh": "财经早茶：DeepSeek表示，出于网络攻击等安全风险，未来可能不再把所有模型开源，并建立了三层防控机制应对人工智能的系统性风险。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "MiniMax released a new AI model built to use domestic chip capacity, 财经早茶 reported.",
+        "zh": "财经早茶：MiniMax推出新一代人工智能模型，优化架构以使用国产芯片算力。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "ByteDance's data-center financing in Brazil reportedly stalled after the new US chip-export rules. Some banks that had approved loans internally have paused the commitments, 财经早茶 reported.",
+        "zh": "财经早茶：受美国芯片出口管制新规影响，字节跳动在巴西的数据中心融资据悉遇阻。一些此前已在内部批准贷款的银行，暂缓作出贷款承诺。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "US lawmakers from both parties agreed on a bill to ban the import, manufacture, and sale of cars and software tied to China, 财经早茶 reported.",
+        "zh": "财经早茶：美国两党议员就一项立法达成协议，拟禁止进口、制造和销售与中国有关的汽车及软硬件。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Shanghai is pushing intellectual-property work focused on chips, innovative drugs, and AI patents, 财经早茶 reported.",
+        "zh": "财经早茶：上海市推进知识产权发展，将聚焦芯片、创新药和人工智能专利布局。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Hong Kong Exchanges asked the market about longer stock-trading hours, including a morning session and an evening session, 财经早茶 reported.",
+        "zh": "财经早茶：香港交易所就延长股票交易时间征询意见，考虑增设早间和晚间交易时段。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "BNP Paribas said a 10 basis point cut is possible after next year's second quarter, and Chinese bond yields are still seen lower, 财经早茶 reported.",
+        "zh": "财经早茶：法国巴黎银行称，中国明年二季度后可能降息10个基点，债券收益率料仍下行。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
     {
       "text": {
         "en": "The PBOC will conduct 800 billion yuan of 91-day outright reverse repos on 4 December, maturing on 5 March 2027, Yicai reported.",
@@ -528,18 +883,6 @@
         {
           "label": "财新 12月3日潘功胜",
           "href": "https://finance.caixin.com/2026-12-03/102511263.html"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Hong Kong Exchanges proposed a morning session from 06:00 to 09:00 and an evening session from 18:00 to 01:00 the next day, 华尔街见闻 reported. The two ideas can be taken separately.",
-        "zh": "华尔街见闻：港交所提议增设早间时段6:00至9:00，以及晚间时段18:00至次日1:00。两个方案可以分开推进。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月4日早餐",
-          "href": "https://wallstreetcn.com/articles/3787325"
         }
       ]
     }
@@ -589,19 +932,124 @@
         }
       },
       {
+        "id": "rbi-2026-12-04",
+        "date": "2026-12-04",
+        "timeBeijing": "12:30",
+        "region": "Other",
+        "category": "central-bank",
+        "event": {
+          "en": "The Reserve Bank of India announces its rate decision",
+          "zh": "印度央行公布利率决定"
+        },
+        "source": {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "taiwan-fx-reserves-2026-12-04",
+        "date": "2026-12-04",
+        "timeBeijing": "16:20",
+        "region": "Other",
+        "category": "data",
+        "event": {
+          "en": "Taiwan publishes November foreign-exchange reserves",
+          "zh": "台湾公布11月外汇储备"
+        },
+        "source": {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "ecb-vujcic-2026-12-04",
+        "date": "2026-12-04",
+        "timeBeijing": "16:20",
+        "region": "EU",
+        "category": "central-bank",
+        "event": {
+          "en": "ECB policymaker Vujcic speaks",
+          "zh": "欧洲央行委员Vujcic讲话"
+        },
+        "source": {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "eurozone-retail-2026-12-04",
+        "date": "2026-12-04",
+        "timeBeijing": "18:00",
+        "region": "EU",
+        "category": "data",
+        "event": {
+          "en": "The eurozone publishes October retail sales",
+          "zh": "欧元区公布10月零售销售"
+        },
+        "source": {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "ecb-lane-2026-12-04",
+        "date": "2026-12-04",
+        "timeBeijing": "21:00",
+        "region": "EU",
+        "category": "central-bank",
+        "event": {
+          "en": "ECB chief economist Lane speaks",
+          "zh": "欧洲央行首席经济学家Lane讲话"
+        },
+        "source": {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
         "id": "nfp-2026-12-04",
         "date": "2026-12-04",
         "timeBeijing": "21:30",
         "region": "US",
         "category": "data",
         "event": {
-          "en": "The United States publishes the November employment report",
-          "zh": "美国公布11月就业报告"
+          "en": "The United States publishes the November employment report and the unemployment rate",
+          "zh": "美国公布11月就业报告和失业率"
         },
         "themeId": "fed-hike",
         "source": {
-          "label": "华尔街见闻 12月4日早餐",
-          "href": "https://wallstreetcn.com/articles/3787325"
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "canada-unemployment-2026-12-04",
+        "date": "2026-12-04",
+        "timeBeijing": "21:30",
+        "region": "Other",
+        "category": "data",
+        "event": {
+          "en": "Canada publishes the November unemployment rate",
+          "zh": "加拿大公布11月失业率"
+        },
+        "source": {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "michigan-2026-12-04",
+        "date": "2026-12-04",
+        "timeBeijing": "23:00",
+        "region": "US",
+        "category": "data",
+        "event": {
+          "en": "The University of Michigan publishes its preliminary December consumer sentiment index",
+          "zh": "密歇根大学公布12月消费者信心指数初值"
+        },
+        "source": {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
         }
       },
       {
