@@ -1,8 +1,26 @@
 {
-  "at": "2026-12-04T01:38:34.326Z",
-  "briefingDate": "2026-12-04",
+  "at": "2026-12-07T01:06:10.552Z",
+  "briefingDate": "2026-12-07",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-07.md",
+      "subject": "彭博财经早茶：美国非农就业大跌眼镜；英伟达推迟提交季报",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6956,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-07.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-07.png"
+    },
+    {
+      "sourceId": "bloomberg-weekend-tea",
+      "path": "web/content/inbox/bloomberg-weekend-tea/2026-W49.md",
+      "subject": "彭博周末茶歇: 巴菲特传奇",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 9484,
+      "mailbox": "[Gmail]/All Mail"
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-04.md",
@@ -34,11 +52,6 @@
       "skipped": true
     },
     {
-      "sourceId": "bloomberg-weekend-tea",
-      "path": "web/content/inbox/bloomberg-weekend-tea/2026-W48.md",
-      "skipped": true
-    },
-    {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-27.md",
       "skipped": true
@@ -61,11 +74,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-23.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-20.md",
       "skipped": true
     }
   ],
@@ -106,9 +114,9 @@
       "from": "\"Glassnode\" <insights@glassnode.com>"
     },
     {
-      "reason": "weekly-exists",
+      "reason": "weekly-duplicate",
       "subject": "彭博周末茶歇: 中国稳市信号增强",
-      "path": "web/content/inbox/bloomberg-weekend-tea/2026-W48.md"
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>"
     },
     {
       "reason": "exists-keep",
@@ -144,16 +152,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶：全球AI交易迅速瓦解；亚洲多地加码稳市举措",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-23.md"
-    },
-    {
-      "reason": "weekly-duplicate",
-      "subject": "彭博周末茶歇: 中美俄峰会",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶：Anthropic首秀表现稳健；阿里巴巴寄望自研芯片",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-20.md"
     }
   ]
 }
