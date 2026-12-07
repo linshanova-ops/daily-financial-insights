@@ -1,25 +1,17 @@
 {
-  "at": "2026-12-07T01:06:10.552Z",
+  "at": "2026-12-07T01:36:48.857Z",
   "briefingDate": "2026-12-07",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-07.md",
-      "subject": "彭博财经早茶：美国非农就业大跌眼镜；英伟达推迟提交季报",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6956,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-07.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-07.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-weekend-tea",
       "path": "web/content/inbox/bloomberg-weekend-tea/2026-W49.md",
-      "subject": "彭博周末茶歇: 巴菲特传奇",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 9484,
-      "mailbox": "[Gmail]/All Mail"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -78,6 +70,16 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶：美国非农就业大跌眼镜；英伟达推迟提交季报",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-07.md"
+    },
+    {
+      "reason": "weekly-exists",
+      "subject": "彭博周末茶歇: 巴菲特传奇",
+      "path": "web/content/inbox/bloomberg-weekend-tea/2026-W49.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 黄仁勋听证会；DeepSeek或限开源模型发布",
