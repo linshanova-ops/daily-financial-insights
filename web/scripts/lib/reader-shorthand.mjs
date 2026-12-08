@@ -13,6 +13,7 @@ const EARLY_ZH = "早期测试期，摘要从略。";
  * ponytail: static pairs, add a row when a new Chinese chip shows on the English page.
  */
 const SOURCE_EN = [
+  ["华尔街见闻 12月8日早餐", "Wallstreetcn Dec 8 breakfast"],
   ["华尔街见闻 12月7日早餐", "Wallstreetcn Dec 7 breakfast"],
   ["华尔街见闻 12月7日交易时段", "Wallstreetcn Dec 7 hours"],
   ["华尔街见闻 12月7日密码", "Wallstreetcn Dec 7 crypto policy"],
@@ -26,8 +27,20 @@ const SOURCE_EN = [
   ["第一财经 12月6日稳市", "Yicai Dec 6 support"],
   ["律动 12月5日ETF", "BlockBeats Dec 5 ETFs"],
   ["美国财政部 12月4日", "US Treasury Dec 4"],
+  ["新华社 12月8日原油", "Xinhua Dec 8 oil"],
+  ["新华社 12月7日储备", "Xinhua Dec 7 reserves"],
   ["新华社 12月5日原油", "Xinhua Dec 5 oil"],
+  ["CNBC 12月7日原油", "CNBC Dec 7 oil"],
+  ["CNBC 12月7日比特币", "CNBC Dec 7 bitcoin"],
   ["CNBC 12月4日原油", "CNBC Dec 4 oil"],
+  ["中新网 12月8日特斯拉", "China News Dec 8 Tesla"],
+  ["美国财政部 12月7日", "US Treasury Dec 7"],
+  ["第一财经 12月7日政治局", "Yicai Dec 7 Politburo"],
+  ["财新 12月7日黄金", "Caixin Dec 7 gold"],
+  ["财政部 12月7日社保", "Ministry of Finance Dec 7 fund"],
+  ["律动 12月7日比特币", "BlockBeats Dec 7 bitcoin"],
+  ["律动 12月7日回补", "BlockBeats Dec 7 covering"],
+  ["彭博财经早茶 Dec 8", "Bloomberg morning brief Dec 8"],
   ["CICC 12月2日", "CICC Dec 2"],
   ["BLS 11月就业", "BLS November employment"],
   ["彭博财经早茶 Dec 7", "Bloomberg morning brief Dec 7"],
