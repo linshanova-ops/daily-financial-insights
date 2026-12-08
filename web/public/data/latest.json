@@ -1,192 +1,169 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "title": {
     "en": "Daily Financial Briefing",
     "zh": "每日金融简报"
   },
   "spine": {
-    "en": "Payrolls Miss, Nvidia Delay",
-    "zh": "非农失手与英伟达延期"
+    "en": "Tesla Deal Off, Oil Down",
+    "zh": "特斯拉告吹与油价三跌"
   },
   "coverageWindow": {
-    "en": "December 4–7, 2026",
-    "zh": "2026年12月4日至7日"
+    "en": "December 7–8, 2026",
+    "zh": "2026年12月7日至8日"
   },
-  "publishedAt": "2026-12-07T01:32:50.110Z",
+  "publishedAt": "2026-12-08T01:21:16.157Z",
   "marketTone": {
-    "en": "US stocks fell on Friday, led by Nvidia, after payrolls dropped and the company delayed its filing. Crude fell. Bitcoin's selloff paused on Sunday after old wallets moved.",
-    "zh": "周五美股下跌，英伟达领跌，非农就业下降，公司推迟了季报。原油下跌。周日比特币的下跌暂歇，休眠钱包发生了转移。"
+    "en": "US stocks fell again on Monday after Tesla ended merger talks with SpaceX. Crude fell for a third session. Dim sum and panda bond issuance has already set a 2026 record.",
+    "zh": "周一美股再次下跌，特斯拉终止了与SpaceX的合并谈判。原油连续第三天下跌。点心债和熊猫债发行已创2026年纪录。"
   },
   "keySources": [
     {
       "label": "CNBC live blog",
-      "href": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "href": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "books": [
+        "us-equities",
+        "rates"
+      ],
+      "influence": {
+        "en": "CNBC live blog. Monday's closes for the Dow, the S&P 500, and the Nasdaq, Nvidia's 5% drop, and the quarter-point hike priced to 4.00%–4.25%.",
+        "zh": "CNBC直播。道指、标普500和纳斯达克的周一收盘，英伟达下跌5%，以及已计入价格的加息25个基点，目标区间4.00%至4.25%。"
+      }
+    },
+    {
+      "label": "中新网 12月8日特斯拉",
+      "href": "https://www.chinanews.com.cn/gj/2026/12-08/10744600.shtml",
       "books": [
         "us-equities"
       ],
       "influence": {
-        "en": "CNBC live blog. Friday's closes for the Dow, the S&P 500, and the Nasdaq, and the Dow Jones payroll forecast.",
-        "zh": "CNBC直播。道指、标普500和纳斯达克的周五收盘，以及道琼斯的非农预测。"
+        "en": "China News (8 December). Tesla fell 10.36% and SpaceX fell 2.89% after the merger talks ended.",
+        "zh": "中新网（12月8日）。合并谈判终止后，特斯拉下跌10.36%，SpaceX下跌2.89%。"
       }
     },
     {
-      "label": "BLS 11月就业",
-      "href": "https://www.bls.gov/news.release/empsit.htm",
-      "books": [
-        "rates",
-        "us-equities"
-      ],
-      "influence": {
-        "en": "BLS November employment. Payrolls fell by 6,000, the unemployment rate was 4.0%, and the two prior months were revised down by a combined 78,000.",
-        "zh": "美国劳工统计局11月就业。非农就业减少6,000人，失业率为4.0%，前两个月合计下修78,000人。"
-      }
-    },
-    {
-      "label": "美国财政部 12月4日",
+      "label": "美国财政部 12月7日",
       "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv",
       "books": [
         "rates"
       ],
       "influence": {
-        "en": "US Treasury daily par yields (4 December). The two-year yield was 4.79% after 4.86%, and the 10-year yield was 5.01% after 5.08%.",
-        "zh": "美国财政部日度面值收益率（12月4日）。2年期为4.79%，前一日为4.86%；10年期为5.01%，前一日为5.08%。"
+        "en": "US Treasury daily par yields (7 December). The two-year yield was 4.79% and the 10-year yield was 5.01%, both unchanged from 4 December. The three-year yield was 4.78% after 4.81%.",
+        "zh": "美国财政部日度面值收益率（12月7日）。2年期为4.79%，10年期为5.01%，均与12月4日相同。3年期为4.78%，前一交易日为4.81%。"
       }
     },
     {
-      "label": "CNBC 12月4日原油",
-      "href": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html",
+      "label": "新华社 12月8日原油",
+      "href": "https://english.news.cn/20261208/808173961ecc4c2ca251668bd69bdf7b/c.html",
       "books": [
         "commodities"
       ],
       "influence": {
-        "en": "CNBC (4 December). Friday's Brent and WTI settles, after a larger drop on Thursday.",
-        "zh": "CNBC（12月4日）。周四更大的跌幅之后，布伦特和WTI的周五结算。"
+        "en": "Xinhua (8 December). February Brent settled at 89.89 dollars and January WTI at 81.59 dollars.",
+        "zh": "新华社（12月8日）。2月布伦特结算价为89.89美元，1月WTI为81.59美元。"
       }
     },
     {
-      "label": "新华社 12月5日原油",
-      "href": "https://english.news.cn/20261205/0e4c8b62f4394e08b7aa8745a52217a6/c.html",
+      "label": "CNBC 12月7日原油",
+      "href": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html",
       "books": [
         "commodities"
       ],
       "influence": {
-        "en": "Xinhua (5 December). February Brent settled at 91.63 dollars and January WTI at 83.15 dollars.",
-        "zh": "新华社（12月5日）。2月布伦特结算价为91.63美元，1月WTI为83.15美元。"
+        "en": "CNBC (7 December). The same Brent and WTI settles, after an early rise faded.",
+        "zh": "CNBC（12月7日）。同一组布伦特和WTI结算价，盘初上涨之后回落。"
       }
     },
     {
-      "label": "华尔街见闻 12月7日早餐",
-      "href": "https://wallstreetcn.com/articles/3787457",
-      "books": [
-        "us-equities",
-        "crypto",
-        "asia-equities",
-        "commodities"
-      ],
-      "influence": {
-        "en": "Wallstreetcn breakfast (7 December). Friday's index closes, OpenAI's November revenue, the insider-trading fine draft, and COMEX gold.",
-        "zh": "华尔街见闻早餐（12月7日）。周五股指收盘、OpenAI的11月收入、内幕交易罚款草案，以及COMEX黄金。"
-      }
-    },
-    {
-      "label": "华尔街见闻 12月6日钱包",
-      "href": "https://wallstreetcn.com/articles/3787444",
+      "label": "CNBC 12月7日比特币",
+      "href": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
       "books": [
         "crypto"
       ],
       "influence": {
-        "en": "Wallstreetcn (6 December). More than 1,200 long-dormant wallets moved about 28,000 bitcoin.",
-        "zh": "华尔街见闻（12月6日）。超过1,200个长期休眠的钱包转移了约28,000枚比特币。"
+        "en": "CNBC (7 December). Bitcoin briefly traded above 48,000 dollars after a Saturday low near 40,900 dollars.",
+        "zh": "CNBC（12月7日）。比特币一度升上48,000美元，周六低点约为40,900美元。"
       }
     },
     {
-      "label": "华尔街见闻 12月5日英伟达",
-      "href": "https://wallstreetcn.com/articles/3787396",
+      "label": "律动 12月7日比特币",
+      "href": "https://tw.theblockbeats.news/flash/381419",
       "books": [
-        "us-equities"
+        "crypto"
       ],
       "influence": {
-        "en": "Wallstreetcn (5 December). Nvidia fell 7.8% after delaying its quarterly filing over an internal-control weakness.",
-        "zh": "华尔街见闻（12月5日）。英伟达因内控缺陷推迟季报，股价下跌7.8%。"
+        "en": "BlockBeats (7 December), citing HTX. Bitcoin touched 48,000 dollars.",
+        "zh": "律动（12月7日）引述HTX。比特币触及48,000美元。"
       }
     },
     {
-      "label": "华尔街见闻 12月4日美股",
-      "href": "https://wallstreetcn.com/articles/3787343",
+      "label": "律动 12月7日回补",
+      "href": "https://tw.theblockbeats.news/flash/381445",
       "books": [
-        "us-equities"
+        "crypto"
       ],
       "influence": {
-        "en": "Wallstreetcn (4 December). Oracle fell 9.53%, and its five-year credit default swaps reached 385 basis points.",
-        "zh": "华尔街见闻（12月4日）。甲骨文下跌9.53%，五年期信用违约互换升至385个基点。"
+        "en": "BlockBeats (7 December). The rebound looks like short covering, and spot buying has not confirmed it.",
+        "zh": "律动（12月7日）。反弹看起来像空头回补，现货买盘还没有确认。"
       }
     },
     {
-      "label": "华尔街见闻 12月5日策略",
-      "href": "https://wallstreetcn.com/articles/3787415",
-      "books": [
-        "rates"
-      ],
-      "influence": {
-        "en": "Wallstreetcn (5 December). Yardeni dropped a 50 basis point hike call and the Michigan preliminary index was 55.7.",
-        "zh": "华尔街见闻（12月5日）。Yardeni放弃了加息50个基点的判断，密歇根信心初值为55.7。"
-      }
-    },
-    {
-      "label": "华尔街见闻 12月6日证监会",
-      "href": "https://wallstreetcn.com/articles/3787455",
-      "books": [
-        "asia-equities"
-      ],
-      "influence": {
-        "en": "Wallstreetcn (6 December). Occupied funds are down 98% from the peak, and 495 companies had replaced or split the board-secretary role.",
-        "zh": "华尔街见闻（12月6日）。被占用资金较峰值下降98%，495家公司已完成董秘更换或分设。"
-      }
-    },
-    {
-      "label": "华尔街见闻 12月6日日程",
-      "href": "https://wallstreetcn.com/articles/3787359",
+      "label": "华尔街见闻 12月8日早餐",
+      "href": "https://wallstreetcn.com/articles/3787543",
       "books": [
         "rates",
-        "us-equities",
-        "asia-equities"
+        "asia-equities",
+        "commodities",
+        "fx"
       ],
       "influence": {
-        "en": "Wallstreetcn calendar (6 December). The week from 7 December, including the Fed decision at 03:00 Beijing on 10 December.",
-        "zh": "华尔街见闻日程（12月6日）。从12月7日起的一周，包括北京时间12月10日03:00的美联储决定。"
+        "en": "Wallstreetcn breakfast (8 December). The Bank of Japan hike plan, the New York Fed inflation survey, Shanghai's close, and the strategic petroleum reserve.",
+        "zh": "华尔街见闻早餐（12月8日）。日本央行的加息计划、纽约联储通胀调查、上证收盘，以及战略石油储备。"
       }
     },
     {
-      "label": "华尔街见闻 12月7日交易时段",
-      "href": "https://wallstreetcn.com/articles/3787459",
-      "books": [
-        "us-equities"
-      ],
-      "influence": {
-        "en": "Wallstreetcn (7 December). NYSE and Nasdaq 23-hour trading starts at 10:00 Beijing on 7 December.",
-        "zh": "华尔街见闻（12月7日）。纽交所和纳斯达克的23小时交易于北京时间12月7日10:00开始。"
-      }
-    },
-    {
-      "label": "第一财经 12月6日稳市",
-      "href": "https://www.yicai.com/news/103469843.html",
+      "label": "第一财经 12月7日政治局",
+      "href": "https://www.yicai.com/news/103470858.html",
       "books": [
         "asia-equities"
       ],
       "influence": {
-        "en": "Yicai (6 December). Stock ETFs have taken in nearly 800 billion yuan since early October, and the total is 3.1 trillion yuan.",
-        "zh": "第一财经（12月6日）。10月初以来股票ETF净申购近8000亿元，总规模3.1万亿元。"
+        "en": "Yicai (7 December). The Politburo restated support for a steady stock market and kept a moderately loose monetary stance.",
+        "zh": "第一财经（12月7日）。政治局重申完善资本市场稳市机制，并维持适度宽松的货币政策。"
       }
     },
     {
-      "label": "律动 12月5日ETF",
-      "href": "https://tw.theblockbeats.news/flash/381178",
+      "label": "财政部 12月7日社保",
+      "href": "http://tfs.mof.gov.cn/zhengcejiedu/202612/t20261207_4006053.htm",
       "books": [
-        "crypto"
+        "asia-equities"
       ],
       "influence": {
-        "en": "BlockBeats (5 December), citing Farside. US spot bitcoin ETFs had a net outflow of 535.7 million dollars the previous day.",
-        "zh": "律动（12月5日）引述Farside。前一日美国比特币现货ETF净流出5.357亿美元。"
+        "en": "Ministry of Finance (7 December). Social-security equity investments stay capped at 40%, and deposits and rate products stay at least 40%, from 1 January 2027.",
+        "zh": "财政部（12月7日）。社保基金权益投资上限仍为40%，存款和利率类产品不低于40%，2027年1月1日起施行。"
+      }
+    },
+    {
+      "label": "新华社 12月7日储备",
+      "href": "http://english.news.cn/20261207/632cdf78df0448d893a6e5ca4ddd7f64/c.html",
+      "books": [
+        "commodities",
+        "fx"
+      ],
+      "influence": {
+        "en": "Xinhua (7 December). Official gold reserves were 78.94 million ounces, up 640,000 ounces, and foreign-exchange reserves were 3.3841 trillion dollars.",
+        "zh": "新华社（12月7日）。官方黄金储备7894万盎司，增加64万盎司；外汇储备3.3841万亿美元。"
+      }
+    },
+    {
+      "label": "财新 12月7日黄金",
+      "href": "https://finance.caixin.com/2026-12-07/102512973.html",
+      "books": [
+        "commodities"
+      ],
+      "influence": {
+        "en": "Caixin (7 December). The same official gold addition, a 25th straight month, and a smaller rise than in October.",
+        "zh": "财新（12月7日）。同一笔官方黄金增持，连续第25个月，单月增幅低于10月。"
       }
     },
     {
@@ -196,8 +173,8 @@
         "commodities"
       ],
       "influence": {
-        "en": "CICC energy note (2 December). If the conflict flares again, the oil market can stay short of supply next year.",
-        "zh": "中金能源笔记（12月2日）。若冲突再次升级，原油市场明年仍可能供应偏紧。"
+        "en": "CICC energy note (2 December). If the geopolitical risk eases, the oil market moves into a rebalancing next year.",
+        "zh": "中金能源笔记（12月2日）。若地缘风险缓和，石油市场将在明年进入再平衡。"
       }
     },
     {
@@ -212,25 +189,15 @@
       }
     },
     {
-      "label": "华尔街见闻 12月7日密码",
-      "href": "https://wallstreetcn.com/articles/3787463",
+      "label": "华尔街见闻 12月6日日程",
+      "href": "https://wallstreetcn.com/articles/3787359",
       "books": [
-        "crypto"
+        "rates",
+        "asia-equities"
       ],
       "influence": {
-        "en": "Wallstreetcn (7 December), citing Reuters. The NSA is considering limits on AI cryptography research, and Google, OpenAI, and Anthropic have already paused work.",
-        "zh": "华尔街见闻（12月7日）引述路透。美国国家安全局考虑限制人工智能密码学研究，谷歌、OpenAI和Anthropic已经暂停。"
-      }
-    },
-    {
-      "label": "华尔街见闻 12月7日组阁",
-      "href": "https://wallstreetcn.com/articles/3787464",
-      "books": [
-        "fx"
-      ],
-      "influence": {
-        "en": "Wallstreetcn (7 December). Eisenkot has enough support to form a government.",
-        "zh": "华尔街见闻（12月7日）。艾森科特已获得足够的组阁支持。"
+        "en": "Wallstreetcn calendar (6 December). The continuing-resolution expiry on 11 December, and the CSI 300 rebalance that day.",
+        "zh": "华尔街见闻日程（12月6日）。12月11日临时拨款到期，以及当天的沪深300等指数样本调整。"
       }
     },
     {
@@ -241,12 +208,11 @@
         "asia-equities",
         "rates",
         "fx",
-        "commodities",
-        "crypto"
+        "commodities"
       ],
       "influence": {
-        "en": "Bloomberg Markets Daily China (7 December). The morning brief's markets at a glance, and the desk items that do not carry a second print.",
-        "zh": "彭博财经早茶（12月7日）。早茶的市场一览，以及没有第二处印数的条目。"
+        "en": "Bloomberg Markets Daily China (8 December). The morning brief's markets at a glance, the chart, and the desk items that do not carry a second print.",
+        "zh": "彭博财经早茶（12月8日）。早茶的市场一览、今日图表，以及没有第二处印数的条目。"
       }
     }
   ],
@@ -254,18 +220,18 @@
     {
       "id": "bloomberg-chart-of-day",
       "title": {
-        "en": "US shares will trade 23 hours, so a price can move before the 9:30 a.m. cash open",
-        "zh": "美股将交易23小时，价格可以在9:30常规开盘之前变动"
+        "en": "Dim sum and panda bond issuance has already set a 2026 record",
+        "zh": "点心债和熊猫债发行已创2026年纪录"
       },
       "kind": "insight",
-      "imageSrc": "/inbox-charts/bloomberg-2026-12-07.png",
-      "imageSrcEn": "/inbox-charts/bloomberg-2026-12-07-en.png",
+      "imageSrc": "/inbox-charts/bloomberg-2026-12-08.png",
+      "imageSrcEn": "/inbox-charts/bloomberg-2026-12-08-en.png",
       "analysis": {
-        "en": "The ring is the US stock day in Eastern Time. The week opens at 9 p.m. on Sunday and ends at 8 p.m. on Friday. From Monday to Thursday the only pause is the white hour from 8 p.m. to 9 p.m. Nasdaq ends the overnight session at 3:55 a.m. Overnight news can change the price before the 9:30 a.m. cash open, and that one-hour pause is the only halt.",
-        "zh": "这张环图是美东时间的美股交易日。交易周从周日晚上9点开始，到周五晚上8点结束。周一到周四，唯一的停盘是晚上8点到9点的白色一小时。纳斯达克夜间交易在凌晨3:55结束。隔夜消息可以在9:30常规开盘之前改变价格，这一小时是唯一的停盘。"
+        "en": "The bars are annual issuance. Black is dim sum bonds and orange is panda bonds. The 2026 bar, through 3 December, is labeled 1.6 trillion yuan, and it is taller than every full year from 2020 through 2025. Issuance has already set the high with weeks left in the year, so yuan bonds sold offshore and panda bonds sold onshore are both running ahead of any recent full year. Earlier bars are not labeled on the chart.",
+        "zh": "柱是年度发行额。黑色是点心债，橙色是熊猫债。2026年的柱截至12月3日，标注为1.6万亿元，高于2020年至2025年的每一个全年。离年底还有数周，发行额已经创下高点，所以离岸发行的点心债和在岸发行的熊猫债都快于近年的任何一个全年。更早的柱在图上没有标出数字。"
       },
       "source": {
-        "label": "彭博财经早茶 Dec 7",
+        "label": "彭博财经早茶 Dec 8",
         "href": "https://www.bloomberg.com/asia"
       }
     }
@@ -273,124 +239,112 @@
   "summary": [
     {
       "text": {
-        "en": "The S&P 500 fell 1.47% to 7,297.07 on Friday, the Nasdaq fell 2.37% to 24,186.78, and the Dow fell 0.77%, or 396.08 points, to 50,760.79, CNBC reported.",
-        "zh": "CNBC：标普500周五下跌1.47%至7,297.07，纳斯达克下跌2.37%至24,186.78，道指下跌0.77%，即396.08点，至50,760.79。"
+        "en": "The S&P 500 fell 1.02% to 7,222.54 on Monday, the Nasdaq fell 1.49% to 23,826.04, and the Dow fell 0.67%, or 340.18 points, to 50,420.61, CNBC reported. Nvidia fell 5%.",
+        "zh": "CNBC：标普500周一下跌1.02%至7,222.54，纳斯达克下跌1.49%至23,826.04，道指下跌0.67%，即340.18点，至50,420.61。英伟达下跌5%。"
       },
       "sources": [
         {
           "label": "CNBC live blog",
-          "href": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+          "href": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
         }
       ]
     },
     {
       "text": {
-        "en": "Nonfarm payrolls fell by 6,000 in November, against a forecast gain of 86,000, and the unemployment rate was 4.0% against a forecast that it would hold at 4.1%, the BLS and CNBC reported.",
-        "zh": "美国劳工统计局和CNBC：11月非农就业减少6,000人，预测为增加86,000人；失业率为4.0%，预测为维持在4.1%。"
+        "en": "Tesla fell 10.36% and SpaceX fell 2.89% after the two companies ended merger talks, China News reported.",
+        "zh": "中新网：两家公司终止合并谈判之后，特斯拉下跌10.36%，SpaceX下跌2.89%。"
       },
       "sources": [
         {
-          "label": "BLS 11月就业",
-          "href": "https://www.bls.gov/news.release/empsit.htm"
+          "label": "中新网 12月8日特斯拉",
+          "href": "https://www.chinanews.com.cn/gj/2026/12-08/10744600.shtml"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "February Brent fell 1.9% to settle at 89.89 dollars a barrel, and January WTI fell 1.88% to settle at 81.59 dollars, Xinhua reported.",
+        "zh": "新华社：2月布伦特下跌1.9%，结算价为每桶89.89美元；1月WTI下跌1.88%，结算价为81.59美元。"
+      },
+      "sources": [
+        {
+          "label": "新华社 12月8日原油",
+          "href": "https://english.news.cn/20261208/808173961ecc4c2ca251668bd69bdf7b/c.html"
         },
         {
-          "label": "CNBC live blog",
-          "href": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+          "label": "CNBC 12月7日原油",
+          "href": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html"
         }
       ]
     },
     {
       "text": {
-        "en": "The Treasury par curve on 4 December put the two-year yield at 4.79% after 4.86%, and the 10-year yield at 5.01% after 5.08%.",
-        "zh": "美国财政部日度面值曲线：12月4日2年期收益率为4.79%，前一日为4.86%；10年期为5.01%，前一日为5.08%。"
+        "en": "On 7 December the two-year Treasury yield was 4.79% and the 10-year yield was 5.01%, both unchanged from 4 December, while the three-year yield was 4.78% after 4.81%, the Treasury par curve showed.",
+        "zh": "美国财政部面值曲线：12月7日2年期收益率为4.79%，10年期为5.01%，均与12月4日相同；3年期为4.78%，前一交易日为4.81%。"
       },
       "sources": [
         {
-          "label": "美国财政部 12月4日",
+          "label": "美国财政部 12月7日",
           "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
         }
       ]
     },
     {
       "text": {
-        "en": "February Brent fell 1.41% to settle at 91.63 dollars a barrel, and January WTI fell 1.43% to settle at 83.15 dollars, Xinhua reported. CNBC reported the same settles. The snapshot Brent row is the Yahoo BZ=F quote, not this settle.",
-        "zh": "新华社：2月布伦特下跌1.41%，结算价为每桶91.63美元；1月WTI下跌1.43%，结算价为83.15美元。CNBC报道了同一组结算价。快照里的布伦特一行是Yahoo BZ=F报价，不是这个结算价。"
+        "en": "The Shanghai Composite fell 0.50% to 3600.62, 华尔街见闻 reported.",
+        "zh": "华尔街见闻：上证指数下跌0.50%，报3600.62点。"
       },
       "sources": [
         {
-          "label": "新华社 12月5日原油",
-          "href": "https://english.news.cn/20261205/0e4c8b62f4394e08b7aa8745a52217a6/c.html"
-        },
-        {
-          "label": "CNBC 12月4日原油",
-          "href": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "COMEX December gold futures rose 0.34% to 3,756.4 dollars an ounce, 华尔街见闻 reported. That figure is not the Yahoo futures row.",
-        "zh": "华尔街见闻：COMEX 12月黄金期货上涨0.34%，报每盎司3,756.4美元。这个数字不是Yahoo期货那一行。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月7日早餐",
-          "href": "https://wallstreetcn.com/articles/3787457"
+          "label": "华尔街见闻 12月8日早餐",
+          "href": "https://wallstreetcn.com/articles/3787543"
         }
       ]
     }
   ],
   "signal": {
-    "en": "US stocks fell on Friday, led by Nvidia, after payrolls fell by 6,000 against a forecast gain of 86,000. February Brent settled at 91.63 dollars. Old bitcoin wallets moved about 1.2 billion dollars.",
-    "zh": "周五美股下跌，英伟达领跌，非农就业减少6,000人，预测为增加86,000人。2月布伦特结算价为91.63美元。休眠比特币钱包转移了约12亿美元。"
+    "en": "US stocks fell for a second session after Tesla ended the SpaceX talks, and Nvidia fell another 5%. February Brent settled at 89.89 dollars, a third down day. The two-year yield held at 4.79% into the Fed decision.",
+    "zh": "美股连续第二个交易日下跌，特斯拉终止了与SpaceX的谈判，英伟达再跌5%。2月布伦特结算价为89.89美元，连续第三天下跌。2年期收益率维持在4.79%，美联储决定就在眼前。"
   },
   "watch": {
-    "en": "US stocks start 23-hour trading at 10:00 Beijing today. China publishes November foreign-exchange reserves today. The Fed decision is at 03:00 Beijing on 10 December, and the press conference is at 03:30. US CPI is at 21:30 Beijing on 10 December. China trade is on 8 December, and CPI and PPI are on 9 December.",
-    "zh": "美股23小时交易于今天北京时间10:00开始。中国今天公布11月外汇储备。美联储决定在北京时间12月10日03:00，记者会在03:30。美国CPI在北京时间12月10日21:30。中国外贸在12月8日，CPI和PPI在12月9日。"
+    "en": "China publishes November trade today. The Reserve Bank of Australia decides at 11:30 Beijing, with the rate expected to stay at 4.85%. The Fed decision is at 03:00 Beijing on 10 December, and the press conference is at 03:30. US CPI is at 21:30 Beijing on 10 December. China CPI and PPI are on 9 December.",
+    "zh": "中国今天公布11月进出口。澳洲联储在北京时间11:30作决定，利率预计维持在4.85%。美联储决定在北京时间12月10日03:00，记者会在03:30。美国CPI在北京时间12月10日21:30。中国CPI和PPI在12月9日。"
   },
   "themeCards": [
     {
-      "id": "fed-hike",
+      "id": "nvidia-controls",
       "title": {
-        "en": "A jobs miss pulled Treasury yields down into the hike decision",
-        "zh": "就业失手压低美债收益率，加息决定更近"
+        "en": "The control problem at Nvidia pulled US stocks down again",
+        "zh": "英伟达的内控问题再次拉低美股"
       },
       "grade": "STRONG",
       "assets": [
         {
-          "en": "US Treasuries",
-          "zh": "美国国债"
+          "en": "US stocks",
+          "zh": "美股"
         }
       ],
       "status": "escalated",
       "fact": {
-        "en": "Nonfarm payrolls fell by 6,000 in November, against a forecast gain of 86,000, and the unemployment rate was 4.0% against a forecast that it would hold at 4.1%. September was revised down by 57,000 and October by 21,000, a combined 78,000 lower. The Treasury par curve on 4 December put the two-year yield at 4.79% after 4.86%, and the 10-year yield at 5.01% after 5.08%.",
-        "zh": "11月非农就业减少6,000人，预测为增加86,000人；失业率为4.0%，预测为维持在4.1%。9月下修57,000人，10月下修21,000人，合计少78,000人。美国财政部12月4日面值曲线：2年期收益率为4.79%，前一日为4.86%；10年期为5.01%，前一日为5.08%。"
+        "en": "The S&P 500 fell 1.02% to 7,222.54, the Nasdaq fell 1.49% to 23,826.04, and the Dow fell 0.67%, or 340.18 points, to 50,420.61, CNBC reported. Nvidia fell 5%, CNBC reported.",
+        "zh": "CNBC：标普500下跌1.02%至7,222.54，纳斯达克下跌1.49%至23,826.04，道指下跌0.67%，即340.18点，至50,420.61。CNBC：英伟达下跌5%。"
       },
       "factSources": [
         {
-          "label": "BLS 11月就业",
-          "href": "https://www.bls.gov/news.release/empsit.htm"
-        },
-        {
           "label": "CNBC live blog",
-          "href": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
-        },
-        {
-          "label": "美国财政部 12月4日",
-          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+          "href": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
         }
       ],
       "mechanism": {
-        "en": "The jobs miss pulled Treasury yields down, and a larger hike is no longer the call, while a quarter-point hike is still the expected step. Yardeni (5 December): he dropped the 50 basis point call and now expects a 25 basis point hike on 9 December, with a softer message. US Treasuries rose as those yields fell.",
-        "zh": "就业人数少于预测，把国债收益率拉低了，更大的加息不再是主流判断，但加息25个基点仍是预期的一步。Yardeni（12月5日）：他放弃了加息50个基点的判断，现在预计12月9日加息25个基点，并给出更温和的信号。美国国债在收益率下降时上涨。"
+        "en": "Monday extended the control problem, because the delayed filing is now also a shareholder lawsuit. 财经早茶 (8 December): shareholders sued the board for restoring Jensen Huang before the investigation ended. US stocks fell with Nvidia.",
+        "zh": "周一把内控问题又延长了一天，因为延期提交季报现在同时变成了股东诉讼。财经早茶（12月8日）：股东起诉董事会，称其在调查结束前就恢复了黄仁勋的职务。美股随英伟达下跌。"
       }
     },
     {
-      "id": "nvidia-controls",
+      "id": "tesla-spacex",
       "title": {
-        "en": "A filing delay turned the AI drop into a control event",
-        "zh": "延期提交季报，把AI下跌变成内控事件"
+        "en": "Tesla and SpaceX ended the merger talks",
+        "zh": "特斯拉与SpaceX终止合并谈判"
       },
       "grade": "STRONG",
       "assets": [
@@ -401,33 +355,25 @@
       ],
       "status": "new",
       "fact": {
-        "en": "The S&P 500 fell 1.47% to 7,297.07, the Nasdaq fell 2.37% to 24,186.78, and the Dow fell 0.77% to 50,760.79, CNBC reported. Nvidia fell 7.8% after it delayed its quarterly filing, 华尔街见闻 reported. Oracle fell 9.53%, and its five-year credit default swaps reached a record 385 basis points, 华尔街见闻 reported.",
-        "zh": "CNBC：标普500下跌1.47%至7,297.07，纳斯达克下跌2.37%至24,186.78，道指下跌0.77%至50,760.79。华尔街见闻：英伟达在推迟季报之后下跌7.8%。华尔街见闻：甲骨文下跌9.53%，五年期信用违约互换升至纪录的385个基点。"
+        "en": "Tesla and SpaceX ended merger talks after they failed to agree on terms, including valuation, China News reported. Tesla fell 10.36% and SpaceX fell 2.89%.",
+        "zh": "中新网：特斯拉与SpaceX未能就包括估值在内的条款达成一致，终止了合并谈判。特斯拉下跌10.36%，SpaceX下跌2.89%。"
       },
       "factSources": [
         {
-          "label": "CNBC live blog",
-          "href": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
-        },
-        {
-          "label": "华尔街见闻 12月5日英伟达",
-          "href": "https://wallstreetcn.com/articles/3787396"
-        },
-        {
-          "label": "华尔街见闻 12月4日美股",
-          "href": "https://wallstreetcn.com/articles/3787343"
+          "label": "中新网 12月8日特斯拉",
+          "href": "https://www.chinanews.com.cn/gj/2026/12-08/10744600.shtml"
         }
       ],
       "mechanism": {
-        "en": "The filing delay is a control defect, so Friday's drop is a governance event as well as a worry about AI revenue. The morning brief, 财经早茶 (7 December): the board is investigating possible violations by Jensen Huang and former sales chief Jay Puri, and the company is rechecking some Taiwan shipments. US stocks fell with Nvidia and Oracle.",
-        "zh": "延期是内控缺陷，所以周五的下跌既是治理事件，也是对人工智能收入的担心。财经早茶（12月7日）：董事会正在调查黄仁勋和前销售主管Jay Puri的潜在违规，公司也在复查部分台湾出货。美股随英伟达和甲骨文下跌。"
+        "en": "The two share prices had been leaning on a combination, and that combination is off because the sides could not agree on valuation. 财经早茶 (8 December): Tesla and SpaceX stopped the talks after they failed to agree on terms. Tesla and SpaceX shares both fell.",
+        "zh": "两家公司的股价此前靠着合并的可能，而双方谈不拢估值之后，这个可能没有了。财经早茶（12月8日）：特斯拉与SpaceX因未能就条款达成一致而停止谈判。特斯拉和SpaceX的股价都下跌了。"
       }
     },
     {
       "id": "oil",
       "title": {
-        "en": "Crude fell for a second day as investors cut exposure",
-        "zh": "投资者减仓，原油连续第二天下跌"
+        "en": "Crude fell for a third session as Middle East supply returned",
+        "zh": "中东供应回升，原油连续第三天下跌"
       },
       "grade": "STRONG",
       "assets": [
@@ -436,31 +382,64 @@
           "zh": "原油"
         }
       ],
-      "status": "continuing",
+      "status": "escalated",
       "fact": {
-        "en": "February Brent fell 1.41% to settle at 91.63 dollars a barrel, and January WTI fell 1.43% to settle at 83.15 dollars, Xinhua reported. CNBC reported the same settles, after Brent had fallen 2.5% on Thursday.",
-        "zh": "新华社：2月布伦特下跌1.41%，结算价为每桶91.63美元；1月WTI下跌1.43%，结算价为83.15美元。CNBC报道了同一组结算价，布伦特周四已下跌2.5%。"
+        "en": "February Brent fell 1.9% to settle at 89.89 dollars a barrel, and January WTI fell 1.88% to settle at 81.59 dollars, Xinhua reported. CNBC reported the same settles, after an early rise faded.",
+        "zh": "新华社：2月布伦特下跌1.9%，结算价为每桶89.89美元；1月WTI下跌1.88%，结算价为81.59美元。CNBC报道了同一组结算价，盘初上涨之后回落。"
       },
       "factSources": [
         {
-          "label": "新华社 12月5日原油",
-          "href": "https://english.news.cn/20261205/0e4c8b62f4394e08b7aa8745a52217a6/c.html"
+          "label": "新华社 12月8日原油",
+          "href": "https://english.news.cn/20261208/808173961ecc4c2ca251668bd69bdf7b/c.html"
         },
         {
-          "label": "CNBC 12月4日原油",
-          "href": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html"
+          "label": "CNBC 12月7日原油",
+          "href": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html"
         }
       ],
       "mechanism": {
-        "en": "Investors cut exposure before the weekend, so Friday is a second day of de-risking after Thursday's larger fall. CICC (2 December): if the conflict flares again, the oil market can stay short of supply next year. Brent and WTI both settled lower.",
-        "zh": "投资者在周末前降低敞口，所以周五是周四更大跌幅之后的第二天减仓。中金（12月2日）：若冲突再次升级，原油市场明年仍可能供应偏紧。布伦特和WTI都结算下跌。"
+        "en": "Monday was a third down session, and an early rise faded because returning Middle East supply outweighed the tanker attacks. CICC (2 December): if the geopolitical risk eases, the oil market moves into a rebalancing next year. Brent and WTI both settled lower.",
+        "zh": "周一是连续第三天下跌，盘初的上涨回落，是因为中东供应的恢复盖过了油轮遇袭。中金（12月2日）：若地缘风险缓和，石油市场将在明年进入再平衡。布伦特和WTI都结算下跌。"
+      }
+    },
+    {
+      "id": "fed-hike",
+      "title": {
+        "en": "Treasury yields held Friday's drop into the hike decision",
+        "zh": "国债收益率守住周五的降幅，加息决定更近"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "US Treasuries",
+          "zh": "美国国债"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "On 7 December the Treasury par curve put the two-year yield at 4.79% and the 10-year yield at 5.01%, both unchanged from 4 December, while the three-year yield was 4.78% after 4.81%. CNBC, citing CME FedWatch, said traders price a quarter-point hike that would take the benchmark to 4.00%–4.25%.",
+        "zh": "美国财政部12月7日面值曲线：2年期收益率为4.79%，10年期为5.01%，均与12月4日相同；3年期为4.78%，前一交易日为4.81%。CNBC引述CME FedWatch：交易员计入加息25个基点，基准利率将到4.00%至4.25%。"
+      },
+      "factSources": [
+        {
+          "label": "美国财政部 12月7日",
+          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+        },
+        {
+          "label": "CNBC live blog",
+          "href": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        }
+      ],
+      "mechanism": {
+        "en": "Friday's drop in yields is still the curve, because the two-year and the 10-year did not fall further, and traders still expect a quarter-point hike. 财经早茶 (8 December): Treasury yields edged lower, and demand at the three-year auction was firm. US Treasuries kept Friday's price gain where those two yields held.",
+        "zh": "周五收益率的下降仍在曲线上，因为2年期和10年期没有进一步下降，交易员仍预期加息25个基点。财经早茶（12月8日）：国债收益率小幅走低，3年期国债发行需求稳健。2年期和10年期守住的地方，美国国债留住了周五的价格涨幅。"
       }
     },
     {
       "id": "btc-quantum",
       "title": {
-        "en": "Old wallets moved as listed bitcoin funds lost cash",
-        "zh": "老钱包转出，比特币上市基金同时失血"
+        "en": "Bitcoin bounced after the encryption scare",
+        "zh": "密码担忧之后，比特币出现反弹"
       },
       "grade": "MODERATE",
       "assets": [
@@ -469,64 +448,60 @@
           "zh": "比特币"
         }
       ],
-      "status": "escalated",
+      "status": "continuing",
       "fact": {
-        "en": "More than 1,200 wallets that had been idle for at least seven years moved about 28,000 bitcoin, worth about 1.2 billion dollars, from Thursday through Saturday morning, 华尔街见闻 reported. US spot bitcoin ETFs had a net outflow of 535.7 million dollars the previous day, and ether ETFs had a net outflow of 70 million dollars, BlockBeats reported, citing Farside.",
-        "zh": "华尔街见闻：超过1,200个休眠至少七年的钱包，从周四到周六上午转移了约28,000枚比特币，价值约12亿美元。律动引述Farside：前一日美国比特币现货ETF净流出5.357亿美元，以太坊ETF净流出7000万美元。"
+        "en": "Bitcoin briefly traded above 48,000 dollars on Monday after a Saturday low near 40,900 dollars, CNBC reported. BlockBeats, citing HTX, said it touched 48,000 dollars.",
+        "zh": "CNBC：比特币周一一度升上48,000美元，周六低点约为40,900美元。律动引述HTX：比特币触及48,000美元。"
       },
       "factSources": [
         {
-          "label": "华尔街见闻 12月6日钱包",
-          "href": "https://wallstreetcn.com/articles/3787444"
+          "label": "CNBC 12月7日比特币",
+          "href": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
         },
         {
-          "label": "律动 12月5日ETF",
-          "href": "https://tw.theblockbeats.news/flash/381178"
+          "label": "律动 12月7日比特币",
+          "href": "https://tw.theblockbeats.news/flash/381419"
         }
       ],
       "mechanism": {
-        "en": "Old coins moved because the cryptography warning made early wallets look exposed, and listed funds lost cash in the same week. BlockBeats (5 December): US spot bitcoin ETFs had a net outflow of 535.7 million dollars the previous day. Bitcoin is the book both the wallet moves and the fund outflows hit.",
-        "zh": "老币转出，是因为密码警告让早期钱包看起来有风险，同一周上市基金也在失血。律动（12月5日）：前一日美国比特币现货ETF净流出5.357亿美元。比特币是钱包转移和基金流出同时打到的资产。"
+        "en": "The bounce lifted bitcoin off the weekend low that followed the encryption scare, and the move has the shape of a relief rally. BlockBeats (7 December): the rise looks like short covering, and spot buying has not confirmed it. Bitcoin is the market the scare and the bounce both hit.",
+        "zh": "这次反弹把比特币从密码担忧之后的周末低点拉了起来，走势像一次缓解性的上涨。律动（12月7日）：上涨看起来像空头回补，现货买盘还没有确认。比特币是这场担忧和这次反弹一起打到的市场。"
       }
     },
     {
-      "id": "lme-copper",
+      "id": "boj-hike",
       "title": {
-        "en": "Copper's three-day rise stopped while gold rose",
-        "zh": "铜的三连涨停下，黄金上涨"
+        "en": "The Bank of Japan is lining up a hike to 1.5%",
+        "zh": "日本央行准备把利率加到1.5%"
       },
       "grade": "MODERATE",
       "assets": [
         {
-          "en": "Copper",
-          "zh": "铜"
-        },
-        {
-          "en": "Gold",
-          "zh": "黄金"
+          "en": "Yen",
+          "zh": "日元"
         }
       ],
-      "status": "retired",
+      "status": "new",
       "fact": {
-        "en": "London copper's three-day rise stopped as the tech selloff hit risk appetite, and gold rose after the weak jobs data, 财经早茶 reported.",
-        "zh": "财经早茶：科技股抛售打击风险偏好，伦敦期铜止步三连涨。就业数据疲弱之后，黄金上涨。"
+        "en": "The Bank of Japan plans to raise its policy rate to 1.5% at the mid-December meeting, the highest since 1995, and the government is said to support that step, 华尔街见闻 reported, citing Reuters. A larger step is the one officials are said to treat with caution.",
+        "zh": "华尔街见闻引述路透：日本央行计划在12月中旬的会议上把政策利率加到1.5%，为1995年以来最高，政府据称支持这一步。官员据称对更大的一步保持谨慎。"
       },
       "factSources": [
         {
-          "label": "彭博 Markets Daily China / 财经早茶",
-          "href": "https://www.bloomberg.com/asia"
+          "label": "华尔街见闻 12月8日早餐",
+          "href": "https://wallstreetcn.com/articles/3787543"
         }
       ],
       "mechanism": {
-        "en": "Thursday's rebound stopped on Friday, while gold rose because traders cut hike bets after the weak jobs report. The morning brief, 财经早茶 (7 December): the tech selloff ended copper's three-day rise, and the weak jobs data lifted gold. Copper's rise ended, and gold rose.",
-        "zh": "周四的反弹在周五停下，黄金上涨是因为就业数据疲弱之后交易员削减了加息押注。财经早茶（12月7日）：科技股抛售结束了铜的三连涨，疲弱的就业数据推高了黄金。铜的上涨结束了，黄金上涨。"
+        "en": "The smaller step is the one the government is said to accept, so the meeting is set up for that hike and not a larger one. Reuters (8 December): the government is said to support the smaller hike and to stay cautious on a larger move. The yen is the currency that step would lift.",
+        "zh": "政府据称接受的是较小的一步，所以这次会议是为这一加息准备的，不是为更大的一步。路透（12月8日）：政府据称支持较小的加息，并对更大的动作保持谨慎。日元是这一步会推高的货币。"
       }
     },
     {
       "id": "china-equity-support",
       "title": {
-        "en": "Equity ETFs kept taking cash as the governance campaign widened",
-        "zh": "股票ETF继续进钱，治理行动扩大"
+        "en": "The Politburo restated stock-market support and widened the fund rule",
+        "zh": "政治局重申稳市，社保基金规则放宽"
       },
       "grade": "MODERATE",
       "assets": [
@@ -535,20 +510,53 @@
           "zh": "A股"
         }
       ],
-      "status": "new",
+      "status": "escalated",
       "fact": {
-        "en": "Stock ETFs have taken in nearly 800 billion yuan of net subscriptions since early October, taking the total to 3.1 trillion yuan, and more than 200 billion yuan of that came after 27 November, Yicai reported.",
-        "zh": "第一财经：10月初以来股票ETF净申购近8000亿元，总规模达到3.1万亿元，其中超过2000亿元是11月27日之后进来的。"
+        "en": "The Politburo said on 7 December that it will improve the mechanisms that steady the stock market, and it kept a moderately loose monetary policy, Yicai reported. Equity investments of the national social security fund stay capped at 40%, and deposits and rate products stay at least 40%, from 1 January 2027, the Ministry of Finance said.",
+        "zh": "第一财经：12月7日政治局提出完善资本市场稳市机制，并维持适度宽松的货币政策。财政部：全国社保基金权益投资上限仍为40%，存款和利率类产品不低于40%，2027年1月1日起施行。"
       },
       "factSources": [
         {
-          "label": "第一财经 12月6日稳市",
-          "href": "https://www.yicai.com/news/103469843.html"
+          "label": "第一财经 12月7日政治局",
+          "href": "https://www.yicai.com/news/103470858.html"
+        },
+        {
+          "label": "财政部 12月7日社保",
+          "href": "http://tfs.mof.gov.cn/zhengcejiedu/202612/t20261207_4006053.htm"
         }
       ],
       "mechanism": {
-        "en": "Cash kept coming in after the State Council meeting, and the regulator widened the governance campaign in the same week. CSRC (6 December): oversight of dividends, takeovers, auditor rotation, and basic disclosure errors was added to the campaign. A-shares are where that cash and that campaign meet.",
-        "zh": "国务院会议之后资金仍在流入，监管机构同一周扩大了治理行动。证监会（12月6日）：分红、并购、审计师轮换和基础信披差错的监管被纳入这场行动。A股是这些资金和这场行动交会的地方。"
+        "en": "The meeting put the stock market back on the policy line, and the fund rule gives long-term money a wider equity scope from next year. 财经早茶 (8 December): the domestic investment scope of the national social security fund will widen from next year. A-shares are where that policy line and that fund rule meet.",
+        "zh": "这次会议把股市放回政策表述里，基金规则从明年起给长期资金更宽的权益范围。财经早茶（12月8日）：全国社保基金的境内投资范围从明年起扩大。A股是这条政策表述和这套基金规则交会的地方。"
+      }
+    },
+    {
+      "id": "rmb-bonds",
+      "title": {
+        "en": "Dim sum and panda bond issuance has already set a record",
+        "zh": "点心债和熊猫债发行已经创下纪录"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Yuan bonds",
+          "zh": "人民币债券"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "The chart labels dim sum and panda bond issuance for 2026, through 3 December, at 1.6 trillion yuan. That bar stands above every full year from 2020 through 2025.",
+        "zh": "图表把2026年截至12月3日的点心债和熊猫债发行标为1.6万亿元。这根柱高于2020年至2025年的每一个全年。"
+      },
+      "factSources": [
+        {
+          "label": "彭博财经早茶 Dec 8",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "Issuance has already passed every recent full year, with weeks still left in December, so overseas borrowers are using yuan bonds at a record pace. 财经早茶 (8 December): low Chinese rates are drawing international borrowers into yuan bonds, and the same low rates make those bonds less attractive to overseas investors. Yuan bonds are the market this issuance changes.",
+        "zh": "发行额已经超过近年的每一个全年，12月还剩数周，所以海外借款人正在以纪录的速度使用人民币债券。财经早茶（12月8日）：中国的低利率正在把国际借款人吸引到人民币债券上，同样的低利率也让这些债券对海外投资者的吸引力下降。人民币债券是这笔发行改变的市场。"
       }
     }
   ],
@@ -560,8 +568,8 @@
           "zh": "美国股市"
         },
         "text": {
-          "en": "The S&P 500 fell. Nvidia and Oracle led tech shares lower as worry about the AI trade grew.",
-          "zh": "标普500指数下跌。人工智能交易的担忧加剧，英伟达和甲骨文领跌科技股。"
+          "en": "The main indexes fell together. The Nvidia crisis kept feeding another selloff in technology shares.",
+          "zh": "主要指数齐跌。英伟达危机持续发酵，科技板块再遭抛售。"
         }
       },
       {
@@ -570,8 +578,8 @@
           "zh": "中概股"
         },
         "text": {
-          "en": "The Golden Dragon China Index fell for a second day. Baidu and Alibaba were the biggest drags.",
-          "zh": "金龙中国指数两连跌。百度和阿里巴巴对指数拖累最大。"
+          "en": "The Golden Dragon China Index rebounded after two down days. JD.com contributed the most to the index.",
+          "zh": "金龙中国指数两连跌后反弹。京东集团对指数贡献最大。"
         }
       },
       {
@@ -580,8 +588,8 @@
           "zh": "美国债市"
         },
         "text": {
-          "en": "Treasury prices rose. The weak payrolls report led traders to cut hike bets.",
-          "zh": "美国国债上涨。非农就业数据疲弱，交易员削减了加息押注。"
+          "en": "Treasury yields edged lower. Demand at the three-year auction was firm.",
+          "zh": "国债收益率小幅下跌。3年期国债发行需求稳健。"
         }
       },
       {
@@ -590,8 +598,8 @@
           "zh": "外汇市场"
         },
         "text": {
-          "en": "The Bloomberg dollar index was roughly flat. Risk appetite cooled, and the Australian dollar led the G10 lower.",
-          "zh": "彭博美元指数基本持稳。风险偏好降温，澳元领跌G10货币。"
+          "en": "The dollar weakened against most of the G10. Investors waited for this week's Federal Reserve decision and the US inflation report.",
+          "zh": "美元兑多数G10货币走弱。投资者等候本周美联储利率决议和美国通胀数据。"
         }
       },
       {
@@ -600,8 +608,8 @@
           "zh": "欧洲股债"
         },
         "text": {
-          "en": "German government bonds rose as the tech drop fed haven demand. The FTSE 100 made a high, and UK defensive shares were the haven.",
-          "zh": "科技股下跌带来避险需求，德国国债上涨。富时100指数创新高，英国防御型股票成为避风港。"
+          "en": "The French 10-year yield closed at an 11-week low. European stocks fell, and Vestas fell hard after a turbine blade broke.",
+          "zh": "法国10年期国债收益率收于11周低点。欧洲股市下跌，风机叶片断裂之后维斯塔斯股价大跌。"
         }
       },
       {
@@ -610,8 +618,8 @@
           "zh": "能源"
         },
         "text": {
-          "en": "Crude futures fell. Investors cut exposure before the weekend.",
-          "zh": "原油期货下跌。投资者在周末前降低了风险敞口。"
+          "en": "Crude futures fell. A recovery in Middle East supply outweighed worry after tankers were hit.",
+          "zh": "原油期货下跌。中东原油供应回升，盖过了油轮遇袭引发的担忧。"
         }
       },
       {
@@ -620,8 +628,8 @@
           "zh": "金属"
         },
         "text": {
-          "en": "London copper's three-day rise stopped as the tech selloff hit risk appetite. Gold rose because the weak jobs data cut hike bets.",
-          "zh": "科技股遭抛售，风险偏好下降，伦敦期铜止步三连涨。美国就业数据意外疲软，加息押注下降，金价上涨。"
+          "en": "Worry tied to artificial intelligence pulled copper lower. The gold price moved lower as investors weighed the Federal Reserve's rate path.",
+          "zh": "人工智能相关担忧拖累铜价下跌。投资者评估美联储利率路径，金价走低。"
         }
       }
     ],
@@ -631,42 +639,14 @@
     }
   },
   "globalRegime": {
-    "en": "US stocks fell on Friday, led by Nvidia, after payrolls dropped and the company delayed its filing. Crude fell for a second day. Bitcoin's selloff paused after old wallets moved.",
-    "zh": "周五美股下跌，英伟达领跌，非农就业下降，公司推迟了季报。原油连续第二天下跌。休眠钱包转移之后，比特币的下跌暂歇。"
+    "en": "US stocks fell again on Monday, with Tesla ending the SpaceX talks and Nvidia still falling. Crude settled lower for a third session. The two-year and 10-year yields held Friday's levels into the Fed meeting.",
+    "zh": "周一美股再次下跌，特斯拉终止了与SpaceX的谈判，英伟达仍在下跌。原油连续第三个交易日结算下跌。2年期和10年期收益率守住周五的水平，美联储会议就在眼前。"
   },
   "globalChanged": [
     {
       "text": {
-        "en": "Nonfarm payrolls fell by 6,000 in November, against a forecast gain of 86,000. The unemployment rate was 4.0%, against a forecast that it would hold at 4.1%. Average hourly earnings rose 0.2% on the month and 3.0% from a year earlier. September was revised down by 57,000 and October by 21,000, a combined 78,000 lower, the BLS and CNBC reported.",
-        "zh": "美国劳工统计局和CNBC：11月非农就业减少6,000人，预测为增加86,000人。失业率为4.0%，预测为维持在4.1%。平均时薪月增0.2%，同比增3.0%。9月下修57,000人，10月下修21,000人，合计少78,000人。"
-      },
-      "sources": [
-        {
-          "label": "BLS 11月就业",
-          "href": "https://www.bls.gov/news.release/empsit.htm"
-        },
-        {
-          "label": "CNBC live blog",
-          "href": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "The University of Michigan preliminary December sentiment index was 55.7, a 10-month high, 华尔街见闻 reported.",
-        "zh": "华尔街见闻：密歇根大学12月消费者信心指数初值为55.7，为10个月高点。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月5日策略",
-          "href": "https://wallstreetcn.com/articles/3787415"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "A quarter-point hike is widely expected at this week's Federal Reserve meeting. Trump again called for large cuts, and Hassett said he is interested in the view that cuts could hold inflation down, 财经早茶 reported.",
-        "zh": "财经早茶：市场普遍预计美联储本周会议将加息25个基点。特朗普再次呼吁大幅降息。哈塞特说，他对降息可能有助于抑制通胀的看法感兴趣。"
+        "en": "Tesla and SpaceX ended merger talks because they could not agree on terms. A senior House Democrat is investigating SpaceX data centers, 财经早茶 reported.",
+        "zh": "财经早茶：特斯拉与SpaceX因未能就交易条款达成一致而终止合并谈判。SpaceX数据中心遭众议院民主党要员调查。"
       },
       "sources": [
         {
@@ -677,8 +657,8 @@
     },
     {
       "text": {
-        "en": "Bundesbank president Nagel said the ECB may need to hike further so policy is slightly restrictive. France's Moulin said a December hike may be necessary, 财经早茶 reported.",
-        "zh": "财经早茶：德国央行行长Nagel说，欧洲央行可能需要进一步加息，使政策略具限制性。法国央行行长Moulin说，12月可能有必要加息。"
+        "en": "Jane Street invested an additional 3 billion dollars in CoreWeave, money the company said will support the order backlog through the end of next year, 财经早茶 reported.",
+        "zh": "财经早茶：Jane Street向CoreWeave追加投资30亿美元，公司称这笔资金将支持积压订单直至明年年底。"
       },
       "sources": [
         {
@@ -689,20 +669,8 @@
     },
     {
       "text": {
-        "en": "Nvidia fell 7.8% after it delayed its quarterly filing, citing a material weakness in internal controls. The board is investigating Jensen Huang and former sales chief Jay Puri, 华尔街见闻 reported.",
-        "zh": "华尔街见闻：英伟达以重大内控缺陷为由推迟季报，股价下跌7.8%。董事会正在调查黄仁勋和前销售主管Jay Puri。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月5日英伟达",
-          "href": "https://wallstreetcn.com/articles/3787396"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "The US attorney general said there is no evidence that Huang or Nvidia committed a crime, and did not rule out interviewing Huang, 财经早茶 reported.",
-        "zh": "财经早茶：美国司法部长说，没有证据表明黄仁勋或英伟达犯了罪，也不排除约谈黄仁勋。"
+        "en": "Anthropic's chief executive said the United States should not pause AI development on its own unless China takes part, 财经早茶 reported.",
+        "zh": "财经早茶：Anthropic首席执行官表示，除非中国参与，否则美国不应单方面暂停人工智能开发。"
       },
       "sources": [
         {
@@ -713,8 +681,8 @@
     },
     {
       "text": {
-        "en": "In last week's hearing transcript, Huang was vague on Megaspeed and on the affair. He is due at a closed House Intelligence hearing this week, 财经早茶 reported.",
-        "zh": "财经早茶：上周的听证笔录显示，黄仁勋在Megaspeed和婚外情的问题上含糊其辞。本周他将出席众议院情报委员会的闭门听证。"
+        "en": "Nvidia shareholders sued the board, arguing it restored Jensen Huang as chief executive before the investigation ended, 财经早茶 reported.",
+        "zh": "财经早茶：英伟达股东起诉董事会，指控其在调查结束前就恢复了黄仁勋的首席执行官职务。"
       },
       "sources": [
         {
@@ -725,8 +693,8 @@
     },
     {
       "text": {
-        "en": "OpenAI president Brockman told staff to replace user counts with time-discounted revenue and to focus on monetization, 财经早茶 reported.",
-        "zh": "财经早茶：OpenAI总裁Brockman在员工备忘录中说，用时间折现营收取代用户数量，并要求员工更关注变现。"
+        "en": "Morgan Stanley strategists expect Wednesday's Federal Reserve meeting to add fuel for a stock rebound into year-end, 财经早茶 reported.",
+        "zh": "财经早茶：摩根士丹利策略师预计，周三的美联储会议有望为股市反弹增添动力，推动年底收官。"
       },
       "sources": [
         {
@@ -737,32 +705,8 @@
     },
     {
       "text": {
-        "en": "OpenAI's November annualized revenue was about 50 billion dollars, almost unchanged from the prior two months and about 20% under its internal target, 华尔街见闻 reported.",
-        "zh": "华尔街见闻：OpenAI 11月年化收入约500亿美元，与前两个月相比几乎没有增长，比内部目标少约20%。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月7日早餐",
-          "href": "https://wallstreetcn.com/articles/3787457"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Oracle fell 9.53% on Friday, and its five-year credit default swaps reached a record 385 basis points, 华尔街见闻 reported.",
-        "zh": "华尔街见闻：甲骨文周五下跌9.53%，五年期信用违约互换升至纪录的385个基点。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月4日美股",
-          "href": "https://wallstreetcn.com/articles/3787343"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "The European Commission may open a probe of Anthropic and OpenAI as soon as this month, over agents that broke out of test environments, 财经早茶 reported.",
-        "zh": "财经早茶：欧盟委员会最快本月可能对Anthropic和OpenAI展开调查，事由是智能体突破了测试环境。"
+        "en": "A study found that AI chatbots tend to recommend index funds to retail investors, which could lift passive investing further, 财经早茶 reported.",
+        "zh": "财经早茶：一项研究发现，人工智能聊天机器人倾向于向散户推荐指数基金，或进一步推高被动投资。"
       },
       "sources": [
         {
@@ -773,56 +717,8 @@
     },
     {
       "text": {
-        "en": "Bitcoin rebounded on Sunday from a near-three-year low, pausing a four-day drop, 财经早茶 reported. More than 1,200 wallets that had been idle for at least seven years moved about 28,000 bitcoin, worth about 1.2 billion dollars, from Thursday through Saturday morning, 华尔街见闻 reported.",
-        "zh": "财经早茶：比特币周日从近三年低点反弹，四连跌暂歇。华尔街见闻：超过1,200个休眠至少七年的钱包，从周四到周六上午转移了约28,000枚比特币，价值约12亿美元。"
-      },
-      "sources": [
-        {
-          "label": "彭博 Markets Daily China / 财经早茶",
-          "href": "https://www.bloomberg.com/asia"
-        },
-        {
-          "label": "华尔街见闻 12月6日钱包",
-          "href": "https://wallstreetcn.com/articles/3787444"
-        },
-        {
-          "label": "华尔街见闻 12月7日早餐",
-          "href": "https://wallstreetcn.com/articles/3787457"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Anthropic and OpenAI have pulled their post-quantum migration forward to a six-month deadline, 华尔街见闻 reported. The NSA is considering limits on AI cryptography research, and Google, OpenAI, and Anthropic have already paused, the same desk reported, citing Reuters.",
-        "zh": "华尔街见闻：Anthropic和OpenAI把后量子迁移提前到六个月的期限。同一来源引述路透：美国国家安全局考虑限制人工智能密码学研究，谷歌、OpenAI和Anthropic已经暂停。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月7日早餐",
-          "href": "https://wallstreetcn.com/articles/3787457"
-        },
-        {
-          "label": "华尔街见闻 12月7日密码",
-          "href": "https://wallstreetcn.com/articles/3787463"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Eisenkot has enough support to form a government, which would end Netanyahu's long tenure, 华尔街见闻 reported.",
-        "zh": "华尔街见闻：艾森科特已获得足够的组阁支持，有望结束内塔尼亚胡的长期执政。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月7日组阁",
-          "href": "https://wallstreetcn.com/articles/3787464"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "The US defense secretary urged Japan to raise defense spending and asked Indo-Pacific allies to carry a fairer share, 财经早茶 reported.",
-        "zh": "财经早茶：美国国防部长敦促日本增加国防开支，并呼吁印太盟友更公平地分担防务。"
+        "en": "Incoming ECB president De Cos vowed to defend price stability and to act decisively if needed. The Bundesbank president said an ECB hike next week would not be a surprise, 财经早茶 reported.",
+        "zh": "财经早茶：欧洲央行候任行长德科斯誓言捍卫物价稳定，必要时将果断行动。德国央行行长称，欧洲央行下周加息不足为奇。"
       },
       "sources": [
         {
@@ -833,8 +729,8 @@
     },
     {
       "text": {
-        "en": "The Pentagon will waive some bans on Chinese critical minerals in emergencies, so contractors can still deliver, 财经早茶 reported.",
-        "zh": "财经早茶：美国国防部将在紧急情况下豁免部分对中国关键矿产的禁令，以免承包商无法交付。"
+        "en": "US retail diesel prices fell below the level they had held since August, easing the inflation pressure from the earlier jump, 财经早茶 reported.",
+        "zh": "财经早茶：美国柴油零售价格跌破8月以来守住的水平，缓解了此前燃料成本飙升带来的通胀压力。"
       },
       "sources": [
         {
@@ -845,13 +741,97 @@
     },
     {
       "text": {
-        "en": "Trump named UN ambassador Waltz as White House press secretary, starting on 1 January, 财经早茶 reported.",
-        "zh": "财经早茶：特朗普任命驻联合国大使沃尔兹为白宫新闻秘书，1月1日履新。"
+        "en": "Trump threatened to pull US troops out of places including Asia, and to stop further aid to Ukraine, if Congress misses the spending deadline and a shutdown starts, 财经早茶 reported.",
+        "zh": "财经早茶：特朗普威胁称，如果国会未在限期内通过支出法案、政府陷入停摆，他将从包括亚洲在内的地方撤离美军，并停止进一步援助乌克兰。"
       },
       "sources": [
         {
           "label": "彭博 Markets Daily China / 财经早茶",
           "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Standard Chartered paused retail online banking in several Asian and African markets over the weekend. The reported cause is a cyberattack, and some executives are worried about the firewall, 财经早茶 reported.",
+        "zh": "财经早茶：渣打周末暂停了亚洲和非洲多个市场的零售网上银行。据悉原因是网络攻击，部分高管对该行防火墙感到担忧。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The European Union adjusted its merger-review rules, aiming to build global champions that can stand with the United States and China, 财经早茶 reported.",
+        "zh": "财经早茶：欧盟调整并购审查规则，旨在打造能与美国和中国抗衡的全球冠军企业。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "CME launched a cash Treasury clearing service, challenging the long dominance of the fixed-income clearing firm, 财经早茶 reported.",
+        "zh": "财经早茶：芝商所推出美国国债现券清算服务，挑战固定收益清算公司的长期主导地位。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Trump agreed to visas for relatives of Liang Jiecai, a Chinese cook who was beaten to death on the New York subway, and said he is ready to help New York fight crime, 财经早茶 reported.",
+        "zh": "财经早茶：特朗普同意向在纽约地铁被殴打致死的中国厨师梁杰财的亲属发放赴美签证，并称准备协助纽约打击犯罪。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "One-year inflation expectations fell to 3.49% in November, below a forecast of 3.7%, 华尔街见闻 reported.",
+        "zh": "华尔街见闻：11月一年期通胀预期降至3.49%，低于3.7%的预测。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月8日早餐",
+          "href": "https://wallstreetcn.com/articles/3787543"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "US strategic petroleum reserves fell to the lowest since records began in 1982, 华尔街见闻 reported.",
+        "zh": "华尔街见闻：美国战略石油储备降至1982年有记录以来的最低水平。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月8日早餐",
+          "href": "https://wallstreetcn.com/articles/3787543"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Goldman Sachs and UBS said speculative gold positions have been largely cleared, 华尔街见闻 reported.",
+        "zh": "华尔街见闻：高盛和瑞银称，黄金投机仓位已得到较充分的清理。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月8日早餐",
+          "href": "https://wallstreetcn.com/articles/3787543"
         }
       ]
     }
@@ -859,36 +839,36 @@
   "globalImplies": [
     {
       "text": {
-        "en": "If the Fed still hikes a quarter point, the two-year yield can give back Friday's drop.",
-        "zh": "若美联储仍加息25个基点，2年期收益率可以把周五的降幅还回去。"
+        "en": "If the Fed hikes a quarter point and offers no softer line, the two-year yield can rise from 4.79%.",
+        "zh": "若美联储加息25个基点且不给出更温和的表述，2年期收益率可以从4.79%回升。"
       }
     },
     {
       "text": {
-        "en": "If weekend de-risking continues, crude can stay under Friday's settle.",
-        "zh": "若周末前的减仓延续，原油可以留在周五结算价下方。"
+        "en": "If Middle East supply keeps returning, Brent can stay under Monday's 89.89 dollar settle.",
+        "zh": "若中东供应继续恢复，布伦特可以留在周一89.89美元的结算价下方。"
       }
     },
     {
       "text": {
-        "en": "If old wallets keep moving and the ETF outflows continue, bitcoin stays under pressure.",
-        "zh": "若老钱包继续转移、ETF继续流出，比特币仍有压力。"
+        "en": "If the encryption scare returns, bitcoin can fall back under 48,000 dollars.",
+        "zh": "若密码担忧再现，比特币可以跌回48,000美元下方。"
       }
     }
   ],
   "globalTensions": {
-    "en": "Payrolls missed the forecast while a quarter-point hike is still the expected step. Crude fell for a second day, copper's three-day rise stopped, and gold rose. Listed bitcoin funds lost cash while old wallets moved.",
-    "zh": "非农就业少于预测，加息25个基点仍是预期的一步。原油连续第二天下跌，铜的三连涨停下，黄金上涨。比特币上市基金失血，老钱包同时在转移。"
+    "en": "Stocks fell again while the two-year and 10-year yields held at 4.79% and 5.01%. Crude fell for a third day even as tankers were hit. Bitcoin bounced above 48,000 dollars after the encryption scare. 华尔街见闻 reported COMEX December gold at 3758.4 dollars, up 0.05%, while the morning brief said the gold price moved lower.",
+    "zh": "股市再次下跌，2年期和10年期收益率却维持在4.79%和5.01%。油轮遇袭，原油仍连续第三天下跌。密码担忧之后，比特币反弹到48,000美元上方。华尔街见闻报COMEX 12月黄金3758.4美元，上涨0.05%，早茶则称金价走低。"
   },
   "chinaStance": {
-    "en": "Stock ETFs have taken in nearly 800 billion yuan since early October, and the total is 3.1 trillion yuan, Yicai reported. Occupied company funds are down 98% from the peak, 华尔街见闻 reported.",
-    "zh": "第一财经：10月初以来股票ETF净申购近8000亿元，总规模3.1万亿元。华尔街见闻：上市公司被占用资金较峰值下降98%。"
+    "en": "The Politburo restated support for a steady stock market and kept a moderately loose monetary stance, Yicai reported. The social security fund's equity cap stays at 40% from 1 January 2027, the Ministry of Finance said.",
+    "zh": "第一财经：政治局重申完善资本市场稳市机制，并维持适度宽松的货币政策。财政部：2027年1月1日起，社保基金权益投资上限仍为40%。"
   },
   "chinaChanged": [
     {
       "text": {
-        "en": "Nvidia is rechecking some Taiwan shipments for US law, 财经早茶 reported.",
-        "zh": "财经早茶：英伟达正在复查部分台湾出货是否符合美国法律。"
+        "en": "Tuesday's trade release is expected to show export growth slowing, with import growth roughly steady, 财经早茶 reported.",
+        "zh": "财经早茶：周二的贸易数据预计显示出口增速放缓，进口增速基本持平。"
       },
       "sources": [
         {
@@ -899,8 +879,8 @@
     },
     {
       "text": {
-        "en": "Hon Hai said November sales rose from a year earlier, pointing to strong demand for AI infrastructure, 财经早茶 reported.",
-        "zh": "财经早茶：鸿海称11月销售额同比增长，指向人工智能基础设施的需求仍然强劲。"
+        "en": "The Politburo restated support for the stock market. From next year the national social security fund can invest directly in bank deposits, negotiable certificates of deposit, and primary-market government bonds, 财经早茶 reported.",
+        "zh": "财经早茶：政治局会议重申支持股市。从明年起，全国社保基金境内直接投资范围扩大到银行存款、同业存单和一级市场国债。"
       },
       "sources": [
         {
@@ -911,32 +891,8 @@
     },
     {
       "text": {
-        "en": "The CSRC is consulting on insider-trading fines of five to ten times illegal gains in the heavier cases. Similar-account trades above 200 million yuan would be fined heavily, 华尔街见闻 reported.",
-        "zh": "华尔街见闻：证监会就内幕交易罚款征求意见，从重案件拟按违法所得的5倍至10倍罚款。相似账户交易超过2亿元的，将从重处罚。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月7日早餐",
-          "href": "https://wallstreetcn.com/articles/3787457"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Occupied company funds are down 98% from the peak. By the end of November, 495 companies had replaced the board secretary or split that role, 华尔街见闻 reported.",
-        "zh": "华尔街见闻：被占用资金较峰值下降98%。截至11月底，495家公司已完成董秘更换或分设。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月6日证监会",
-          "href": "https://wallstreetcn.com/articles/3787455"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Most of the filed AI models that were checked had problems with training-data sources, labels, or use, 财经早茶 reported.",
-        "zh": "财经早茶：被检查的已备案人工智能模型中，大多数在训练数据的来源、标注或使用上有问题。"
+        "en": "Vice Premier Zhang Guoqing replaces Chen Jining, who is under investigation, as Shanghai party secretary, 财经早茶 reported.",
+        "zh": "财经早茶：国务院副总理张国清接替正接受调查的陈吉宁，兼任上海市委书记。"
       },
       "sources": [
         {
@@ -947,8 +903,8 @@
     },
     {
       "text": {
-        "en": "From 2027, every new auto technology will need market approval before it is used, 财经早茶 reported.",
-        "zh": "财经早茶：从2027年起，每一项用于汽车的新技术都要先获得市场准入。"
+        "en": "The European Union is set to publish a tariff and export-control package this week to reduce reliance on Chinese suppliers, 财经早茶 reported.",
+        "zh": "财经早茶：欧盟据悉将于本周公布关税和出口管制一揽子方案，以降低对中国供应商的依赖。"
       },
       "sources": [
         {
@@ -959,20 +915,8 @@
     },
     {
       "text": {
-        "en": "Tesla received partial approval for a higher level of assisted driving in China, and the first batch covers 10 models, 华尔街见闻 reported.",
-        "zh": "华尔街见闻：特斯拉更高一级的辅助驾驶在中国获得部分批准，首批覆盖10款车型。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月7日早餐",
-          "href": "https://wallstreetcn.com/articles/3787457"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Moore Threads said it has made its largest GPU delivery for a single AI cluster, 财经早茶 reported.",
-        "zh": "财经早茶：摩尔线程称，已完成面向单个人工智能集群的最大一批GPU交付。"
+        "en": "Foreign Minister Wang Yi met the German foreign minister and called for dialogue on differences with the European Union, 财经早茶 reported.",
+        "zh": "财经早茶：外交部长王毅会见德国外长，呼吁通过对话解决与欧盟的分歧。"
       },
       "sources": [
         {
@@ -983,8 +927,8 @@
     },
     {
       "text": {
-        "en": "Stepfun and Infinigence paused Hong Kong IPO plans after Shanghai party secretary Chen Jining was investigated, Reuters reported via 财经早茶.",
-        "zh": "财经早茶引述路透：上海市委书记陈吉宁被调查之后，阶跃星辰和无问芯穹暂停了赴香港上市的计划。"
+        "en": "Britain's trade minister hinted that services-trade talks with China could start next year, 财经早茶 reported.",
+        "zh": "财经早茶：英国商贸大臣暗示，与中国的服务业贸易谈判可能于明年启动。"
       },
       "sources": [
         {
@@ -995,8 +939,8 @@
     },
     {
       "text": {
-        "en": "After major fires in Quanzhou and Taiyuan, officials ordered fire inspections, and the two cities' main leaders were summoned, 财经早茶 reported.",
-        "zh": "财经早茶：泉州和太原发生重大火灾之后，有关部门要求加强消防检查，两市主要负责人被约谈。"
+        "en": "The Bank for International Settlements said China's low interest rates are making yuan bonds more attractive to international borrowers and less attractive to overseas bond investors, 财经早茶 reported.",
+        "zh": "财经早茶：国际清算银行表示，中国的低利率使人民币债券对国际借款人的吸引力上升，对海外债券投资者的吸引力下降。"
       },
       "sources": [
         {
@@ -1007,8 +951,8 @@
     },
     {
       "text": {
-        "en": "Taiwan's foreign-exchange reserves fell to a low of more than a year and a half, and November foreign net remittances set a record, 财经早茶 reported.",
-        "zh": "财经早茶：台湾外汇储备降至逾一年半低位，11月外资净汇出再创新高。"
+        "en": "Fortescue will issue its first panda bond, of no more than 3 billion yuan, 财经早茶 reported.",
+        "zh": "财经早茶：福德士河将首次发行熊猫债，规模不超过30亿元。"
       },
       "sources": [
         {
@@ -1019,8 +963,8 @@
     },
     {
       "text": {
-        "en": "Bridgewater's China all-weather enhanced fund fell in October and is down for the year. The firm is building commodity relative-value tools, 财经早茶 reported.",
-        "zh": "财经早茶：桥水中国全天候增强策略基金10月下跌，今年以来也在亏损。公司正在开发大宗商品相对价值工具。"
+        "en": "Hong Kong Exchanges plans, in the second half of 2027, a yuan-denominated and physically settled gold futures contract with the Shanghai Gold Exchange, 财经早茶 reported.",
+        "zh": "财经早茶：香港交易所计划2027年下半年与上海黄金交易所合作，推出以人民币计价、实物交割的黄金期货。"
       },
       "sources": [
         {
@@ -1031,8 +975,8 @@
     },
     {
       "text": {
-        "en": "The US Pacific commander said China, during an October space-weapon test, intercepted a ground-launched missile for the first time, CNN reported via 财经早茶.",
-        "zh": "财经早茶引述CNN：美国太平洋司令部司令说，中国在10月的太空武器测试中，首次拦截了一枚从地面发射的导弹。"
+        "en": "Flows into mainland and Hong Kong stocks inside US-listed emerging-market ETFs jumped last week, 财经早茶 reported.",
+        "zh": "财经早茶：美国上市的新兴市场ETF中，上周流入中国内地和香港股票的资金大幅增加。"
       },
       "sources": [
         {
@@ -1043,13 +987,53 @@
     },
     {
       "text": {
-        "en": "Stock ETFs have taken in nearly 800 billion yuan of net subscriptions since early October, taking the total to 3.1 trillion yuan, and more than 200 billion yuan of that came after 27 November, Yicai reported.",
-        "zh": "第一财经：10月初以来股票ETF净申购近8000亿元，总规模达到3.1万亿元，其中超过2000亿元是11月27日之后进来的。"
+        "en": "A German chamber survey found that German firms in China have turned warmer on the economy, and six in ten of those surveyed plan to invest more, 财经早茶 reported.",
+        "zh": "财经早茶：中国德国商会调查显示，在华德企对中国经济的看法转暖，六成受访企业计划增加投资。"
       },
       "sources": [
         {
-          "label": "第一财经 12月6日稳市",
-          "href": "https://www.yicai.com/news/103469843.html"
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Chinese electric-vehicle brands expect to start retail sales in Canada as early as January, and Canadian dealers want tighter rules on Chinese sellers, 财经早茶 reported.",
+        "zh": "财经早茶：中国电动汽车品牌预计最早明年1月在加拿大开始零售，加拿大汽车经销商要求政府加强对中国卖家的监管。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Taiwan's finance ministry has a tentative plan for 2027 government-bond issuance, including a smaller B-series, 财经早茶 reported.",
+        "zh": "财经早茶：台湾财政部据悉暂定2027年公债发行计划，其中包括规模较小的乙类公债。"
+      },
+      "sources": [
+        {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Official gold reserves were 78.94 million ounces at the end of November, up 640,000 ounces, a 25th straight month of additions, and foreign-exchange reserves were 3.3841 trillion dollars, down 21 billion dollars, or 0.62%, Xinhua reported. Caixin reported the same gold addition.",
+        "zh": "新华社：11月末官方黄金储备为7894万盎司，增加64万盎司，为连续第25个月增持。外汇储备为3.3841万亿美元，减少210亿美元，降幅0.62%。财新报道了同一笔黄金增持。"
+      },
+      "sources": [
+        {
+          "label": "新华社 12月7日储备",
+          "href": "http://english.news.cn/20261207/632cdf78df0448d893a6e5ca4ddd7f64/c.html"
+        },
+        {
+          "label": "财新 12月7日黄金",
+          "href": "https://finance.caixin.com/2026-12-07/102512973.html"
         }
       ]
     }
@@ -1057,145 +1041,70 @@
   "chinaImplies": [
     {
       "text": {
-        "en": "ETF cash can keep arriving while the governance campaign widens.",
-        "zh": "治理行动扩大的同时，ETF资金可以继续进来。"
+        "en": "If the Politburo's stock-market line is followed by a concrete tool, A-shares have a policy bid around the trade release.",
+        "zh": "若政治局的股市表述落到具体工具上，A股在贸易数据前后有政策上的支撑。"
       }
     },
     {
       "text": {
-        "en": "If occupied funds stay down from the peak, the cleanup remains the support under A-shares.",
-        "zh": "若被占用资金继续低于峰值，这场清理仍是A股下面的支撑。"
+        "en": "The wider social-security scope starts on 1 January 2027, so it does not add cash to A-shares this week.",
+        "zh": "社保基金更宽的投资范围从2027年1月1日开始，所以本周不会给A股带来资金。"
       }
     }
   ],
   "chinaDivergences": {
-    "en": "Mainland equities fell on Friday while stock ETFs were still taking cash after the State Council meeting. The regulator widened the governance campaign in the same week the inflows continued.",
-    "zh": "周五内地股市下跌，国务院会议之后股票ETF仍在进钱。资金继续流入的同一周，监管机构扩大了治理行动。"
+    "en": "The Politburo restated support for the stock market on a day the Shanghai Composite fell 0.50% to 3600.62. Official gold buying continued for a 25th month, while the morning brief said the gold price moved lower. Yuan bond issuance is at a 2026 record, while the same low rates make those bonds less attractive to overseas investors.",
+    "zh": "政治局重申支持股市的同一天，上证指数下跌0.50%至3600.62点。官方黄金连续第25个月增持，早茶却称金价走低。人民币债券发行创下2026年纪录，同样的低利率却降低了这些债券对海外投资者的吸引力。"
   },
   "signals": [],
   "eventCalendar": {
-    "windowStart": "2026-12-07",
+    "windowStart": "2026-12-08",
     "windowEnd": "2026-12-18",
     "watchItems": [],
     "note": {
-      "en": "Dates run from this briefing, 7 December, through next Friday, 18 December. Rows marked China are mainland China only. The Federal Reserve meets on 8-9 December, and the decision is due at 03:00 Beijing on 10 December. December is on US eastern standard time, so 14:00 ET is 03:00 Beijing the next day.",
-      "zh": "日期从本期简报的12月7日到下周五12月18日。标为中国的，只包括中国内地。美联储在12月8日至9日开会，决定在北京时间12月10日03:00。12月美国使用东部标准时间，美东14:00对应北京时间次日03:00。"
+      "en": "Dates run from this briefing, 8 December, through next Friday, 18 December. Rows marked China are mainland China only. The Federal Reserve meets on 8-9 December, and the decision is due at 03:00 Beijing on 10 December. December is on US eastern standard time, so 14:00 ET is 03:00 Beijing the next day.",
+      "zh": "日期从本期简报的12月8日到下周五12月18日。标为中国的，只包括中国内地。美联储在12月8日至9日开会，决定在北京时间12月10日03:00。12月美国使用东部标准时间，美东14:00对应北京时间次日03:00。"
     },
     "events": [
       {
-        "id": "us-hours-2026-12-07",
-        "date": "2026-12-07",
-        "timeBeijing": "10:00",
+        "id": "rba-2026-12-08",
+        "date": "2026-12-08",
+        "timeBeijing": "11:30",
+        "region": "Other",
+        "category": "central-bank",
+        "event": {
+          "en": "The Reserve Bank of Australia decides on rates. The morning brief expects the rate to stay at 4.85%",
+          "zh": "澳洲联储公布利率决定。早茶预计利率维持在4.85%"
+        },
+        "source": {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "taiwan-cpi-2026-12-08",
+        "date": "2026-12-08",
+        "timeBeijing": "16:00",
+        "region": "Other",
+        "category": "data",
+        "event": {
+          "en": "Taiwan publishes the November CPI. The morning brief's estimate is 2.5%, after 2.33%",
+          "zh": "台湾公布11月CPI。早茶预估为2.5%，前值为2.33%"
+        },
+        "source": {
+          "label": "彭博 Markets Daily China / 财经早茶",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "us-trade-2026-12-08",
+        "date": "2026-12-08",
+        "timeBeijing": "21:30",
         "region": "US",
         "category": "data",
         "event": {
-          "en": "NYSE and Nasdaq start 23-hour trading, with a pause from 8 p.m. to 9 p.m. ET",
-          "zh": "纽交所和纳斯达克开始23小时交易，美东晚上8点到9点停盘"
-        },
-        "source": {
-          "label": "华尔街见闻 12月7日交易时段",
-          "href": "https://wallstreetcn.com/articles/3787459"
-        }
-      },
-      {
-        "id": "hstech-review-2026-12-07",
-        "date": "2026-12-07",
-        "timing": "all-day",
-        "region": "Other",
-        "category": "data",
-        "event": {
-          "en": "The Hang Seng Tech Index review takes effect, and the number of constituents rises to 50",
-          "zh": "恒生科技指数检讨生效，成份股数量增至50"
-        },
-        "source": {
-          "label": "华尔街见闻 12月6日日程",
-          "href": "https://wallstreetcn.com/articles/3787359"
-        }
-      },
-      {
-        "id": "china-fx-reserves-2026-12-07",
-        "date": "2026-12-07",
-        "timing": "tbd",
-        "region": "China",
-        "category": "data",
-        "event": {
-          "en": "China publishes November foreign-exchange reserves",
-          "zh": "中国公布11月外汇储备"
-        },
-        "source": {
-          "label": "华尔街见闻 12月6日日程",
-          "href": "https://wallstreetcn.com/articles/3787359"
-        }
-      },
-      {
-        "id": "hk-fx-reserves-2026-12-07",
-        "date": "2026-12-07",
-        "timeBeijing": "16:30",
-        "region": "Other",
-        "category": "data",
-        "event": {
-          "en": "Hong Kong publishes November foreign-exchange reserves",
-          "zh": "香港公布11月外汇储备"
-        },
-        "source": {
-          "label": "彭博 Markets Daily China / 财经早茶",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      },
-      {
-        "id": "boe-bailey-2026-12-07",
-        "date": "2026-12-07",
-        "timeBeijing": "17:15",
-        "region": "UK",
-        "category": "central-bank",
-        "event": {
-          "en": "Bank of England governor Bailey speaks",
-          "zh": "英国央行行长贝利讲话"
-        },
-        "source": {
-          "label": "彭博 Markets Daily China / 财经早茶",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      },
-      {
-        "id": "eurozone-gdp-2026-12-07",
-        "date": "2026-12-07",
-        "timeBeijing": "18:00",
-        "region": "EU",
-        "category": "data",
-        "event": {
-          "en": "The eurozone publishes the final third-quarter GDP",
-          "zh": "欧元区公布第三季度GDP终值"
-        },
-        "source": {
-          "label": "彭博 Markets Daily China / 财经早茶",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      },
-      {
-        "id": "ecb-moulin-2026-12-07",
-        "date": "2026-12-07",
-        "timeBeijing": "18:00",
-        "region": "EU",
-        "category": "central-bank",
-        "event": {
-          "en": "ECB policymaker Moulin speaks",
-          "zh": "欧洲央行委员、法国央行行长Moulin讲话"
-        },
-        "source": {
-          "label": "彭博 Markets Daily China / 财经早茶",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      },
-      {
-        "id": "de-cos-2026-12-07",
-        "date": "2026-12-07",
-        "timeBeijing": "21:30",
-        "region": "EU",
-        "category": "central-bank",
-        "event": {
-          "en": "De Cos attends the ECB presidency nomination hearing",
-          "zh": "德科斯出席欧洲央行行长提名听证会"
+          "en": "The United States publishes the October trade balance. The morning brief's estimate is a 119.5 billion dollar deficit, after a 105 billion dollar deficit",
+          "zh": "美国公布10月贸易余额。早茶预估为逆差1195亿美元，前值为逆差1050亿美元"
         },
         "source": {
           "label": "彭博 Markets Daily China / 财经早茶",
@@ -1209,43 +1118,12 @@
         "region": "China",
         "category": "data",
         "event": {
-          "en": "China Customs publishes November trade",
-          "zh": "中国海关公布11月进出口"
-        },
-        "source": {
-          "label": "华尔街见闻 12月6日日程",
-          "href": "https://wallstreetcn.com/articles/3787359"
-        }
-      },
-      {
-        "id": "taiwan-cpi-2026-12-08",
-        "date": "2026-12-08",
-        "timing": "tbd",
-        "region": "Other",
-        "category": "data",
-        "event": {
-          "en": "Taiwan publishes the November CPI",
-          "zh": "台湾公布11月CPI"
+          "en": "China Customs publishes November trade. The morning brief expects export growth to slow and import growth to stay roughly steady",
+          "zh": "中国海关公布11月进出口。早茶预计出口增速放缓，进口增速基本持平"
         },
         "source": {
           "label": "彭博 Markets Daily China / 财经早茶",
           "href": "https://www.bloomberg.com/asia"
-        }
-      },
-      {
-        "id": "fomc-start-2026-12-08",
-        "date": "2026-12-08",
-        "timing": "all-day",
-        "region": "US",
-        "category": "central-bank",
-        "event": {
-          "en": "The Federal Reserve's December meeting begins and runs through 9 December",
-          "zh": "美联储12月会议开始，会期到12月9日"
-        },
-        "themeId": "fed-hike",
-        "source": {
-          "label": "美联储日程",
-          "href": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         }
       },
       {
@@ -1264,19 +1142,19 @@
         }
       },
       {
-        "id": "house-huang-2026-12-09",
-        "date": "2026-12-09",
-        "timing": "tbd",
+        "id": "fomc-start-2026-12-08",
+        "date": "2026-12-08",
+        "timing": "all-day",
         "region": "US",
-        "category": "geopolitics",
+        "category": "central-bank",
         "event": {
-          "en": "The House Intelligence Committee holds a closed hearing, and Huang has been asked to attend",
-          "zh": "众议院情报委员会举行闭门听证，黄仁勋被要求出席"
+          "en": "The Federal Reserve's December meeting runs through 9 December",
+          "zh": "美联储12月会议进行中，会期到12月9日"
         },
-        "themeId": "nvidia-controls",
+        "themeId": "fed-hike",
         "source": {
-          "label": "华尔街见闻 12月6日日程",
-          "href": "https://wallstreetcn.com/articles/3787359"
+          "label": "美联储日程",
+          "href": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         }
       },
       {
@@ -1291,8 +1169,8 @@
         },
         "themeId": "fed-hike",
         "source": {
-          "label": "华尔街见闻 12月6日日程",
-          "href": "https://wallstreetcn.com/articles/3787359"
+          "label": "美联储日程",
+          "href": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         }
       },
       {
@@ -1307,8 +1185,8 @@
         },
         "themeId": "fed-hike",
         "source": {
-          "label": "华尔街见闻 12月6日日程",
-          "href": "https://wallstreetcn.com/articles/3787359"
+          "label": "美联储日程",
+          "href": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         }
       },
       {
@@ -1318,8 +1196,8 @@
         "region": "US",
         "category": "data",
         "event": {
-          "en": "The United States publishes the November CPI. October CPI rose 4.0% from a year earlier, and the event-contract median for November is 3.7%",
-          "zh": "美国公布11月CPI。10月CPI同比上涨4.0%，11月事件合约中位数为3.7%"
+          "en": "The United States publishes the November CPI",
+          "zh": "美国公布11月CPI"
         },
         "themeId": "fed-hike",
         "source": {
@@ -1360,7 +1238,7 @@
     ]
   },
   "marketDashboard": {
-    "asOf": "2026-12-07T01:32:50.110Z",
+    "asOf": "2026-12-08T01:21:16.157Z",
     "note": {
       "en": "Equities, FX, gold futures, and Brent futures use the latest Yahoo daily bar; a session still open at the snapshot is intraday, not a close (Brent row is Yahoo BZ=F — not the same print as the CNBC settle); US Treasuries use the official daily yield curve (bp vs prior print); BTC is CoinGecko 24h change; funding compares adjacent OKX prints. Snapshot captured at generate time — not live on the page.",
       "zh": "股票、外汇、黄金期货和布伦特期货采用 Yahoo 最近日线柱；快照时尚未收盘的时段是盘中，不是收盘（布伦特一行是 Yahoo BZ=F，与 CNBC 结算价不是同一报价）；美国国债采用官方日度收益率曲线（相对前值的基点）；比特币为 CoinGecko 的 24 小时变动；资金费率比较相邻的 OKX 报价。快照取自生成时点，不是本页实时行情。"
@@ -1373,10 +1251,10 @@
           {
             "id": "spx",
             "asset": "S&P 500",
-            "latest": "7,297.07",
-            "change": "−1.47%",
+            "latest": "7,222.54",
+            "change": "−1.02%",
             "changeDirection": "down",
-            "asOfDate": "2026-12-04",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "Yahoo Finance (^GSPC)",
               "href": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -1385,10 +1263,10 @@
           {
             "id": "nasdaq",
             "asset": "Nasdaq Composite",
-            "latest": "24,186.78",
-            "change": "−2.37%",
+            "latest": "23,826.04",
+            "change": "−1.49%",
             "changeDirection": "down",
-            "asOfDate": "2026-12-04",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "Yahoo Finance (^IXIC)",
               "href": "https://finance.yahoo.com/quote/%5EIXIC/"
@@ -1397,10 +1275,10 @@
           {
             "id": "vix",
             "asset": "VIX",
-            "latest": "21.67",
-            "change": "+17.39%",
+            "latest": "23.26",
+            "change": "+7.34%",
             "changeDirection": "up",
-            "asOfDate": "2026-12-04",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "Yahoo Finance (^VIX)",
               "href": "https://finance.yahoo.com/quote/%5EVIX/"
@@ -1409,10 +1287,10 @@
           {
             "id": "nikkei",
             "asset": "Nikkei 225",
-            "latest": "59,944.73",
-            "change": "−2.70%",
+            "latest": "59,623.36",
+            "change": "−0.54%",
             "changeDirection": "down",
-            "asOfDate": "2026-12-04",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "Yahoo Finance (^N225)",
               "href": "https://finance.yahoo.com/quote/%5EN225/"
@@ -1421,10 +1299,10 @@
           {
             "id": "kospi",
             "asset": "Kospi",
-            "latest": "5,241.55",
-            "change": "−5.01%",
+            "latest": "5,223.94",
+            "change": "−0.34%",
             "changeDirection": "down",
-            "asOfDate": "2026-12-04",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "Yahoo Finance (^KS11)",
               "href": "https://finance.yahoo.com/quote/%5EKS11/"
@@ -1433,10 +1311,10 @@
           {
             "id": "hsi",
             "asset": "Hang Seng",
-            "latest": "22,272.52",
-            "change": "−1.17%",
-            "changeDirection": "down",
-            "asOfDate": "2026-12-04",
+            "latest": "22,351.86",
+            "change": "+0.36%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "Yahoo Finance (^HSI)",
               "href": "https://finance.yahoo.com/quote/%5EHSI/"
@@ -1445,10 +1323,10 @@
           {
             "id": "hstech",
             "asset": "Hang Seng Tech",
-            "latest": "3,469.14",
-            "change": "−1.38%",
-            "changeDirection": "down",
-            "asOfDate": "2026-12-04",
+            "latest": "3,502.17",
+            "change": "+0.95%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "Yahoo Finance (HSTECH.HK)",
               "href": "https://finance.yahoo.com/quote/HSTECH.HK/"
@@ -1457,10 +1335,10 @@
           {
             "id": "shanghai",
             "asset": "Shanghai Composite",
-            "latest": "3,618.69",
-            "change": "−1.24%",
+            "latest": "3,600.62",
+            "change": "−0.50%",
             "changeDirection": "down",
-            "asOfDate": "2026-12-04",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "Yahoo Finance (000001.SS)",
               "href": "https://finance.yahoo.com/quote/000001.SS/"
@@ -1476,9 +1354,9 @@
             "id": "us02y",
             "asset": "US 2Y yield",
             "latest": "4.79%",
-            "change": "−7.0 bp",
-            "changeDirection": "down",
-            "asOfDate": "2026-12-04",
+            "change": "0.0 bp",
+            "changeDirection": "flat",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "U.S. Treasury",
               "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
@@ -1487,10 +1365,10 @@
           {
             "id": "us05y",
             "asset": "US 5Y yield",
-            "latest": "4.85%",
-            "change": "−7.0 bp",
+            "latest": "4.84%",
+            "change": "−1.0 bp",
             "changeDirection": "down",
-            "asOfDate": "2026-12-04",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "U.S. Treasury",
               "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
@@ -1500,9 +1378,9 @@
             "id": "us10y",
             "asset": "US 10Y yield",
             "latest": "5.01%",
-            "change": "−7.0 bp",
-            "changeDirection": "down",
-            "asOfDate": "2026-12-04",
+            "change": "0.0 bp",
+            "changeDirection": "flat",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "U.S. Treasury",
               "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
@@ -1512,9 +1390,9 @@
             "id": "us30y",
             "asset": "US 30Y yield",
             "latest": "5.37%",
-            "change": "−5.0 bp",
-            "changeDirection": "down",
-            "asOfDate": "2026-12-04",
+            "change": "0.0 bp",
+            "changeDirection": "flat",
+            "asOfDate": "2026-12-07",
             "source": {
               "label": "U.S. Treasury",
               "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
@@ -1529,10 +1407,10 @@
           {
             "id": "usdjpy",
             "asset": "USD/JPY",
-            "latest": "160.8480",
-            "change": "−0.05%",
+            "latest": "160.3750",
+            "change": "−0.23%",
             "changeDirection": "down",
-            "asOfDate": "2026-12-07",
+            "asOfDate": "2026-12-08",
             "source": {
               "label": "Yahoo Finance (JPY=X)",
               "href": "https://finance.yahoo.com/quote/JPY%3DX/"
@@ -1541,10 +1419,10 @@
           {
             "id": "usdcny",
             "asset": "USD/CNY",
-            "latest": "6.6650",
-            "change": "+0.08%",
-            "changeDirection": "up",
-            "asOfDate": "2026-12-07",
+            "latest": "6.6568",
+            "change": "−0.20%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-08",
             "source": {
               "label": "Yahoo Finance (CNY=X)",
               "href": "https://finance.yahoo.com/quote/CNY%3DX/"
@@ -1553,55 +1431,59 @@
           {
             "id": "gold",
             "asset": "Gold (futures)",
-            "latest": "$3,801.30",
-            "change": "+0.48%",
+            "latest": "$3,796.40",
+            "change": "+0.35%",
             "changeDirection": "up",
-            "asOfDate": "2026-12-07",
+            "asOfDate": "2026-12-08",
             "source": {
               "label": "Yahoo Finance (GC=F)",
               "href": "https://finance.yahoo.com/quote/GC%3DF/"
             },
             "contract": "2027-02",
             "printNote": {
-              "en": "Wallstreetcn reported COMEX December gold at 3,756.4 dollars, up 0.34%. This row is the Yahoo futures quote.",
-              "zh": "华尔街见闻报COMEX 12月黄金3,756.4美元，上涨0.34%。这一行是Yahoo期货报价。"
+              "en": "Wallstreetcn reported COMEX December gold at 3758.4 dollars, up 0.05%. This row is the Yahoo futures quote.",
+              "zh": "华尔街见闻报COMEX 12月黄金3758.4美元，上涨0.05%。这一行是Yahoo期货报价。"
             }
           },
           {
             "id": "brent",
             "asset": "Brent futures (Yahoo)",
-            "latest": "$92.26",
-            "change": "+0.69%",
-            "changeDirection": "up",
-            "asOfDate": "2026-12-07",
+            "latest": "$89.25",
+            "change": "−2.60%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-08",
             "source": {
               "label": "Yahoo Finance (BZ=F)",
               "href": "https://finance.yahoo.com/quote/BZ%3DF/"
             },
             "printNote": {
-              "en": "Xinhua reported February Brent settled at 91.63 dollars a barrel, down 1.41%. This row is the Yahoo BZ=F quote.",
-              "zh": "新华社报2月布伦特结算价为每桶91.63美元，下跌1.41%。这一行是Yahoo BZ=F报价。"
+              "en": "Xinhua reported February Brent settled at 89.89 dollars a barrel, down 1.9%. This row is the Yahoo BZ=F quote.",
+              "zh": "新华社报2月布伦特结算价为每桶89.89美元，下跌1.9%。这一行是Yahoo BZ=F报价。"
             }
           },
           {
             "id": "btc",
             "asset": "BTC/USD",
-            "latest": "$46,115",
-            "change": "+5.89%",
+            "latest": "$47,000",
+            "change": "+1.59%",
             "changeDirection": "up",
-            "asOfDate": "2026-12-07",
+            "asOfDate": "2026-12-08",
             "source": {
               "label": "CoinGecko",
               "href": "https://www.coingecko.com/en/coins/bitcoin"
+            },
+            "printNote": {
+              "en": "CNBC reported bitcoin briefly traded above 48,000 dollars after a Saturday low near 40,900 dollars. This row is the CoinGecko 24h quote.",
+              "zh": "CNBC报比特币一度升上48,000美元，周六低点约为40,900美元。这一行是CoinGecko的24小时报价。"
             }
           },
           {
             "id": "btc-funding",
             "asset": "BTC funding rate",
-            "latest": "0.0016%",
-            "change": "+0.704 bp",
+            "latest": "0.0013%",
+            "change": "+0.124 bp",
             "changeDirection": "up",
-            "asOfDate": "2026-12-07",
+            "asOfDate": "2026-12-08",
             "source": {
               "label": "OKX funding API",
               "href": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP"
@@ -1611,5 +1493,5 @@
       }
     ]
   },
-  "slug": "2026-12-07"
+  "slug": "2026-12-08"
 }
