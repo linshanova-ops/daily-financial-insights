@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-08T01:03:41.266Z",
+  "at": "2026-12-08T01:25:04.434Z",
   "briefingDate": "2026-12-08",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-08.md",
-      "subject": "彭博财经早茶: 特斯拉SpaceX合并告吹；中国出口料放缓",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6523,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-08.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-08.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 特斯拉SpaceX合并告吹；中国出口料放缓",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-08.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶：美国非农就业大跌眼镜；英伟达推迟提交季报",
