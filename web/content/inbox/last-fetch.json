@@ -1,25 +1,17 @@
 {
-  "at": "2026-12-09T01:06:12.005Z",
+  "at": "2026-12-09T01:29:22.378Z",
   "briefingDate": "2026-12-09",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-09.md",
-      "subject": "彭博财经早茶: 美指控串谋转运英伟达芯片；中国通胀料降",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6894,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-09.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-09.png"
+      "skipped": true
     },
     {
       "sourceId": "glassnode-insights",
       "path": "web/content/inbox/glassnode-insights/2026-W50.md",
-      "subject": "A Crisis of Faith: Bitcoin holders took the largest dollar losses ever",
-      "from": "\"Glassnode\" <insights@glassnode.com>",
-      "chars": 3079,
-      "mailbox": "[Gmail]/All Mail"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -78,6 +70,16 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 美指控串谋转运英伟达芯片；中国通胀料降",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-09.md"
+    },
+    {
+      "reason": "weekly-exists",
+      "subject": "A Crisis of Faith: Bitcoin holders took the largest dollar losses ever",
+      "path": "web/content/inbox/glassnode-insights/2026-W50.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 特斯拉SpaceX合并告吹；中国出口料放缓",
