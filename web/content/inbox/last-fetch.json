@@ -1,8 +1,26 @@
 {
-  "at": "2026-12-08T11:31:29.343Z",
-  "briefingDate": "2026-12-08",
+  "at": "2026-12-09T01:06:12.005Z",
+  "briefingDate": "2026-12-09",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-09.md",
+      "subject": "彭博财经早茶: 美指控串谋转运英伟达芯片；中国通胀料降",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6894,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-09.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-09.png"
+    },
+    {
+      "sourceId": "glassnode-insights",
+      "path": "web/content/inbox/glassnode-insights/2026-W50.md",
+      "subject": "A Crisis of Faith: Bitcoin holders took the largest dollar losses ever",
+      "from": "\"Glassnode\" <insights@glassnode.com>",
+      "chars": 3079,
+      "mailbox": "[Gmail]/All Mail"
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-08.md",
@@ -34,11 +52,6 @@
       "skipped": true
     },
     {
-      "sourceId": "glassnode-insights",
-      "path": "web/content/inbox/glassnode-insights/2026-W49.md",
-      "skipped": true
-    },
-    {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-01.md",
       "skipped": true
@@ -61,11 +74,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-25.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-24.md",
       "skipped": true
     }
   ],
@@ -101,9 +109,9 @@
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-02.md"
     },
     {
-      "reason": "weekly-exists",
+      "reason": "weekly-duplicate",
       "subject": "Bitcoin is back at support, and capitulation signals are piling up",
-      "path": "web/content/inbox/glassnode-insights/2026-W49.md"
+      "from": "\"Glassnode\" <insights@glassnode.com>"
     },
     {
       "reason": "exists-keep",
@@ -144,16 +152,6 @@
       "reason": "weekly-duplicate",
       "subject": "Bitcoin fell first, stocks are following",
       "from": "\"Glassnode\" <insights@glassnode.com>"
-    },
-    {
-      "reason": "weekly-duplicate",
-      "subject": "Black Week: ask your agent who is buying this dip",
-      "from": "\"Glassnode\" <insights@glassnode.com>"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶：黄仁勋重掌英伟达帅印；美国将Megaspeed列入黑名单",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-24.md"
     }
   ]
 }
