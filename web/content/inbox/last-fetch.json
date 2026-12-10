@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-10T01:03:30.663Z",
+  "at": "2026-12-10T01:23:24.363Z",
   "briefingDate": "2026-12-10",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-10.md",
-      "subject": "彭博财经早茶: 美联储加息；英伟达季报预警",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6246,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-10.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-10.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 美联储加息；英伟达季报预警",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-10.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 美指控串谋转运英伟达芯片；中国通胀料降",
