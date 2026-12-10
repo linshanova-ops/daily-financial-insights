@@ -1,8 +1,18 @@
 {
-  "at": "2026-12-09T12:12:59.273Z",
-  "briefingDate": "2026-12-09",
+  "at": "2026-12-10T01:03:30.663Z",
+  "briefingDate": "2026-12-10",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-10.md",
+      "subject": "彭博财经早茶: 美联储加息；英伟达季报预警",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6246,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-10.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-10.png"
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-09.md",
@@ -61,11 +71,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-26.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-25.md",
       "skipped": true
     }
   ],
@@ -144,16 +149,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 华府拟加中国关税；标普可能下调英伟达信评",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-26.md"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶：黄仁勋称每天接受心理治疗；美国应急物资大涨价",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-25.md"
-    },
-    {
-      "reason": "weekly-duplicate",
-      "subject": "Bitcoin fell first, stocks are following",
-      "from": "\"Glassnode\" <insights@glassnode.com>"
     }
   ]
 }
