@@ -1,8 +1,13 @@
 {
-  "at": "2026-12-10T01:23:24.363Z",
+  "at": "2026-12-10T14:57:47.067Z",
   "briefingDate": "2026-12-10",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "glassnode-insights",
+      "path": "web/content/inbox/glassnode-insights/2026-W50.md",
+      "skipped": true
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-10.md",
@@ -11,11 +16,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-09.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "glassnode-insights",
-      "path": "web/content/inbox/glassnode-insights/2026-W50.md",
       "skipped": true
     },
     {
@@ -71,6 +71,11 @@
   ],
   "skipped": [
     {
+      "reason": "weekly-exists",
+      "subject": "New on Glassnode: Perpetual Futures on Traditional Assets",
+      "path": "web/content/inbox/glassnode-insights/2026-W50.md"
+    },
+    {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 美联储加息；英伟达季报预警",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-10.md"
@@ -81,9 +86,9 @@
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-09.md"
     },
     {
-      "reason": "weekly-exists",
+      "reason": "weekly-duplicate",
       "subject": "A Crisis of Faith: Bitcoin holders took the largest dollar losses ever",
-      "path": "web/content/inbox/glassnode-insights/2026-W50.md"
+      "from": "\"Glassnode\" <insights@glassnode.com>"
     },
     {
       "reason": "exists-keep",
