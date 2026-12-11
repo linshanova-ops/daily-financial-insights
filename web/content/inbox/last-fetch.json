@@ -1,8 +1,18 @@
 {
-  "at": "2026-12-10T14:57:47.067Z",
-  "briefingDate": "2026-12-10",
+  "at": "2026-12-11T01:06:05.112Z",
+  "briefingDate": "2026-12-11",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-11.md",
+      "subject": "彭博财经早茶: 中美延长贸易休战；美国加息预期升高",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6693,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-11.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-11.png"
+    },
     {
       "sourceId": "glassnode-insights",
       "path": "web/content/inbox/glassnode-insights/2026-W50.md",
@@ -61,11 +71,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-27.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-26.md",
       "skipped": true
     }
   ],
@@ -149,11 +154,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 科威特指控伊朗袭击其重要设施；欧洲央行新掌门何许人",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-27.md"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶: 华府拟加中国关税；标普可能下调英伟达信评",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-26.md"
     }
   ]
 }
