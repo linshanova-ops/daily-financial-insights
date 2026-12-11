@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-11T01:06:05.112Z",
+  "at": "2026-12-11T01:25:18.877Z",
   "briefingDate": "2026-12-11",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-11.md",
-      "subject": "彭博财经早茶: 中美延长贸易休战；美国加息预期升高",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6693,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-11.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-11.png"
+      "skipped": true
     },
     {
       "sourceId": "glassnode-insights",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 中美延长贸易休战；美国加息预期升高",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-11.md"
+    },
     {
       "reason": "weekly-exists",
       "subject": "New on Glassnode: Perpetual Futures on Traditional Assets",
