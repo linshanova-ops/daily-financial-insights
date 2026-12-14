@@ -109,7 +109,7 @@ function FigureSource({ figure }: { figure: BriefingFigure }) {
         sources={[figure.source, ...(figure.sources ?? []).filter((s) => s.href !== figure.source.href)]}
       />
       {figure.note ? (
-        <span className="text-xs text-ink/50">
+        <span className="text-xs text-ink/65">
           <Prose text={figure.note} />
         </span>
       ) : null}
@@ -218,7 +218,7 @@ export function KeyFigures({ figures }: KeyFiguresProps) {
                 key={figure.id}
                 className="border-t-2 border-forest pt-4"
               >
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/55">
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/65">
                   <Prose text={figure.title} />
                 </p>
                 <p className="display mt-3 text-4xl tracking-tight text-ink tabular-nums">
@@ -239,7 +239,7 @@ export function KeyFigures({ figures }: KeyFiguresProps) {
           <div className="mt-10 grid gap-10 lg:grid-cols-2">
             {charts.map((figure) => (
               <article key={figure.id} className="border-t-2 border-forest pt-4">
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/55">
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/65">
                   <Prose text={figure.title} />
                 </p>
                 <BarRows points={figure.points ?? []} unit={figure.unit} />

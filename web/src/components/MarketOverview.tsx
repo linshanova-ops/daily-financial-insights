@@ -45,7 +45,7 @@ export function MarketOverview({ data }: MarketOverviewProps) {
               key={enOf(item.label)}
               className="grid gap-2 py-4 sm:grid-cols-[9.5rem_1fr] sm:gap-6 sm:items-baseline"
             >
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/55">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/65">
                 <Prose text={item.label} />
               </p>
               <div>
@@ -61,7 +61,7 @@ export function MarketOverview({ data }: MarketOverviewProps) {
         <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1">
           <SourceButton sources={[data.source]} />
           {data.note ? (
-            <span className="text-xs text-ink/50">
+            <span className="text-xs text-ink/65">
               <Prose text={data.note} />
             </span>
           ) : null}

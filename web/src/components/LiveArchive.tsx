@@ -65,7 +65,7 @@ export function LiveArchive({ initialItems }: LiveArchiveProps) {
 
   return (
     <div className="mt-12">
-      <h2 className="mb-1 text-xs font-semibold uppercase tracking-[0.18em] text-ink/50">
+      <h2 className="mb-1 text-xs font-semibold uppercase tracking-[0.18em] text-ink/65">
         <L en={`Latest ${shelf.length}`} zh={`最近 ${shelf.length} 期`} />
       </h2>
       <ul className="shelf">
@@ -115,7 +115,7 @@ export function LiveArchive({ initialItems }: LiveArchiveProps) {
               return (
                 <li key={briefing.date}>
                   <Link href={`/briefings/${briefing.date}`} className="text-ink-soft hover:text-forest">
-                    <span className="tabular-nums text-ink/50">{briefing.date}</span>{" "}
+                    <span className="tabular-nums text-ink/65">{briefing.date}</span>{" "}
                     <L en={en} zh={zh} />
                   </Link>
                 </li>

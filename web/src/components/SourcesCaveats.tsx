@@ -149,7 +149,7 @@ export function SourcesCaveats({
                 </a>
               )}
               {s.books?.length ? (
-                <p className="mt-1 text-xs tracking-wide text-ink/45">
+                <p className="mt-1 text-xs tracking-wide text-ink/65">
                   {s.books.map((id, index) => (
                     <span key={id}>
                       {index > 0 ? " · " : null}

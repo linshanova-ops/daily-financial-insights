@@ -54,7 +54,7 @@ export function FundView({ data }: { data: FundBundle }) {
       <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-soft sm:text-lg">
         {data.meta.subtitle}
       </p>
-      <p className="mt-3 text-xs tracking-wide text-ink/45">
+      <p className="mt-3 text-xs tracking-wide text-ink/65">
         {data.meta.scanWindow}
         <span className="mx-2 text-line">·</span>
         同步 {data.meta.updatedAtLabel} {data.meta.timezone}
@@ -62,7 +62,7 @@ export function FundView({ data }: { data: FundBundle }) {
         信源 {data.meta.sourcesChecked}
       </p>
       {data.meta.lastScan ? (
-        <p className="mt-1.5 text-xs tracking-wide text-ink/40">
+        <p className="mt-1.5 text-xs tracking-wide text-ink/65">
           上次扫描 · 抓取 {data.meta.lastScan.fetched} · 新增{" "}
           {data.meta.lastScan.newConfirmed} · 待复核 {data.meta.lastScan.review}
         </p>
@@ -89,7 +89,7 @@ export function FundView({ data }: { data: FundBundle }) {
               onClick={() => setTab(item.id)}
             >
               {item.en}
-              <span className="ml-1.5 font-normal text-ink/40">{item.label}</span>
+              <span className="ml-1.5 font-normal text-ink/65">{item.label}</span>
             </button>
           );
         })}
@@ -140,7 +140,7 @@ function FeedTab({
         {metrics.map((m) => (
           <div key={m.label}>
             <p className="display text-3xl tracking-tight text-ink">{m.value}</p>
-            <p className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-ink/45">
+            <p className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-ink/65">
               {m.label}
             </p>
             <p className="text-xs text-ink-soft">{m.zh}</p>
@@ -167,7 +167,7 @@ function FeedTab({
               <div className="display text-xl text-forest/50">
                 {String(index + 1).padStart(2, "0")}
               </div>
-              <div className="text-sm text-ink/55">
+              <div className="text-sm text-ink/65">
                 <p>{sig.date}</p>
               </div>
               <div>
@@ -189,21 +189,21 @@ function FeedTab({
                   {sig.summary}
                 </p>
                 {sig.summaryEn ? (
-                  <p className="mt-1 text-sm leading-relaxed text-ink/50">
+                  <p className="mt-1 text-sm leading-relaxed text-ink/65">
                     {sig.summaryEn}
                   </p>
                 ) : null}
-                <p className="mt-2 text-xs tracking-wide text-ink/45">
+                <p className="mt-2 text-xs tracking-wide text-ink/65">
                   <span className="text-forest">{sig.fund}</span>
                   <span className="mx-2">·</span>
-                  <span className="text-ink/55">
+                  <span className="text-ink/65">
                     {sig.sourceTierLabel || "信源"} · {sig.source}
                   </span>
                   <span className="mx-2">·</span>
                   {sig.tag}
                 </p>
                 {sig.relatedSources?.length ? (
-                  <p className="mt-1.5 text-xs tracking-wide text-ink/40">
+                  <p className="mt-1.5 text-xs tracking-wide text-ink/65">
                     Also{" "}
                     {sig.relatedSources.map((rel, i) => (
                       <span key={`${rel.source}-${i}`}>
@@ -243,7 +243,7 @@ function FeedTab({
             </span>
             <span className="ml-2 text-sm text-ink-soft">{data.review.length}</span>
           </span>
-          <span className="text-xs text-ink/45">{reviewOpen ? "收起" : "展开"}</span>
+          <span className="text-xs text-ink/65">{reviewOpen ? "收起" : "展开"}</span>
         </button>
         {reviewOpen ? (
           <ul>
@@ -268,7 +268,7 @@ function FeedTab({
                 </p>
                 <p className="mt-1 text-xs text-copper">置信度 {item.confidence}</p>
                 {item.source ? (
-                  <p className="mt-1 text-xs text-ink/40">
+                  <p className="mt-1 text-xs text-ink/65">
                     {(item as { sourceTierLabel?: string }).sourceTierLabel || "信源"} ·{" "}
                     {item.source}
                   </p>
@@ -336,7 +336,7 @@ function FundsTab({
       <div className="mt-6 overflow-x-auto">
         <table className="min-w-[40rem] w-full text-left text-sm">
           <thead>
-            <tr className="border-b border-line text-xs uppercase tracking-[0.14em] text-ink/40">
+            <tr className="border-b border-line text-xs uppercase tracking-[0.14em] text-ink/65">
               <th className="py-3 pr-3 font-semibold">#</th>
               <th className="py-3 pr-3 font-semibold">Firm</th>
               <th className="py-3 pr-3 font-semibold">Strategy</th>
@@ -347,7 +347,7 @@ function FundsTab({
           <tbody>
             {funds.map((f) => (
               <tr key={f.rank} className="border-b border-line/60">
-                <td className="py-3 pr-3 text-ink/45">{f.rank}</td>
+                <td className="py-3 pr-3 text-ink/65">{f.rank}</td>
                 <td className="py-3 pr-3 font-medium text-ink">
                   {f.name}
                   {f.change && f.change !== "—" ? (

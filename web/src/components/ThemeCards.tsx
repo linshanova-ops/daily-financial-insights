@@ -44,7 +44,7 @@ function FactLines({ fact }: { fact?: LangText | null }) {
   const list = (raw: string, lang?: "en") => {
     const text = readerLine(dropRestatedScale(raw), lang);
     return (
-      <ul className="mt-2 space-y-2 text-base leading-relaxed text-ink-soft">
+      <ul className="mt-2 max-w-prose space-y-2 text-base leading-relaxed text-ink-soft">
         {lines(text).map((line, i) => (
           <CiteLine key={i} line={line} />
         ))}
@@ -88,7 +88,7 @@ export function ThemeCards({ themes }: ThemeCardsProps) {
               className="scroll-mt-40 border-b border-line pb-6 last:border-b-0"
             >
               <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <span className="text-sm font-semibold text-ink/40">
+                <span className="text-sm font-semibold text-ink/65">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <h3 className="text-lg font-semibold tracking-tight text-ink sm:text-xl">
@@ -100,12 +100,12 @@ export function ThemeCards({ themes }: ThemeCardsProps) {
                   <L en={theme.grade} zh={gradeZh(theme.grade)} />
                 </span>
                 {theme.status && theme.status !== "continuing" ? (
-                  <span className="text-xs uppercase tracking-[0.16em] text-ink/40">
+                  <span className="text-xs uppercase tracking-[0.16em] text-ink/65">
                     <L en={theme.status} zh={statusZh(theme.status)} />
                   </span>
                 ) : null}
                 {theme.assets?.length ? (
-                  <span className="text-xs tracking-wide text-ink/45">
+                  <span className="text-xs tracking-wide text-ink/65">
                     {theme.assets.map((asset, i) => (
                       <span key={`${asset}-${i}`}>
                         {i > 0 ? " · " : null}
@@ -139,7 +139,7 @@ export function ThemeCards({ themes }: ThemeCardsProps) {
                   <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ink">
                     <L en="Implication" zh="含义" />
                   </p>
-                  <p className="mt-2 text-base leading-relaxed text-ink-soft">
+                  <p className="mt-2 max-w-prose text-base leading-relaxed text-ink-soft">
                     <Prose text={theme.mechanism} />
                   </p>
                 </div>

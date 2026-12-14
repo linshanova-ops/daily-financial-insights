@@ -51,7 +51,7 @@ export function SourceButton({
   return (
     <span className="mt-1.5 inline-flex flex-wrap items-center gap-1.5 align-middle">
       {markSingle && linked.length === 1 ? (
-        <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-ink/40">
+        <span className="text-xs font-semibold uppercase tracking-[0.12em] text-ink/65">
           单源
         </span>
       ) : null}
@@ -59,7 +59,7 @@ export function SourceButton({
         const label = readerLine(source.label);
         if (!label) return null;
         const className =
-          "focus-ring inline-flex max-w-full whitespace-normal rounded-sm border border-line bg-paper/80 px-1.5 py-1 text-left text-[10px] font-medium leading-snug tracking-wide text-ink-soft";
+          "focus-ring inline-flex max-w-full whitespace-normal rounded-sm border border-line bg-paper/80 px-1.5 py-1 text-left text-xs font-medium leading-snug tracking-wide text-ink-soft";
         if (isSubscriptionMail(source.href)) {
           return (
             <span key={`${source.label}-mail`} className={className}>

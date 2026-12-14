@@ -61,7 +61,6 @@ export function BriefingView({
         }
       />
       <SectionNav
-        hasFigures={figures.length > 0}
         hasMarketOverview={hasMarketOverview}
         hasMarketDashboard={hasMarketDashboard}
         hasThemes={hasThemes}
@@ -83,7 +82,7 @@ export function BriefingView({
       {figures.length ? <KeyFigures figures={figures} /> : null}
       {hasThemes ? <ThemeCards themes={themeCards} /> : null}
       <PreviousBriefingLink previousDate={previousDate} />
-      <div className="mx-auto mb-2 w-full max-w-6xl px-5 pt-4 text-xs uppercase tracking-[0.18em] text-ink/45 sm:px-8">
+      <div className="mx-auto mb-2 w-full max-w-6xl px-5 pt-4 text-xs uppercase tracking-[0.18em] text-ink/65 sm:px-8">
         <L en="Coverage window: " zh="覆盖区间：" />
         <Prose text={briefing.coverageWindow} />
       </div>

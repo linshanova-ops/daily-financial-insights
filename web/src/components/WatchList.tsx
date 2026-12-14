@@ -44,7 +44,7 @@ export function WatchList({ items }: WatchListProps) {
               className="border-b border-line pb-8 last:border-b-0"
             >
               <div className="flex flex-wrap items-baseline gap-3">
-                <span className="text-sm font-semibold text-ink/40">
+                <span className="text-sm font-semibold text-ink/65">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <span
@@ -52,7 +52,7 @@ export function WatchList({ items }: WatchListProps) {
                 >
                   {item.priority}
                 </span>
-                <span className="text-xs uppercase tracking-[0.16em] text-ink/40">
+                <span className="text-xs uppercase tracking-[0.16em] text-ink/65">
                   <L en={item.status} zh={statusZh(item.status)} />
                 </span>
               </div>

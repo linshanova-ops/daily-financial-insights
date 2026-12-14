@@ -104,7 +104,7 @@ export function MarketDashboard({ data }: MarketDashboardProps) {
         <div className="mt-8 space-y-10">
           {groups.map((group) => (
             <div key={group.id}>
-              <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-ink/55">
+              <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-ink/65">
                 <L en={group.title} zh={groupZh(group.id, group.title)} />
               </h3>
               <ul className="mt-3 divide-y divide-line/70 border-y border-line/70 sm:hidden">
@@ -136,7 +136,7 @@ export function MarketDashboard({ data }: MarketDashboardProps) {
                     <col />
                   </colgroup>
                   <thead>
-                    <tr className="border-b border-line text-xs uppercase tracking-[0.14em] text-ink/45">
+                    <tr className="border-b border-line text-xs uppercase tracking-[0.14em] text-ink/65">
                       <th className="py-2 pr-3 font-semibold">
                         <L en="Asset" zh="资产" />
                       </th>

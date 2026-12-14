@@ -52,13 +52,13 @@ export function EventCalendarView({
             </p>
             <KindLabel kind="fact" />
           </div>
-          <p className="text-xs tabular-nums text-ink/45">
+          <p className="text-xs tabular-nums text-ink/65">
             {calendar.windowStart} → {calendar.windowEnd}{" "}
             <L en="(Beijing)" zh="（北京）" />
           </p>
         </div>
         {calendar.note ? (
-          <p className="mt-1 max-w-2xl text-xs text-ink/40">
+          <p className="mt-1 max-w-2xl text-xs text-ink/65">
             <Prose text={calendar.note} />
           </p>
         ) : null}
@@ -79,21 +79,21 @@ export function EventCalendarView({
                 key={row.id}
                 className="flex flex-wrap items-baseline gap-x-2 gap-y-1 py-2 text-sm sm:grid sm:grid-cols-[5.5rem_6.5rem_4rem_minmax(10rem,1fr)_minmax(0,1fr)] sm:py-1.5"
               >
-                <span className="tabular-nums text-xs text-ink/45">
+                <span className="tabular-nums text-xs text-ink/65">
                   <L en={formatDay(row.date, "en")} zh={formatDay(row.date, "zh")} />
                 </span>
-                <span className="tabular-nums text-xs text-ink/45">
+                <span className="tabular-nums text-xs text-ink/65">
                   {row.timeBeijing}
                   {row.timeBeijing && status ? " · " : null}
                   {status ? <L {...STATUS[status]} /> : null}
                 </span>
-                <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-ink/40">
+                <span className="text-xs font-semibold uppercase tracking-[0.12em] text-ink/65">
                   <L en={row.region} zh={regionZh(row.region)} />
                 </span>
                 <span className="min-w-0 basis-full font-medium text-ink sm:basis-auto">
                   <Prose text={row.event} />
                   {(row.consensus || row.prior) && (
-                    <span className="ml-1.5 font-normal text-ink/45">
+                    <span className="ml-1.5 font-normal text-ink/65">
                       {row.consensus ? (
                         <L
                           en={`est ${row.consensus}`}
@@ -111,7 +111,7 @@ export function EventCalendarView({
                   {row.themeId ? (
                     <a
                       href={`#theme-${row.themeId}`}
-                      className="focus-ring min-w-0 text-[10px] font-semibold uppercase tracking-[0.12em] text-forest underline-offset-2 hover:underline"
+                      className="focus-ring min-w-0 text-xs font-semibold uppercase tracking-[0.12em] text-forest underline-offset-2 hover:underline"
                     >
                       {themeTitles[row.themeId] ? (
                         <Prose text={themeTitles[row.themeId]} />

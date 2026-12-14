@@ -11,7 +11,7 @@ export function PreviousBriefingLink({
   if (!previousDate) return null;
 
   return (
-    <p className="mx-auto w-full max-w-6xl px-5 pb-2 text-sm text-ink/45 sm:px-8">
+    <p className="mx-auto w-full max-w-6xl px-5 pb-2 text-sm text-ink/65 sm:px-8">
       <L en="Previous briefing: " zh="上一期：" />
       <Link
         href={`/briefings/${previousDate}`}

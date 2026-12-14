@@ -22,7 +22,7 @@ interface KindLabelProps {
 export function KindLabel({ kind }: KindLabelProps) {
   return (
     <span
-      className={`inline-flex items-center rounded-sm border px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em] ${styles[kind]}`}
+      className={`inline-flex items-center rounded-sm border px-1.5 py-0.5 text-xs font-bold uppercase tracking-[0.14em] ${styles[kind]}`}
     >
       <L en={labels[kind][0]} zh={labels[kind][1]} />
     </span>
