@@ -81,20 +81,6 @@ export function BriefingView({
       ) : null}
       {figures.length ? <KeyFigures figures={figures} /> : null}
       {hasThemes ? <ThemeCards themes={themeCards} /> : null}
-      <PreviousBriefingLink previousDate={previousDate} />
-      <div className="mx-auto mb-2 w-full max-w-6xl px-5 pt-4 text-xs uppercase tracking-[0.18em] text-ink/65 sm:px-8">
-        <L en="Coverage window: " zh="覆盖区间：" />
-        <Prose text={briefing.coverageWindow} />
-      </div>
-      {hasCalendar && eventCalendar?.events ? (
-        <EventCalendarView
-          calendar={eventCalendar}
-          themeTitles={themeTitles}
-          publishedAt={briefing.publishedAt ?? publishedAtFallback}
-        />
-      ) : hasWatchFallback ? (
-        <WatchList items={briefing.watchItems} />
-      ) : null}
       <SituationBlock
         id="global-situation"
         eyebrow="财经早茶"
@@ -120,6 +106,20 @@ export function BriefingView({
         tensions={briefing.chinaDivergences || briefing.chinaTensions || ""}
         accent="crimson"
       />
+      <PreviousBriefingLink previousDate={previousDate} />
+      <div className="mx-auto mb-2 w-full max-w-6xl px-5 pt-4 text-xs uppercase tracking-[0.18em] text-ink/65 sm:px-8">
+        <L en="Coverage window: " zh="覆盖区间：" />
+        <Prose text={briefing.coverageWindow} />
+      </div>
+      {hasCalendar && eventCalendar?.events ? (
+        <EventCalendarView
+          calendar={eventCalendar}
+          themeTitles={themeTitles}
+          publishedAt={briefing.publishedAt ?? publishedAtFallback}
+        />
+      ) : hasWatchFallback ? (
+        <WatchList items={briefing.watchItems} />
+      ) : null}
       <SourcesCaveats
         sources={briefing.sources}
         keySources={briefing.keySources}

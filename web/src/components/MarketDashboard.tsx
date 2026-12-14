@@ -28,6 +28,17 @@ function changeClass(direction?: "up" | "down" | "flat"): string {
   return "text-ink-soft";
 }
 
+/** Arrow so direction is not color-only. */
+function Change({ row }: { row: MarketDashboardRow }) {
+  const arrow = row.changeDirection === "up" ? "▲ " : row.changeDirection === "down" ? "▼ " : "";
+  return (
+    <span className={`tabular-nums font-semibold ${changeClass(row.changeDirection)}`}>
+      {arrow ? <span aria-hidden className="text-[0.8em]">{arrow}</span> : null}
+      {row.change ?? "—"}
+    </span>
+  );
+}
+
 const TAG = {
   close: ["close", "收盘"],
   yield: ["official yield", "官方收益率"],
@@ -101,13 +112,13 @@ export function MarketDashboard({ data }: MarketDashboardProps) {
           />
         </p>
 
-        <div className="mt-8 space-y-10">
+        <div className="mt-8 space-y-10 sm:hidden">
           {groups.map((group) => (
             <div key={group.id}>
               <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-ink/65">
                 <L en={group.title} zh={groupZh(group.id, group.title)} />
               </h3>
-              <ul className="mt-3 divide-y divide-line/70 border-y border-line/70 sm:hidden">
+              <ul className="mt-3 divide-y divide-line/70 border-y border-line/70">
                 {group.rows.map((row) => (
                   <li key={row.id} className="py-3">
                     <div className="flex items-baseline justify-between gap-3">
@@ -117,9 +128,7 @@ export function MarketDashboard({ data }: MarketDashboardProps) {
                       <span className="shrink-0 tabular-nums text-ink">{row.latest}</span>
                     </div>
                     <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
-                      <span className={`tabular-nums font-semibold ${changeClass(row.changeDirection)}`}>
-                        {row.change ?? "—"}
-                      </span>
+                      <Change row={row} />
                       <span className="text-ink-soft">
                         <QuoteTag row={row} snapshot={data.asOf} />
                       </span>
@@ -127,57 +136,63 @@ export function MarketDashboard({ data }: MarketDashboardProps) {
                   </li>
                 ))}
               </ul>
-              <div className="mt-3 hidden overflow-x-auto sm:block">
-                <table className="w-full min-w-[36rem] table-fixed border-collapse text-left text-sm">
-                  <colgroup>
-                    <col className="w-[40%]" />
-                    <col className="w-[20%]" />
-                    <col className="w-[18%]" />
-                    <col />
-                  </colgroup>
-                  <thead>
-                    <tr className="border-b border-line text-xs uppercase tracking-[0.14em] text-ink/65">
-                      <th className="py-2 pr-3 font-semibold">
-                        <L en="Asset" zh="资产" />
-                      </th>
-                      <th className="py-2 pr-3 font-semibold">
-                        <L en="Latest" zh="最新" />
-                      </th>
-                      <th className="py-2 pr-3 font-semibold">
-                        <L en="Change" zh="变动" />
-                      </th>
-                      <th className="py-2 pr-3 font-semibold">
-                        <L en="Quote" zh="报价类型" />
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {group.rows.map((row) => (
-                      <tr
-                        key={row.id}
-                        className="border-b border-line/60 last:border-0"
-                      >
-                        <td className="py-2.5 pr-3 font-medium text-ink">
-                          <AssetName row={row} note={noteNo(row)} />
-                        </td>
-                        <td className="py-2.5 pr-3 whitespace-nowrap tabular-nums text-ink">
-                          {row.latest}
-                        </td>
-                        <td
-                          className={`py-2.5 pr-3 whitespace-nowrap tabular-nums font-semibold ${changeClass(row.changeDirection)}`}
-                        >
-                          {row.change ?? "—"}
-                        </td>
-                        <td className="py-2.5 whitespace-nowrap text-ink-soft">
-                          <QuoteTag row={row} snapshot={data.asOf} />
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
             </div>
           ))}
+        </div>
+        <div className="mt-8 hidden overflow-x-auto sm:block">
+          <table className="w-full min-w-[36rem] table-fixed border-collapse text-left text-sm">
+            <colgroup>
+              <col className="w-[40%]" />
+              <col className="w-[17%]" />
+              <col className="w-[15%]" />
+              <col />
+            </colgroup>
+            <thead>
+              <tr className="border-b border-ink/20 text-xs uppercase tracking-[0.14em] text-ink/65">
+                <th className="py-2 pr-3 font-semibold">
+                  <L en="Asset" zh="资产" />
+                </th>
+                <th className="py-2 pr-3 text-right font-semibold">
+                  <L en="Latest" zh="最新" />
+                </th>
+                <th className="py-2 pr-3 text-right font-semibold">
+                  <L en="Change" zh="变动" />
+                </th>
+                <th className="py-2 pl-8 font-semibold">
+                  <L en="Quote" zh="报价类型" />
+                </th>
+              </tr>
+            </thead>
+            {groups.map((group) => (
+              <tbody key={group.id}>
+                <tr>
+                  <th
+                    colSpan={4}
+                    scope="colgroup"
+                    className="pb-1.5 pt-6 text-xs font-semibold uppercase tracking-[0.18em] text-ink/65"
+                  >
+                    <L en={group.title} zh={groupZh(group.id, group.title)} />
+                  </th>
+                </tr>
+                {group.rows.map((row) => (
+                  <tr key={row.id} className="border-t border-line/60">
+                    <td className="py-2.5 pr-3 font-medium text-ink">
+                      <AssetName row={row} note={noteNo(row)} />
+                    </td>
+                    <td className="py-2.5 pr-3 whitespace-nowrap text-right tabular-nums text-ink">
+                      {row.latest}
+                    </td>
+                    <td className="py-2.5 pr-3 whitespace-nowrap text-right">
+                      <Change row={row} />
+                    </td>
+                    <td className="py-2.5 pl-8 whitespace-nowrap text-ink-soft">
+                      <QuoteTag row={row} snapshot={data.asOf} />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            ))}
+          </table>
         </div>
 
         {noted.length ? (

@@ -26,9 +26,9 @@ export function SectionNav({
     { href: "#skim", en: "Summary", zh: "摘要" },
     ...(marketsHref ? [{ href: marketsHref, en: "Markets", zh: "市场" }] : []),
     ...(hasThemes ? [{ href: "#themes", en: "Themes", zh: "主题" }] : []),
-    ...(hasCalendar ? [{ href: "#calendar", en: "Calendar", zh: "日历" }] : []),
     { href: "#global-situation", en: "Global", zh: "全球" },
     { href: "#china-situation", en: "China", zh: "中国" },
+    ...(hasCalendar ? [{ href: "#calendar", en: "Calendar", zh: "日历" }] : []),
     { href: "#sources", en: "Sources", zh: "来源" },
   ];
   const hrefs = items.map((i) => i.href).join(" ");

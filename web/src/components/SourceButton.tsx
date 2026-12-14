@@ -40,7 +40,7 @@ export function SourceLabel({ source }: { source: FactSource }): ReactNode {
   );
 }
 
-/** Compact source chips — label only; href on click. */
+/** Quiet trailing source names — label only; href on click. */
 export function SourceButton({
   sources,
   markSingle = false,
@@ -49,7 +49,7 @@ export function SourceButton({
   if (!linked.length) return null;
 
   return (
-    <span className="mt-1.5 inline-flex flex-wrap items-center gap-1.5 align-middle">
+    <span className="inline-flex flex-wrap items-baseline not-first:ml-1.5 gap-x-2.5 gap-y-0.5">
       {markSingle && linked.length === 1 ? (
         <span className="text-xs font-semibold uppercase tracking-[0.12em] text-ink/65">
           单源
@@ -59,7 +59,7 @@ export function SourceButton({
         const label = readerLine(source.label);
         if (!label) return null;
         const className =
-          "focus-ring inline-flex max-w-full whitespace-normal rounded-sm border border-line bg-paper/80 px-1.5 py-1 text-left text-xs font-medium leading-snug tracking-wide text-ink-soft";
+          "focus-ring max-w-full text-left text-xs font-medium leading-snug tracking-wide text-ink/65";
         if (isSubscriptionMail(source.href)) {
           return (
             <span key={`${source.label}-mail`} className={className}>
@@ -73,7 +73,7 @@ export function SourceButton({
             href={source.href}
             target="_blank"
             rel="noopener noreferrer"
-            className={`${className} transition hover:border-forest/40 hover:text-forest`}
+            className={`${className} underline decoration-line underline-offset-2 transition hover:text-forest hover:decoration-forest/50`}
           >
             <SourceName text={source.label} />
           </a>

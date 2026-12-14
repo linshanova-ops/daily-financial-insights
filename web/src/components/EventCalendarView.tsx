@@ -57,84 +57,93 @@ export function EventCalendarView({
             <L en="(Beijing)" zh="（北京）" />
           </p>
         </div>
-        {calendar.note ? (
-          <p className="mt-1 max-w-2xl text-xs text-ink/65">
-            <Prose text={calendar.note} />
-          </p>
-        ) : null}
-
-        {events.length === 0 ? (
-          <p className="mt-4 text-sm text-ink-soft">
+        <details className="group mt-2">
+          <summary className="focus-ring inline-flex min-h-11 cursor-pointer list-none items-center [&::-webkit-details-marker]:hidden text-sm font-semibold text-forest">
+            <span aria-hidden className="mr-2 inline-block text-xs transition-transform group-open:rotate-90 motion-reduce:transition-none">▸</span>
             <L
-              en="No dated fixtures verified in window."
-              zh="窗口内没有已核对的日期事件。"
+              en={`${events.length} dated events`}
+              zh={`${events.length} 项日程`}
             />
-          </p>
-        ) : (
-          <ul className="mt-4 divide-y divide-line/70 border-y border-line/70">
-            {events.map((row) => {
-              const status = calendarStatus(row);
-              return (
-              <li
-                key={row.id}
-                className="flex flex-wrap items-baseline gap-x-2 gap-y-1 py-2 text-sm sm:grid sm:grid-cols-[5.5rem_6.5rem_4rem_minmax(10rem,1fr)_minmax(0,1fr)] sm:py-1.5"
-              >
-                <span className="tabular-nums text-xs text-ink/65">
-                  <L en={formatDay(row.date, "en")} zh={formatDay(row.date, "zh")} />
-                </span>
-                <span className="tabular-nums text-xs text-ink/65">
-                  {row.timeBeijing}
-                  {row.timeBeijing && status ? " · " : null}
-                  {status ? <L {...STATUS[status]} /> : null}
-                </span>
-                <span className="text-xs font-semibold uppercase tracking-[0.12em] text-ink/65">
-                  <L en={row.region} zh={regionZh(row.region)} />
-                </span>
-                <span className="min-w-0 basis-full font-medium text-ink sm:basis-auto">
-                  <Prose text={row.event} />
-                  {(row.consensus || row.prior) && (
-                    <span className="ml-1.5 font-normal text-ink/65">
-                      {row.consensus ? (
-                        <L
-                          en={`est ${row.consensus}`}
-                          zh={`预期 ${row.consensus}`}
-                        />
-                      ) : null}
-                      {row.consensus && row.prior ? " / " : ""}
-                      {row.prior ? (
-                        <L en={`prior ${row.prior}`} zh={`前值 ${row.prior}`} />
-                      ) : null}
-                    </span>
-                  )}
-                </span>
-                <span className="flex min-w-0 basis-full flex-wrap items-center justify-start gap-2 sm:basis-auto sm:justify-end">
-                  {row.themeId ? (
-                    <a
-                      href={`#theme-${row.themeId}`}
-                      className="focus-ring min-w-0 text-xs font-semibold uppercase tracking-[0.12em] text-forest underline-offset-2 hover:underline"
-                    >
-                      {themeTitles[row.themeId] ? (
-                        <Prose text={themeTitles[row.themeId]} />
-                      ) : (
-                        <L en="Theme" zh="主题" />
-                      )}
-                    </a>
-                  ) : null}
-                  <SourceButton
-                    sources={
-                      row.sources?.length
-                        ? row.sources
-                        : row.source
-                          ? [row.source]
-                          : undefined
-                    }
-                  />
-                </span>
-              </li>
-              );
-            })}
-          </ul>
-        )}
+          </summary>
+          {calendar.note ? (
+            <p className="mt-1 max-w-2xl text-xs text-ink/65">
+              <Prose text={calendar.note} />
+            </p>
+          ) : null}
+
+          {events.length === 0 ? (
+            <p className="mt-4 text-sm text-ink-soft">
+              <L
+                en="No dated fixtures verified in window."
+                zh="窗口内没有已核对的日期事件。"
+              />
+            </p>
+          ) : (
+            <ul className="mt-4 divide-y divide-line/70 border-y border-line/70">
+              {events.map((row) => {
+                const status = calendarStatus(row);
+                return (
+                <li
+                  key={row.id}
+                  className="flex flex-wrap items-baseline gap-x-2 gap-y-1 py-2 text-sm sm:grid sm:grid-cols-[5.5rem_6.5rem_4rem_minmax(10rem,1fr)_minmax(0,1fr)] sm:py-1.5"
+                >
+                  <span className="tabular-nums text-xs text-ink/65">
+                    <L en={formatDay(row.date, "en")} zh={formatDay(row.date, "zh")} />
+                  </span>
+                  <span className="tabular-nums text-xs text-ink/65">
+                    {row.timeBeijing}
+                    {row.timeBeijing && status ? " · " : null}
+                    {status ? <L {...STATUS[status]} /> : null}
+                  </span>
+                  <span className="text-xs font-semibold uppercase tracking-[0.12em] text-ink/65">
+                    <L en={row.region} zh={regionZh(row.region)} />
+                  </span>
+                  <span className="min-w-0 basis-full font-medium text-ink sm:basis-auto">
+                    <Prose text={row.event} />
+                    {(row.consensus || row.prior) && (
+                      <span className="ml-1.5 font-normal text-ink/65">
+                        {row.consensus ? (
+                          <L
+                            en={`est ${row.consensus}`}
+                            zh={`预期 ${row.consensus}`}
+                          />
+                        ) : null}
+                        {row.consensus && row.prior ? " / " : ""}
+                        {row.prior ? (
+                          <L en={`prior ${row.prior}`} zh={`前值 ${row.prior}`} />
+                        ) : null}
+                      </span>
+                    )}
+                  </span>
+                  <span className="flex min-w-0 basis-full flex-wrap items-center justify-start gap-2 sm:basis-auto sm:justify-end">
+                    {row.themeId ? (
+                      <a
+                        href={`#theme-${row.themeId}`}
+                        className="focus-ring min-w-0 text-xs font-semibold uppercase tracking-[0.12em] text-forest underline-offset-2 hover:underline"
+                      >
+                        {themeTitles[row.themeId] ? (
+                          <Prose text={themeTitles[row.themeId]} />
+                        ) : (
+                          <L en="Theme" zh="主题" />
+                        )}
+                      </a>
+                    ) : null}
+                    <SourceButton
+                      sources={
+                        row.sources?.length
+                          ? row.sources
+                          : row.source
+                            ? [row.source]
+                            : undefined
+                      }
+                    />
+                  </span>
+                </li>
+                );
+              })}
+            </ul>
+          )}
+        </details>
       </div>
     </section>
   );

@@ -7,7 +7,7 @@ interface BulletProps {
   sources?: FactSource[] | null;
 }
 
-/** List item with a colored dot marker and optional source buttons. */
+/** List item with a colored dot marker and optional source names. */
 export function Bullet({ dotClass, children, sources }: BulletProps) {
   return (
     <li className="flex gap-3">

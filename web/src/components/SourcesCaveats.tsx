@@ -127,80 +127,87 @@ export function SourcesCaveats({
         />
       </p>
 
-      {classified ? (
-        <ul className="mt-8 space-y-5">
-          {keySources.map((s) => (
-            <li
-              key={`${s.label}-${s.href}`}
-              className="border-t border-line/70 pt-4"
-            >
-              {isSubscriptionMail(s.href) ? (
-                <span className="font-semibold text-ink">
-                  <SourceLabel source={s} />
-                </span>
-              ) : (
-                <a
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="focus-ring font-semibold text-forest underline decoration-copper/40 underline-offset-4 transition hover:text-forest-bright"
-                >
-                  <SourceName text={s.label} />
-                </a>
-              )}
-              {s.books?.length ? (
-                <p className="mt-1 text-xs tracking-wide text-ink/65">
-                  {s.books.map((id, index) => (
-                    <span key={id}>
-                      {index > 0 ? " · " : null}
-                      {bookLabel(id)}
-                    </span>
-                  ))}
-                </p>
-              ) : null}
-              {s.influence ? (
-                <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-soft">
-                  <Prose text={s.influence} />
-                </p>
-              ) : null}
-            </li>
-          ))}
-        </ul>
-      ) : keySources.length ? (
-        <ul className="mt-8 flex flex-wrap gap-2">
-          {keySources.map((s) => (
-            <li key={`${s.label}-${s.href}`}>
-              {isSubscriptionMail(s.href) ? (
-                <span className="inline-flex max-w-full whitespace-normal rounded-sm border border-line bg-paper/80 px-2.5 py-1 text-xs font-medium text-ink-soft">
-                  <SourceLabel source={s} />
-                </span>
-              ) : (
-                <a
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="focus-ring inline-flex rounded-sm border border-line bg-paper/80 px-2.5 py-1 text-xs font-medium text-ink-soft transition hover:border-forest/40 hover:text-forest"
-                >
-                  <SourceName text={s.label} />
-                </a>
-              )}
-            </li>
-          ))}
-        </ul>
-      ) : null}
+      <details className="group mt-6">
+        <summary className="focus-ring inline-flex min-h-11 cursor-pointer list-none items-center [&::-webkit-details-marker]:hidden text-sm font-semibold text-forest">
+          <span aria-hidden className="mr-2 inline-block text-xs transition-transform group-open:rotate-90 motion-reduce:transition-none">▸</span>
+          <L en="All sources" zh="全部来源" />
+        </summary>
+        {classified ? (
+          <ul className="mt-8 space-y-5">
+            {keySources.map((s) => (
+              <li
+                key={`${s.label}-${s.href}`}
+                className="border-t border-line/70 pt-4"
+              >
+                {isSubscriptionMail(s.href) ? (
+                  <span className="font-semibold text-ink">
+                    <SourceLabel source={s} />
+                  </span>
+                ) : (
+                  <a
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="focus-ring font-semibold text-forest underline decoration-copper/40 underline-offset-4 transition hover:text-forest-bright"
+                  >
+                    <SourceName text={s.label} />
+                  </a>
+                )}
+                {s.books?.length ? (
+                  <p className="mt-1 text-xs tracking-wide text-ink/65">
+                    {s.books.map((id, index) => (
+                      <span key={id}>
+                        {index > 0 ? " · " : null}
+                        {bookLabel(id)}
+                      </span>
+                    ))}
+                  </p>
+                ) : null}
+                {s.influence ? (
+                  <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-soft">
+                    <Prose text={s.influence} />
+                  </p>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+        ) : keySources.length ? (
+          <ul className="mt-8 flex flex-wrap gap-2">
+            {keySources.map((s) => (
+              <li key={`${s.label}-${s.href}`}>
+                {isSubscriptionMail(s.href) ? (
+                  <span className="inline-flex max-w-full whitespace-normal rounded-sm border border-line bg-paper/80 px-2.5 py-1 text-xs font-medium text-ink-soft">
+                    <SourceLabel source={s} />
+                  </span>
+                ) : (
+                  <a
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="focus-ring inline-flex rounded-sm border border-line bg-paper/80 px-2.5 py-1 text-xs font-medium text-ink-soft transition hover:border-forest/40 hover:text-forest"
+                  >
+                    <SourceName text={s.label} />
+                  </a>
+                )}
+              </li>
+            ))}
+          </ul>
+        ) : null}
 
-      {enOf(sources).trim() ? (
-        <p className="mt-8 text-sm leading-relaxed text-ink-soft">
-          <span className="font-semibold text-ink">
-            {classified ? (
-              <L en="Also on What-changed: " zh="也见于「有何变化」：" />
-            ) : (
-              <L en="Also consulted: " zh="另参考：" />
-            )}
-          </span>
-          <BilingualSources text={sources} />
-        </p>
-      ) : null}
+        {enOf(sources).trim() ? (
+          <p className="mt-8 text-sm leading-relaxed text-ink-soft">
+            <span className="font-semibold text-ink">
+              {classified ? (
+                <L en="Also on What-changed: " zh="也见于「有何变化」：" />
+              ) : (
+                <L en="Also consulted: " zh="另参考：" />
+              )}
+            </span>
+            <BilingualSources text={sources} />
+          </p>
+        ) : null}
+
+      </details>
 
       <blockquote className="mt-8 border-l-2 border-forest pl-4 text-sm italic leading-relaxed text-ink-soft">
         <L
