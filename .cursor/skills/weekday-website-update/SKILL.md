@@ -83,6 +83,10 @@ Header: 中文 is `?lang=zh`; English is the default URL. The whole reader-facin
 
 Voice, in reader sentences:
 
+- One idea per paragraph, bullet, or card (`summary`, `signal`, `mechanism`, Global/China, chart analysis): what changed and why it matters. Keep only the figures that carry that idea; full levels stay in Market snapshot. No sentence that only lists numbers. 中文同样：每段、每条、每张卡只讲一件事——变了什么、为什么重要；只留撑住这件事的数字，不写只罗列数字的句子。
+- Say each point once. Do not restate it in other words in the same section. 一个意思只说一次。
+- Plain, natural sentences a reader understands on first read, on both pages. Rejected as stiff or unclear: 「跌幅就留在价格上」「用这笔钱的股票」「股市还在等」「都还在前面」「近到资金提前减仓」. Accepted: 「跌的是资金提前减仓，不是这两件事本身。」
+- Stay neutral: no 驱动 / “driven”, and nothing a reader could take as buy, sell, or positioning advice.
 - Write the move (“stocks rose, crude prices fell”). Do not write “the market bought” or “the market sold” unless those trades happened.
 - A price change is not a flow, a position, or a motive. An inflow is not a purchase.
 - Do not turn two events that happened together into a cause.
