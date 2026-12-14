@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-14T01:04:15.667Z",
+  "at": "2026-12-14T01:25:07.230Z",
   "briefingDate": "2026-12-14",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-14.md",
-      "subject": "彭博财经早茶：G20峰会难有大成果；华为昇腾出货量突破百万",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6520,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-14.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-14.png"
+      "skipped": true
     },
     {
       "sourceId": "glassnode-insights",
@@ -21,10 +16,7 @@
     {
       "sourceId": "bloomberg-weekend-tea",
       "path": "web/content/inbox/bloomberg-weekend-tea/2026-W50.md",
-      "subject": "彭博周末茶歇: AI安全担忧",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 8843,
-      "mailbox": "[Gmail]/All Mail"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -79,9 +71,19 @@
   ],
   "skipped": [
     {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶：G20峰会难有大成果；华为昇腾出货量突破百万",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-14.md"
+    },
+    {
       "reason": "weekly-exists",
       "subject": "How much bitcoin is exposed to quantum attacks?",
       "path": "web/content/inbox/glassnode-insights/2026-W50.md"
+    },
+    {
+      "reason": "weekly-exists",
+      "subject": "彭博周末茶歇: AI安全担忧",
+      "path": "web/content/inbox/bloomberg-weekend-tea/2026-W50.md"
     },
     {
       "reason": "exists-keep",
