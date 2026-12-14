@@ -71,14 +71,8 @@ export function ThemeCards({ themes }: ThemeCardsProps) {
       className="section-band scroll-mt-40 border-y border-line/60 bg-paper/40"
     >
       <div className="mx-auto w-full max-w-6xl px-5 py-12 sm:px-8">
-        <div className="flex flex-wrap items-center gap-3">
-          <span className="h-6 w-1 rounded-full bg-amber" aria-hidden />
-          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-amber">
-            <L en="Today's themes" zh="今日主题" />
-          </p>
-        </div>
-        <h2 className="display mt-3 text-3xl tracking-tight text-ink sm:text-4xl">
-          <L en="What moves markets today" zh="今日市场驱动" />
+        <h2 className="display text-3xl tracking-tight text-ink sm:text-4xl">
+          <L en="Today's themes" zh="今日主题" />
         </h2>
         <p className="mt-2 max-w-2xl text-sm text-ink-soft">
           <L

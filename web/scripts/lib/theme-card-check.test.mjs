@@ -30,13 +30,13 @@ describe("checkThemeCards", () => {
     const fact = Array(4).fill("AP: the S&P rose 0.5%.").join(" ");
     assert.match(checkThemeCards({ themeCards: [{ ...good, fact }] }).message, /1–3/);
   });
-  it("fails a short so-what", () => {
-    const mechanism = "Oil keeps a war premium.";
-    assert.match(checkThemeCards({ themeCards: [{ ...good, mechanism }] }).message, /2–4/);
+  it("passes a one-sentence so-what on a card with no desk view", () => {
+    const b = { ...good, id: "gold", fact: "Kitco: gold rose.", mechanism: "Gold rose as real yields fell." };
+    assert.equal(checkThemeCards({ themeCards: [good, b] }).ok, true);
   });
   it("fails a long so-what", () => {
     const mechanism = Array(6).fill("Oil keeps a war premium.").join(" ");
-    assert.match(checkThemeCards({ themeCards: [{ ...good, mechanism }] }).message, /2–4/);
+    assert.match(checkThemeCards({ themeCards: [{ ...good, mechanism }] }).message, /1–4/);
   });
   it("fails sourcing caveats as so-what", () => {
     const mechanism = "That figure is 09:57 a.m. EDT, not a settle.";
