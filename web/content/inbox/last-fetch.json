@@ -1,8 +1,18 @@
 {
-  "at": "2026-12-14T15:06:14.147Z",
-  "briefingDate": "2026-12-14",
+  "at": "2026-12-15T01:06:43.292Z",
+  "briefingDate": "2026-12-15",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-15.md",
+      "subject": "彭博财经早茶: 中国信贷数据疲软；LME干预铝市",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 7044,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-15.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-15.png"
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-14.md",
@@ -61,11 +71,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-01.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-30.md",
       "skipped": true
     }
   ],
@@ -149,16 +154,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 英伟达加强合规；中国限制腿式机器人出口",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-01.md"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶：以色列联合组阁遇阻；台湾地方选举民进党大胜",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-11-30.md"
-    },
-    {
-      "reason": "weekly-duplicate",
-      "subject": "Last chance: 30% off Glassnode Advanced ends 1 December",
-      "from": "\"Glassnode\" <insights@glassnode.com>"
     }
   ]
 }
