@@ -1,15 +1,12 @@
 {
-  "at": "2026-12-15T19:56:38.720Z",
+  "at": "2026-12-15T20:47:40.716Z",
   "briefingDate": "2026-12-16",
   "ok": true,
   "saved": [
     {
       "sourceId": "glassnode-insights",
       "path": "web/content/inbox/glassnode-insights/2026-W51.md",
-      "subject": "The Price of Money: stocks crack, Bitcoin wobbles",
-      "from": "\"Glassnode\" <insights@glassnode.com>",
-      "chars": 2662,
-      "mailbox": "[Gmail]/All Mail"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -73,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "weekly-exists",
+      "subject": "The Price of Money: stocks crack, Bitcoin wobbles",
+      "path": "web/content/inbox/glassnode-insights/2026-W51.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 中国信贷数据疲软；LME干预铝市",
