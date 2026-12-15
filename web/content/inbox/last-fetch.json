@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-15T23:26:00.053Z",
+  "at": "2026-12-15T23:47:39.150Z",
   "briefingDate": "2026-12-16",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-16.md",
-      "subject": "彭博财经早茶: 中美元首晚宴；美PPI刺激加息担忧",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6711,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-16.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-16.png"
+      "skipped": true
     },
     {
       "sourceId": "glassnode-insights",
@@ -80,6 +75,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 中美元首晚宴；美PPI刺激加息担忧",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-16.md"
+    },
     {
       "reason": "weekly-exists",
       "subject": "The Price of Money: stocks crack, Bitcoin wobbles",
