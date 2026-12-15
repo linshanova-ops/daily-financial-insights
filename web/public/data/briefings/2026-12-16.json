@@ -75,19 +75,6 @@
       }
     },
     {
-      "label": "华尔街见闻 12月15日盘中",
-      "href": "https://wallstreetcn.com/articles/3788176",
-      "books": [
-        "us-equities",
-        "fx",
-        "commodities"
-      ],
-      "influence": {
-        "en": "Wallstreetcn (15 December). Tuesday's session color: Oracle's cloud beat, Nvidia near a 50% drawdown from its high, the dollar above 106, and bitcoin under 45,000 dollars.",
-        "zh": "华尔街见闻（12月15日）。周二分时：甲骨文云业务超预期、英伟达距高点回撤约五成、美元站上106、比特币跌破4.5万美元。"
-      }
-    },
-    {
       "label": "华尔街见闻 摩根大通目标",
       "href": "https://wallstreetcn.com/articles/3788182",
       "books": [
@@ -446,17 +433,13 @@
       ],
       "status": "new",
       "fact": {
-        "en": "The morning brief said gold rose, with the drop in oil providing support. Wallstreetcn reported spot gold above 3,700 dollars an ounce during Tuesday's session.",
-        "zh": "财经早茶：金价上涨，油价回落提供支撑。华尔街见闻：周二盘中现货黄金站上每盎司3,700美元上方。"
+        "en": "The morning brief said gold rose, with the drop in oil providing support.",
+        "zh": "财经早茶：金价上涨，油价回落提供支撑。"
       },
       "factSources": [
         {
           "label": "彭博财经早茶 Dec 16",
           "href": "https://www.bloomberg.com/asia"
-        },
-        {
-          "label": "华尔街见闻 12月15日盘中",
-          "href": "https://wallstreetcn.com/articles/3788176"
         }
       ],
       "mechanism": {
@@ -684,18 +667,6 @@
     "zh": "美股周二再次在早盘上涨消退后下跌，核心生产者价格仍硬，原油结算价跌至四个月低点。一家大行下调了2027年标普500目标，特朗普设宴招待习近平，议程点到人工智能规则和波音飞机。"
   },
   "globalChanged": [
-    {
-      "text": {
-        "en": "Asian equities fell broadly, with the regional benchmark near a three-week low and the tech sub-index down nearly 3%, Wallstreetcn reported.",
-        "zh": "华尔街见闻：亚洲股市全线承压，区域基准指数跌至三周低点附近，科技股子指数重挫近3%。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月15日盘中",
-          "href": "https://wallstreetcn.com/articles/3788176"
-        }
-      ]
-    },
     {
       "text": {
         "en": "The morning brief reported that Putin told aides Russia would take all of Ukraine's Donbas by the end of June next year, and that Lavrov met Rubio and Vance at the G20.",
@@ -1004,8 +975,8 @@
           "zh": "美光在美股现金收盘后公布财季业绩。"
         },
         "source": {
-          "label": "华尔街见闻 12月15日盘中",
-          "href": "https://wallstreetcn.com/articles/3788176"
+          "label": "彭博财经早茶 Dec 16",
+          "href": "https://www.bloomberg.com/asia"
         }
       },
       {
@@ -1034,8 +1005,8 @@
           "zh": "欧洲央行公布利率决议。"
         },
         "source": {
-          "label": "华尔街见闻 12月15日盘中",
-          "href": "https://wallstreetcn.com/articles/3788176"
+          "label": "彭博财经早茶 Dec 16",
+          "href": "https://www.bloomberg.com/asia"
         }
       },
       {
@@ -1049,8 +1020,8 @@
           "zh": "英国央行公布利率决议。"
         },
         "source": {
-          "label": "华尔街见闻 12月15日盘中",
-          "href": "https://wallstreetcn.com/articles/3788176"
+          "label": "彭博财经早茶 Dec 16",
+          "href": "https://www.bloomberg.com/asia"
         }
       }
     ]
@@ -1257,11 +1228,7 @@
               "label": "Yahoo Finance (GC=F)",
               "href": "https://finance.yahoo.com/quote/GC%3DF/"
             },
-            "contract": "2027-02",
-            "printNote": {
-              "en": "Wallstreetcn reported spot gold above 3,700 dollars during the 15 December session. This row is the Yahoo GC=F quote.",
-              "zh": "华尔街见闻报12月15日盘中现货黄金站上3,700美元上方。这一行是Yahoo的GC=F报价。"
-            }
+            "contract": "2027-02"
           },
           {
             "id": "brent",
