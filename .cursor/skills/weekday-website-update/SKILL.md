@@ -181,9 +181,9 @@ Banned closers: a separate sentence that only names the market (“Crude settled
                            # MODERATE: desk view, tick, or no dated settle yet
                            # WEAK: headline the books did not trade
   assets: [Bunds, EUR]     # 1–3 books this force actually moved
-  fact: >-                 # 1–3 lines, `Cite: statement`. Only prints this So what uses.
-    Destatis: August flash CPI is +2.9% y/y after +2.8% in July, with energy +10.5%; finals are due 10 September.
-    财经早茶 欧洲股债: Bunds fell for a sixth session as Middle East risk fed inflation worry.
+  fact: >-                 # 1–3 lines. A theme card's fact / 事实 does not name the source. The source link under the card already does. Do not repeat the source in the fact body, in either language. Only prints this So what uses.
+    August flash CPI is +2.9% y/y after +2.8% in July, with energy +10.5%; finals are due 10 September.
+    Bunds fell for a sixth session as Middle East risk fed inflation worry.
   factSources:             # exactly those cites, ≤ 4 chips
     - { label: Destatis, href: ... }
     - { label: 彭博财经早茶 Sep 3, href: ... }
