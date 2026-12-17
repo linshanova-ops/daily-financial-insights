@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-17T01:03:27.554Z",
+  "at": "2026-12-17T01:26:56.906Z",
   "briefingDate": "2026-12-17",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-17.md",
-      "subject": "彭博财经早茶: 美商务部长听证会；中国债牛料延续",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6714,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-17.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-17.png"
+      "skipped": true
     },
     {
       "sourceId": "glassnode-insights",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 美商务部长听证会；中国债牛料延续",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-17.md"
+    },
     {
       "reason": "weekly-exists",
       "subject": "Q4 at Glassnode: new datasets, from TradFi perps to quantum exposure",
