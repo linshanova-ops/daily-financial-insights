@@ -1,16 +1,26 @@
 {
-  "at": "2026-12-16T12:00:02.511Z",
-  "briefingDate": "2026-12-16",
+  "at": "2026-12-17T01:03:27.554Z",
+  "briefingDate": "2026-12-17",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-16.md",
-      "skipped": true
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-17.md",
+      "subject": "彭博财经早茶: 美商务部长听证会；中国债牛料延续",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6714,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-17.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-17.png"
     },
     {
       "sourceId": "glassnode-insights",
       "path": "web/content/inbox/glassnode-insights/2026-W51.md",
+      "skipped": true
+    },
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-16.md",
       "skipped": true
     },
     {
@@ -62,23 +72,23 @@
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-03.md",
       "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-02.md",
-      "skipped": true
     }
   ],
   "skipped": [
+    {
+      "reason": "weekly-exists",
+      "subject": "Q4 at Glassnode: new datasets, from TradFi perps to quantum exposure",
+      "path": "web/content/inbox/glassnode-insights/2026-W51.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 中美元首晚宴；美PPI刺激加息担忧",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-16.md"
     },
     {
-      "reason": "weekly-exists",
+      "reason": "weekly-duplicate",
       "subject": "The Price of Money: stocks crack, Bitcoin wobbles",
-      "path": "web/content/inbox/glassnode-insights/2026-W51.md"
+      "from": "\"Glassnode\" <insights@glassnode.com>"
     },
     {
       "reason": "exists-keep",
@@ -149,16 +159,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 日美财长或讨论汇率问题；黄仁勋参院作证前夕现身GTC",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-03.md"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶: 黄仁勋听证会；北京提示机构勿大举卖股",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-02.md"
-    },
-    {
-      "reason": "weekly-duplicate",
-      "subject": "Bitcoin is back at support, and capitulation signals are piling up",
-      "from": "\"Glassnode\" <insights@glassnode.com>"
     }
   ]
 }
