@@ -161,7 +161,7 @@ const SOURCE_EN = [
   ["欧洲央行 12月17日决议", "ECB Dec 17 decision"],
   ["英国央行 12月17日决议", "Bank of England Dec 17"],
   ["美国财政部收益率", "US Treasury yields"],
-  ["路透 12月17日失业救济", "Reuters Dec 17 jobless claims"],
+  ["CNBC 12月17日失业救济", "CNBC Dec 17 jobless claims"],
   ["时事通信 12月17日日经", "Jiji Dec 17 Nikkei"],
   ["韩联社 12月17日综指", "Yonhap Dec 17 Kospi"],
   ["律动 12月17日比特币", "BlockBeats Dec 17 bitcoin"],

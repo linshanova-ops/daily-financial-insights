@@ -99,14 +99,14 @@
       }
     },
     {
-      "label": "路透 12月17日失业救济",
-      "href": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html",
+      "label": "CNBC 12月17日失业救济",
+      "href": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
       "books": [
         "rates"
       ],
       "influence": {
-        "en": "Reuters (17 December), carried on Yahoo Finance. Initial claims fell to 181,000, below a 195,000 forecast, and cyberattacks likely exaggerated the drop.",
-        "zh": "路透（12月17日），雅虎财经转载。首次申领降至18.1万，低于19.5万的预测，网络攻击可能放大了降幅。"
+        "en": "CNBC (17 December). Initial claims fell 14,000 to 181,000, below a 195,000 forecast.",
+        "zh": "CNBC（12月17日）。首次申领减少1.4万至18.1万，低于19.5万的预测。"
       }
     },
     {
@@ -284,13 +284,13 @@
     },
     {
       "text": {
-        "en": "Initial jobless claims fell 14,000 to 181,000, below a forecast of 195,000, Reuters reported.",
-        "zh": "路透：首次申领失业救济减少1.4万至18.1万，低于19.5万的预测。"
+        "en": "Initial jobless claims fell 14,000 to 181,000, below a forecast of 195,000, CNBC reported.",
+        "zh": "CNBC：首次申领失业救济减少1.4万至18.1万，低于19.5万的预测。"
       },
       "sources": [
         {
-          "label": "路透 12月17日失业救济",
-          "href": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html"
+          "label": "CNBC 12月17日失业救济",
+          "href": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
         }
       ]
     }
@@ -455,13 +455,13 @@
       ],
       "status": "escalated",
       "fact": {
-        "en": "Initial claims fell 14,000 to 181,000 in the week ending 12 December, below a forecast of 195,000. Cyberattacks on unemployment systems in at least 17 states likely exaggerated the drop.",
-        "zh": "截至12月12日当周，首次申领减少1.4万至18.1万，低于19.5万的预测。至少17个州的失业救济系统遭网络攻击，降幅很可能被放大了。"
+        "en": "Initial claims fell 14,000 to 181,000 in the week ending 12 December, below a forecast of 195,000.",
+        "zh": "截至12月12日当周，首次申领减少1.4万至18.1万，低于19.5万的预测。"
       },
       "factSources": [
         {
-          "label": "路透 12月17日失业救济",
-          "href": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html"
+          "label": "CNBC 12月17日失业救济",
+          "href": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
         }
       ],
       "mechanism": {
