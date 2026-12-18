@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-18T01:03:35.859Z",
+  "at": "2026-12-18T01:36:47.531Z",
   "briefingDate": "2026-12-18",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-18.md",
-      "subject": "彭博财经早茶: 日本央行料升息；英伟达新商业模式",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 7265,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-18.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-18.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 日本央行料升息；英伟达新商业模式",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-18.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 美商务部长听证会；中国债牛料延续",
