@@ -80,12 +80,12 @@ export function ThemeCards({ themes }: ThemeCardsProps) {
             zh="强、中、弱表示这件事有多重要，不是一笔交易有多确定。"
           />
         </p>
-        <ol className="mt-8 space-y-6">
+        <ol className="mt-8 flex flex-col gap-4">
           {ordered.map((theme, index) => (
             <li
               key={theme.id}
               id={`theme-${theme.id}`}
-              className="scroll-mt-40 border-b border-line pb-6 last:border-b-0"
+              className="scroll-mt-40 border border-line bg-paper p-5 sm:p-6"
             >
               <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                 <span className="text-sm font-semibold text-ink/65">
