@@ -14,6 +14,12 @@ const gradeStyles: Record<SignalGrade, string> = {
   WEAK: "bg-weak/10 text-weak",
 };
 
+const gradeCardBg: Record<SignalGrade, string> = {
+  STRONG: "bg-mist-deep",
+  MODERATE: "bg-paper",
+  WEAK: "bg-white",
+};
+
 interface ThemeCardsProps {
   themes: ThemeCard[];
 }
@@ -85,7 +91,7 @@ export function ThemeCards({ themes }: ThemeCardsProps) {
             <li
               key={theme.id}
               id={`theme-${theme.id}`}
-              className="scroll-mt-40 border border-line bg-paper p-5 sm:p-6"
+              className={`scroll-mt-40 border border-line ${gradeCardBg[theme.grade]} p-5 sm:p-6`}
             >
               <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                 <span className="text-sm font-semibold text-ink/65">
