@@ -86,7 +86,7 @@ export function ThemeCards({ themes }: ThemeCardsProps) {
             zh="强、中、弱表示这件事有多重要，不是一笔交易有多确定。"
           />
         </p>
-        <ol className="mt-8 flex flex-col gap-4">
+        <ol className="mt-8 grid gap-4 md:grid-cols-2">
           {ordered.map((theme, index) => (
             <li
               key={theme.id}
