@@ -1,25 +1,17 @@
 {
-  "at": "2026-12-21T01:03:42.030Z",
+  "at": "2026-12-21T01:20:29.211Z",
   "briefingDate": "2026-12-21",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-21.md",
-      "subject": "彭博财经早茶：美国扩大芯片贸易黑名单；华尔街仍看好明年中国股市",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6722,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-21.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-21.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-weekend-tea",
       "path": "web/content/inbox/bloomberg-weekend-tea/2026-W51.md",
-      "subject": "彭博周末茶歇：中美市场展望",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6709,
-      "mailbox": "[Gmail]/All Mail"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -78,6 +70,16 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶：美国扩大芯片贸易黑名单；华尔街仍看好明年中国股市",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-21.md"
+    },
+    {
+      "reason": "weekly-exists",
+      "subject": "彭博周末茶歇：中美市场展望",
+      "path": "web/content/inbox/bloomberg-weekend-tea/2026-W51.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 日本央行料升息；英伟达新商业模式",
