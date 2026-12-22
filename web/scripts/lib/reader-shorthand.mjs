@@ -13,6 +13,23 @@ const EARLY_ZH = "早期测试期，摘要从略。";
  * ponytail: static pairs, add a row when a new Chinese chip shows on the English page.
  */
 const SOURCE_EN = [
+  ["华尔街见闻 12月22日早餐", "Wallstreetcn Dec 22 brief"],
+  ["华尔街见闻 12月22日美股", "Wallstreetcn Dec 22 US stocks"],
+  ["华尔街见闻 12月22日芯片", "Wallstreetcn Dec 22 chips"],
+  ["华尔街见闻 12月22日比特币", "Wallstreetcn Dec 22 bitcoin"],
+  ["华尔街见闻 12月22日中金", "Wallstreetcn Dec 22 CICC"],
+  ["华尔街见闻 12月22日策略", "Wallstreetcn Dec 22 strategy"],
+  ["第一财经 12月22日美股", "Yicai Dec 22 US stocks"],
+  ["财新 12月22日早报", "Caixin Dec 22 brief"],
+  ["财新 12月22日财政", "Caixin Dec 22 fiscal"],
+  ["财新 12月21日券商", "Caixin Dec 21 brokers"],
+  ["新华社 12月22日原油", "Xinhua Dec 22 oil"],
+  ["韩联社 12月21日综指", "Yonhap Dec 21 Kospi"],
+  ["彭博财经早茶 Dec 22", "Bloomberg morning brief Dec 22"],
+  ["路透 12月21日黄金", "Reuters Dec 21 gold"],
+  ["AP 12月21日黄金", "AP Dec 21 gold"],
+  ["律动 12月22日比特币", "BlockBeats Dec 22 bitcoin"],
+  ["CNBC 12月21日美股", "CNBC Dec 21 US stocks"],
   ["华尔街见闻 12月21日早餐", "Wallstreetcn Dec 21 brief"],
   ["华尔街见闻 12月21日芯片", "Wallstreetcn Dec 21 chips"],
   ["华尔街见闻 12月21日日程", "Wallstreetcn Dec 21 calendar"],
