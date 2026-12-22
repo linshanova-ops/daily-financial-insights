@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-22T01:03:57.954Z",
+  "at": "2026-12-22T01:26:57.542Z",
   "briefingDate": "2026-12-22",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-22.md",
-      "subject": "彭博财经早茶: 美国国会通过AI芯片出口管制法案；中国创新药价格新规",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6526,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-22.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-22.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 美国国会通过AI芯片出口管制法案；中国创新药价格新规",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-22.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶：美国扩大芯片贸易黑名单；华尔街仍看好明年中国股市",
