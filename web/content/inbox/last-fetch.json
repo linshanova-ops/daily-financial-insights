@@ -1,8 +1,26 @@
 {
-  "at": "2026-12-22T07:13:10.649Z",
-  "briefingDate": "2026-12-22",
+  "at": "2026-12-23T01:01:57.126Z",
+  "briefingDate": "2026-12-23",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-23.md",
+      "subject": "彭博财经早茶：标普下调英伟达评级；阿斯麦警告芯片短缺或加剧",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6539,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-23.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-23.png"
+    },
+    {
+      "sourceId": "glassnode-insights",
+      "path": "web/content/inbox/glassnode-insights/2026-W52.md",
+      "subject": "What past crashes tell us about Bitcoin now",
+      "from": "\"Glassnode\" <insights@glassnode.com>",
+      "chars": 2692,
+      "mailbox": "[Gmail]/All Mail"
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-22.md",
@@ -26,11 +44,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-17.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "glassnode-insights",
-      "path": "web/content/inbox/glassnode-insights/2026-W51.md",
       "skipped": true
     },
     {
@@ -62,11 +75,6 @@
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-09.md",
       "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-08.md",
-      "skipped": true
     }
   ],
   "skipped": [
@@ -96,9 +104,9 @@
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-17.md"
     },
     {
-      "reason": "weekly-exists",
+      "reason": "weekly-duplicate",
       "subject": "Q4 at Glassnode: new datasets, from TradFi perps to quantum exposure",
-      "path": "web/content/inbox/glassnode-insights/2026-W51.md"
+      "from": "\"Glassnode\" <insights@glassnode.com>"
     },
     {
       "reason": "exists-keep",
@@ -154,11 +162,6 @@
       "reason": "weekly-duplicate",
       "subject": "A Crisis of Faith: Bitcoin holders took the largest dollar losses ever",
       "from": "\"Glassnode\" <insights@glassnode.com>"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶: 特斯拉SpaceX合并告吹；中国出口料放缓",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-08.md"
     }
   ]
 }
