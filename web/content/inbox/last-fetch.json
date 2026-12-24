@@ -1,8 +1,18 @@
 {
-  "at": "2026-12-23T06:48:09.408Z",
-  "briefingDate": "2026-12-23",
+  "at": "2026-12-24T01:03:41.167Z",
+  "briefingDate": "2026-12-24",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-24.md",
+      "subject": "彭博财经早茶: 中美贸易休战延长半年；美国核心PEC通胀率降温",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6185,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-24.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-24.png"
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-23.md",
@@ -61,11 +71,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-10.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-09.md",
       "skipped": true
     }
   ],
@@ -154,16 +159,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 美联储加息；英伟达季报预警",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-10.md"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶: 美指控串谋转运英伟达芯片；中国通胀料降",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-09.md"
-    },
-    {
-      "reason": "weekly-duplicate",
-      "subject": "A Crisis of Faith: Bitcoin holders took the largest dollar losses ever",
-      "from": "\"Glassnode\" <insights@glassnode.com>"
     }
   ]
 }
