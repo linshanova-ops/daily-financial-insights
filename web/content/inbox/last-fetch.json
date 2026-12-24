@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-24T01:03:41.167Z",
+  "at": "2026-12-24T06:56:27.860Z",
   "briefingDate": "2026-12-24",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-24.md",
-      "subject": "彭博财经早茶: 中美贸易休战延长半年；美国核心PEC通胀率降温",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6185,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-24.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-24.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 中美贸易休战延长半年；美国核心PEC通胀率降温",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-24.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶：标普下调英伟达评级；阿斯麦警告芯片短缺或加剧",
