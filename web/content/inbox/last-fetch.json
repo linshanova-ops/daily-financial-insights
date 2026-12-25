@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-25T01:04:56.209Z",
+  "at": "2026-12-25T01:16:37.303Z",
   "briefingDate": "2026-12-25",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-25.md",
-      "subject": "彭博财经早茶: 特朗普将签署芯片出口管制法案；LME第四次干预铝市",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6064,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-25.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-25.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 特朗普将签署芯片出口管制法案；LME第四次干预铝市",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-25.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 中美贸易休战延长半年；美国核心PEC通胀率降温",
