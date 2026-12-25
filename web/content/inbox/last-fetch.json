@@ -1,8 +1,18 @@
 {
-  "at": "2026-12-24T06:56:27.860Z",
-  "briefingDate": "2026-12-24",
+  "at": "2026-12-25T01:04:56.209Z",
+  "briefingDate": "2026-12-25",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-25.md",
+      "subject": "彭博财经早茶: 特朗普将签署芯片出口管制法案；LME第四次干预铝市",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 6064,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-25.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-25.png"
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-24.md",
@@ -61,11 +71,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-11.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-10.md",
       "skipped": true
     }
   ],
@@ -149,16 +154,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 中美延长贸易休战；美国加息预期升高",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-11.md"
-    },
-    {
-      "reason": "weekly-duplicate",
-      "subject": "New on Glassnode: Perpetual Futures on Traditional Assets",
-      "from": "\"Glassnode\" <insights@glassnode.com>"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶: 美联储加息；英伟达季报预警",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-10.md"
     }
   ]
 }
