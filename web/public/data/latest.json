@@ -1,35 +1,111 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "title": {
     "en": "Daily Financial Briefing",
     "zh": "每日金融简报"
   },
   "spine": {
-    "en": "Chip Bill, Bitcoin Bounce",
-    "zh": "芯片法案比特币反弹"
+    "en": "Chip Bill, Bond Warning",
+    "zh": "芯片法案债市风险"
   },
   "coverageWindow": {
-    "en": "December 24–25, 2026",
-    "zh": "2026年12月24日至25日"
+    "en": "December 26–28, 2026",
+    "zh": "2026年12月26日至28日"
   },
-  "publishedAt": "2026-12-25T01:12:45.171Z",
+  "publishedAt": "2026-12-28T01:10:57.380Z",
   "marketTone": {
-    "en": "US stocks rose in a shortened Christmas Eve session. Trump said he would sign the chip-export bill, and chip shares fell late in the day.",
-    "zh": "美股在圣诞前夜的缩短交易日上涨。特朗普表示将签署芯片出口管制法案，芯片股尾盘下跌。"
+    "en": "US and European markets were closed on Friday for Christmas. Trump said he will not sign the chip-export bill and will let it become law, and the People's Bank of China said it will watch irrational bond trading.",
+    "zh": "欧美股市上周五因圣诞节休市。特朗普表示不会签署芯片出口法案，并允许其成为法律；中国央行表示将关注债市非理性交易。"
   },
   "keySources": [
+    {
+      "label": "彭博财经早茶 Dec 28",
+      "href": "https://www.bloomberg.com/asia",
+      "books": [
+        "us-equities",
+        "asia-equities",
+        "rates",
+        "fx",
+        "commodities",
+        "crypto"
+      ],
+      "influence": {
+        "en": "Bloomberg morning brief (28 December). Markets at a glance, the international and Greater China items, today's chart, and the calendar.",
+        "zh": "财经早茶（12月28日）。市场一览、国际要闻、大中华新闻、今日图表，以及日程。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月28日早餐",
+      "href": "https://wallstreetcn.com/articles/3788963",
+      "books": [
+        "asia-equities",
+        "us-equities",
+        "crypto",
+        "rates"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (28 December). The morning wrap, including Friday's A-share drop, the chip-bill comments, and this week's dated events.",
+        "zh": "华尔街见闻（12月28日）。早盘综述，包括周五A股下跌、芯片法案表态，以及本周日程。"
+      }
+    },
+    {
+      "label": "财新 12月28日早知道",
+      "href": "https://finance.caixin.com/2026-12-28/102519434.html",
+      "books": [
+        "asia-equities",
+        "rates"
+      ],
+      "influence": {
+        "en": "Caixin (28 December). The securities regulator's talks on market stabilization, and the payment-account attacks.",
+        "zh": "财新（12月28日）。证监会就稳市工作走访多部委，以及支付账户遭攻击。"
+      }
+    },
+    {
+      "label": "财新 12月28日芯片",
+      "href": "https://international.caixin.com/2026-12-28/102519445.html",
+      "books": [
+        "us-equities",
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Caixin (28 December). Trump's reversal on signing the chip-export bill, and the 1 January effective date.",
+        "zh": "财新（12月28日）。特朗普改口不签署芯片出口法案，以及1月1日生效。"
+      }
+    },
+    {
+      "label": "第一财经 12月25日A股",
+      "href": "https://www.yicai.com/news/103507173.html",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Yicai (25 December). Friday's Shanghai, Shenzhen, and ChiNext closes.",
+        "zh": "第一财经（12月25日）。周五上证、深证和创业板收盘。"
+      }
+    },
+    {
+      "label": "第一财经 12月28日央行",
+      "href": "https://www.yicai.com/epaper/pc/202612/28/content_56185.html",
+      "books": [
+        "rates",
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Yicai (28 December). The fourth-quarter monetary-policy meeting, the bond-trading wording, and the 10-year yield's first break below 1.5%.",
+        "zh": "第一财经（12月28日）。四季度货币政策例会、债市表述，以及10年期收益率首次跌破1.5%。"
+      }
+    },
     {
       "label": "第一财经 12月25日美股",
       "href": "https://www.yicai.com/news/103506163.html",
       "books": [
         "us-equities",
         "commodities",
-        "rates",
-        "crypto"
+        "rates"
       ],
       "influence": {
-        "en": "Yicai (25 December). Thursday's US closes, the chip-share drop, the crude settles, the February gold settle, and the January hike odds.",
-        "zh": "第一财经（12月25日）。周四美股收盘、芯片股下跌、原油结算价、2月黄金结算价，以及1月加息概率。"
+        "en": "Yicai (25 December). Thursday's US closes, the crude settles, and the January hike odds.",
+        "zh": "第一财经（12月25日）。周四美股收盘、原油结算价，以及1月加息概率。"
       }
     },
     {
@@ -39,91 +115,63 @@
         "us-equities"
       ],
       "influence": {
-        "en": "CNBC (24 December). Thursday's Dow, S&P 500, and Nasdaq closes, and Trump's comment that he would sign the chip bill.",
-        "zh": "CNBC（12月24日）。周四道指、标普500和纳斯达克收盘，以及特朗普称将签署芯片法案。"
+        "en": "CNBC (24 December). Thursday's Dow, S&P 500, and Nasdaq closes in the shortened session.",
+        "zh": "CNBC（12月24日）。周四缩短交易日里道指、标普500和纳斯达克收盘。"
       }
     },
     {
-      "label": "华尔街见闻 12月25日早餐",
-      "href": "https://wallstreetcn.com/articles/3788858",
+      "label": "律动 12月28日芯片",
+      "href": "https://www.theblockbeats.info/flash/384925",
       "books": [
-        "us-equities",
-        "asia-equities",
-        "commodities",
-        "fx",
+        "us-equities"
+      ],
+      "influence": {
+        "en": "BlockBeats (28 December). Trump said he would not sign the chip bill and would let it move forward.",
+        "zh": "律动（12月28日）。特朗普称不会签署芯片法案，但会让其继续推进。"
+      }
+    },
+    {
+      "label": "律动 12月27日比特币",
+      "href": "https://www.theblockbeats.info/flash/384911",
+      "books": [
         "crypto"
       ],
       "influence": {
-        "en": "Wallstreetcn (25 December). The morning wrap, including A-share closes, the yuan, gold, copper, and the chip-bill reaction.",
-        "zh": "华尔街见闻（12月25日）。早盘综述，包括A股收盘、人民币、黄金、铜，以及芯片法案后的反应。"
+        "en": "BlockBeats (27 December). Bitcoin briefly traded above 50,000 dollars.",
+        "zh": "律动（12月27日）。比特币一度回到50,000美元上方。"
       }
     },
     {
-      "label": "华尔街见闻 12月25日芯片",
-      "href": "https://wallstreetcn.com/articles/3788855",
+      "label": "律动 12月27日美联储",
+      "href": "https://www.theblockbeats.info/flash/384920",
       "books": [
-        "us-equities"
+        "rates"
       ],
       "influence": {
-        "en": "Wallstreetcn (25 December). Trump's decision to sign the chip bill and the late drop in chip shares.",
-        "zh": "华尔街见闻（12月25日）。特朗普决定签署芯片法案，以及芯片股尾盘下跌。"
+        "en": "BlockBeats (27 December). The chance of a January Fed increase stayed at 85%.",
+        "zh": "律动（12月27日）。美联储1月加息概率仍为85%。"
       }
     },
     {
-      "label": "华尔街见闻 12月25日铝",
-      "href": "https://wallstreetcn.com/articles/3788852",
+      "label": "CoinDesk 12月25日圣诞",
+      "href": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
       "books": [
-        "commodities"
+        "crypto"
       ],
       "influence": {
-        "en": "Wallstreetcn (25 December). The London Metal Exchange's fourth aluminum intervention and the cash premium.",
-        "zh": "华尔街见闻（12月25日）。伦敦金属交易所第四次干预铝市，以及现货升水。"
+        "en": "CoinDesk (25 December). Bitcoin's Christmas Day move above 50,000 dollars.",
+        "zh": "CoinDesk（12月25日）。比特币圣诞节升至50,000美元上方。"
       }
     },
     {
-      "label": "华尔街见闻 12月25日人民币",
-      "href": "https://wallstreetcn.com/articles/3788828",
+      "label": "CoinDesk 12月25日Coinbase",
+      "href": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
       "books": [
-        "fx"
+        "crypto"
       ],
       "influence": {
-        "en": "Wallstreetcn (25 December). Thursday's onshore and offshore yuan closes.",
-        "zh": "华尔街见闻（12月25日）。周四在岸和离岸人民币收盘。"
-      }
-    },
-    {
-      "label": "华尔街见闻 12月25日住建",
-      "href": "https://wallstreetcn.com/articles/3788822",
-      "books": [
-        "asia-equities"
-      ],
-      "influence": {
-        "en": "Wallstreetcn (25 December). The housing ministry's 2027 plan to steady the property market.",
-        "zh": "华尔街见闻（12月25日）。住建部门2027年稳住房地产市场的安排。"
-      }
-    },
-    {
-      "label": "华尔街见闻 12月25日植田",
-      "href": "https://wallstreetcn.com/articles/3788834",
-      "books": [
-        "rates",
-        "fx"
-      ],
-      "influence": {
-        "en": "Wallstreetcn (25 December). Bank of Japan governor Ueda on AI and the timing of later rate increases.",
-        "zh": "华尔街见闻（12月25日）。日本央行行长植田和男谈人工智能与后续加息时机。"
-      }
-    },
-    {
-      "label": "财新 12月24日休战",
-      "href": "https://international.caixin.com/2026-12-24/102518505.html",
-      "books": [
-        "asia-equities",
-        "us-equities"
-      ],
-      "influence": {
-        "en": "Caixin (24 December). The commerce ministry's confirmation that the trade arrangement runs to 10 July 2027.",
-        "zh": "财新（12月24日）。商务部确认经贸安排延至2027年7月10日。"
+        "en": "CoinDesk (25 December). Coinbase said a deposit bug took corporate cash and customer funds were unaffected.",
+        "zh": "CoinDesk（12月25日）。Coinbase称入金漏洞带走公司资金，客户资金未受影响。"
       }
     },
     {
@@ -133,63 +181,19 @@
         "commodities"
       ],
       "influence": {
-        "en": "Reuters (24 December). Thursday's Brent and WTI settles, and Energy Aspects on the Iran risk premium.",
-        "zh": "路透（12月24日）。周四布伦特和WTI结算价，以及Energy Aspects对伊朗风险溢价的看法。"
+        "en": "Reuters (24 December). Thursday's Brent and WTI settles.",
+        "zh": "路透（12月24日）。周四布伦特和WTI结算价。"
       }
     },
     {
-      "label": "CoinDesk 12月24日比特币",
-      "href": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "label": "阿拉伯新闻 12月28日油轮",
+      "href": "https://www.arabnews.com/world/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-3017985",
       "books": [
-        "crypto"
+        "commodities"
       ],
       "influence": {
-        "en": "CoinDesk (24 December). Bitcoin's Christmas Eve level and the December decline.",
-        "zh": "CoinDesk（12月24日）。比特币圣诞前夜的价位，以及12月以来的跌幅。"
-      }
-    },
-    {
-      "label": "CoinDesk 12月24日走势",
-      "href": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-      "books": [
-        "crypto"
-      ],
-      "influence": {
-        "en": "CoinDesk (24 December). The December low and the range around 49,000 dollars.",
-        "zh": "CoinDesk（12月24日）。12月低点，以及49,000美元附近的区间。"
-      }
-    },
-    {
-      "label": "律动 12月24日比特币",
-      "href": "https://www.theblockbeats.info/flash/384630",
-      "books": [
-        "crypto"
-      ],
-      "influence": {
-        "en": "BlockBeats (24 December). Bitcoin moved back above 49,000 dollars.",
-        "zh": "律动（12月24日）。比特币回升并突破49,000美元。"
-      }
-    },
-    {
-      "label": "律动 12月24日芯片",
-      "href": "https://www.theblockbeats.info/flash/384558",
-      "books": [
-        "us-equities"
-      ],
-      "influence": {
-        "en": "BlockBeats (24 December). SemiAnalysis on whether the chip bill can be enforced.",
-        "zh": "律动（12月24日）。SemiAnalysis对芯片法案能否执行的看法。"
-      }
-    },
-    {
-      "label": "律动 12月24日休战",
-      "href": "https://www.theblockbeats.info/flash/384512",
-      "books": [
-        "asia-equities"
-      ],
-      "influence": {
-        "en": "BlockBeats (24 December). The six-month extension of the trade truce, and the chip bill still outside that deal.",
-        "zh": "律动（12月24日）。贸易休战延长半年，以及芯片法案仍不在该安排之内。"
+        "en": "Reuters via Arab News (28 December). A tanker was hit near Khasab at the entrance to the Strait of Hormuz.",
+        "zh": "阿拉伯新闻转述路透（12月28日）。一艘油轮在霍尔木兹海峡入口附近的哈萨卜外海遇袭。"
       }
     },
     {
@@ -204,77 +208,129 @@
       }
     },
     {
-      "label": "日经 12月25日东京物价",
-      "href": "https://www.nikkei.com/article/DGXZQOUA211IJ0R21C26A2000000/",
+      "label": "人民银行 12月25日例会",
+      "href": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
       "books": [
         "rates",
-        "fx"
+        "asia-equities"
       ],
       "influence": {
-        "en": "Nikkei (25 December). December Tokyo core consumer prices against the forecast.",
-        "zh": "日经（12月25日）。12月东京核心消费者物价，以及市场预期。"
+        "en": "People's Bank of China (25 December). The fourth-quarter meeting kept a moderately loose stance and flagged irrational bond trading.",
+        "zh": "人民银行（12月25日）。四季度例会延续适度宽松，并提示关注债市非理性交易。"
       }
     },
     {
-      "label": "OANDA 12月25日东京物价",
-      "href": "https://www.oanda.jp/lab-education/market_news/tokyocpi-dec-2026-review/",
+      "label": "商务部 12月27日调查",
+      "href": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_fbaaf51cf0b84caa83dee6e48b2c063b.html",
       "books": [
-        "rates",
-        "fx"
+        "asia-equities",
+        "us-equities"
       ],
       "influence": {
-        "en": "OANDA (25 December). December Tokyo core consumer prices, the prior reading, and November unemployment against the forecast.",
-        "zh": "OANDA（12月25日）。12月东京核心消费者物价、前值，以及11月失业率与预期。"
+        "en": "Commerce ministry (27 December). Two investigations into US trade barriers are finished, and the conclusions will be published later.",
+        "zh": "商务部（12月27日）。对美两起贸易壁垒调查已完成，结论将适时公布。"
       }
     },
     {
-      "label": "Glassnode 12月22日链上",
-      "href": "https://research.glassnode.com/the-week-onchain-week-51-2026/",
+      "label": "新华社 12月27日利润",
+      "href": "https://www.news.cn/fortune/20261227/ab8d3e4e3a2f4c1ea15a197ceec88582/c.html",
       "books": [
-        "crypto"
+        "asia-equities"
       ],
       "influence": {
-        "en": "Glassnode (22 December). How bitcoin has behaved after past crashes.",
-        "zh": "Glassnode（12月22日）。过去几次大跌之后比特币的表现。"
+        "en": "Xinhua (27 December). January-November industrial profits and the November monthly pace.",
+        "zh": "新华社（12月27日）。1至11月工业企业利润，以及11月当月增速。"
       }
     },
     {
-      "label": "人民银行 12月25日MLF",
-      "href": "https://www.chinanews.com.cn/cj/2026/12-24/10754364.shtml",
+      "label": "中金 12月28日利润",
+      "href": "http://mp.weixin.qq.com/s?__biz=MzU0MTkwMTczOQ==&mid=2247515543&idx=1&sn=b2f9db51dd46adf4e5de6433f602cc3d&chksm=faca2567793f3a532e6ce7050f4e6919fd26c16d0f29b201d307695eface2e4ed6eb021520b4&scene=0&xtrack=1#rd",
       "books": [
+        "asia-equities",
         "rates"
       ],
       "influence": {
-        "en": "China News (24 December). The 200 billion yuan one-year MLF set for 25 December.",
-        "zh": "中新网（12月24日）。定于12月25日开展的2000亿元1年期MLF。"
+        "en": "CICC (28 December). November industrial profits, and the central bank's new wording on bond trading.",
+        "zh": "中金（12月28日）。11月工业企业利润，以及央行对债市的新表述。"
       }
     },
     {
-      "label": "中金 12月14日美元",
-      "href": "http://mp.weixin.qq.com/s?__biz=Mzg4OTY5NzE3Ng==&mid=2247514313&idx=1&sn=e318081f48cd143843170de4a86f06ed&chksm=ce8225abc9c5c7f5ce78eca47f04b801f27a1e459776b4ae774c09a956ca65d811ddc41036fe&scene=0&xtrack=1#rd",
+      "label": "标普全球 12月16日PMI",
+      "href": "https://pmi.spglobal.com/Public/Home/PressRelease/082491cfe96649da932cb5cc356565ae",
+      "books": [
+        "fx",
+        "rates"
+      ],
+      "influence": {
+        "en": "S&P Global (16 December). The December flash euro-area composite, manufacturing, and services readings.",
+        "zh": "标普全球（12月16日）。12月欧元区综合、制造业和服务业初值。"
+      }
+    },
+    {
+      "label": "路透 12月28日日本央行",
+      "href": "https://www.channelnewsasia.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-6738791",
       "books": [
         "rates",
         "fx"
       ],
       "influence": {
-        "en": "CICC (14 December). How far extra Fed increases are already in the dollar.",
-        "zh": "中金（12月14日）。额外加息预期已在多大程度上计入美元。"
+        "en": "Reuters (28 December). Bank of Japan opinions on the weak yen and the December rate increase.",
+        "zh": "路透（12月28日）。日本央行意见摘要中关于弱日元和12月加息的看法。"
       }
     },
     {
-      "label": "彭博财经早茶 Dec 25",
-      "href": "https://www.bloomberg.com/asia",
+      "label": "路透 12月28日日本生产",
+      "href": "https://www.channelnewsasia.com/business/japan-november-factory-output-edges-up-02-month-month-6738776",
       "books": [
-        "us-equities",
-        "asia-equities",
-        "rates",
-        "fx",
-        "commodities",
-        "crypto"
+        "asia-equities"
       ],
       "influence": {
-        "en": "Bloomberg morning brief (25 December). Markets at a glance, the international and Greater China items, today's chart, and the calendar.",
-        "zh": "财经早茶（12月25日）。市场一览、国际要闻、大中华新闻、今日图表，以及日程。"
+        "en": "Reuters (28 December). Japan's November industrial production.",
+        "zh": "路透（12月28日）。日本11月工业生产。"
+      }
+    },
+    {
+      "label": "路透 12月28日日本零售",
+      "href": "https://www.newsweekjapan.jp/articles/-/344562",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Reuters via Newsweek Japan (28 December). Japan's November retail sales against the forecast.",
+        "zh": "新闻周刊日本版转述路透（12月28日）。日本11月零售销售，以及市场预期。"
+      }
+    },
+    {
+      "label": "日经指数 12月25日",
+      "href": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12252026&idx=nk225",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Nikkei Indexes (25 December). Friday's Nikkei 225 close.",
+        "zh": "日经指数（12月25日）。周五日经225收盘。"
+      }
+    },
+    {
+      "label": "新华社 12月24日港股",
+      "href": "https://english.news.cn/20261224/ed1ecd9b992948c99dcae22966deb8a2/c.html",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Xinhua (24 December). Thursday's Hang Seng and Hang Seng Tech closes, the last Hong Kong session before Christmas.",
+        "zh": "新华社（12月24日）。周四恒生指数和恒生科技指数收盘，这是圣诞前最后一个港股交易日。"
+      }
+    },
+    {
+      "label": "联合通讯社 12月24日韩国",
+      "href": "https://en.yna.co.kr/view/AEN20261224006000320",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Yonhap (24 December). Thursday's Kospi close, before the Christmas holiday.",
+        "zh": "联合通讯社（12月24日）。周四韩国综合指数收盘，随后是圣诞假期。"
       }
     },
     {
@@ -282,11 +338,12 @@
       "href": "https://wallstreetcn.com/articles/3788523",
       "books": [
         "us-equities",
-        "rates"
+        "rates",
+        "asia-equities"
       ],
       "influence": {
-        "en": "Wallstreetcn (21 December). Holiday closes, Tokyo prices, and later dated events still in this week's window.",
-        "zh": "华尔街见闻（12月21日）。假期休市、东京物价，以及仍在本周窗口内的后续日程。"
+        "en": "Wallstreetcn (21 December). Robot export controls, Fed minutes, and China's December PMIs still in this window.",
+        "zh": "华尔街见闻（12月21日）。仍在本窗口内的机器人出口管制、美联储纪要，以及中国12月PMI。"
       }
     },
     {
@@ -305,28 +362,28 @@
     {
       "id": "bloomberg-chart-of-day",
       "title": {
-        "en": "Bitcoin's 2026 decline is still sitting near the December low",
-        "zh": "比特币2026年的下跌仍停在12月低位附近"
+        "en": "Eurozone private-sector activity is still expanding, at a slower pace",
+        "zh": "欧元区私营部门活动仍在扩张，增速放缓"
       },
       "kind": "insight",
-      "imageSrc": "/inbox-charts/bloomberg-2026-12-25.png",
-      "imageSrcEn": "/inbox-charts/bloomberg-2026-12-25-en.png",
+      "imageSrc": "/inbox-charts/bloomberg-2026-12-28.png",
+      "imageSrcEn": "/inbox-charts/bloomberg-2026-12-28-en.png",
       "analysis": {
-        "en": "An approximate chart reading puts bitcoin near 49,000 dollars, after a December drop toward about 42,000 from a start near 90,000. The bounce has stayed in that low area, so the year's decline is still the main fact for the coin.",
-        "zh": "图上的约数显示，比特币目前约在49,000美元，12月曾跌向约42,000美元，年初约在90,000美元。这次反弹仍停在低位附近，全年下跌仍是这枚币眼前的主要事实。"
+        "en": "The December flash composite PMI was 51.3, down from 51.9 in November and still above 50. Manufacturing was 52.1 and services activity was 50.9. Output is still rising, and the slower pace gives the European Central Bank less reason to hurry another increase.",
+        "zh": "12月综合PMI初值为51.3，低于11月的51.9，仍在50上方。制造业为52.1，服务业活动为50.9。产出仍在上升，增速放缓后，欧洲央行加快再次加息的理由变弱。"
       },
       "source": {
-        "label": "彭博财经早茶 Dec 25",
+        "label": "彭博财经早茶 Dec 28",
         "href": "https://www.bloomberg.com/asia"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         },
         {
-          "label": "CoinDesk 12月24日走势",
-          "href": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
+          "label": "标普全球 12月16日PMI",
+          "href": "https://pmi.spglobal.com/Public/Home/PressRelease/082491cfe96649da932cb5cc356565ae"
         }
       ]
     }
@@ -334,8 +391,8 @@
   "summary": [
     {
       "text": {
-        "en": "The Dow rose 432.69 points, or 0.86%, to 50,539.15 on Thursday, the S&P 500 rose 0.71% to 7,430.93, and the Nasdaq rose 0.63% to 25,187.15, CNBC reported. The session ended at 1 p.m. eastern time.",
-        "zh": "CNBC：道指周四上涨432.69点，即0.86%，至50,539.15；标普500上涨0.71%至7,430.93；纳斯达克上涨0.63%至25,187.15。交易在美东时间下午1时结束。"
+        "en": "The Dow rose 0.86% to 50,539.15 on Thursday, the S&P 500 rose 0.71% to 7,430.93, and the Nasdaq rose 0.63% to 25,187.15, CNBC reported. US markets were closed on Friday for Christmas.",
+        "zh": "CNBC：道指周四上涨0.86%，至50,539.15；标普500上涨0.71%，至7,430.93；纳斯达克上涨0.63%，至25,187.15。美国股市上周五因圣诞节休市。"
       },
       "sources": [
         {
@@ -350,17 +407,45 @@
     },
     {
       "text": {
-        "en": "February WTI fell 0.36 dollars, or 0.44%, to 80.93 dollars a barrel, and February Brent rose 0.15 dollars, or 0.17%, to 90.80 dollars, Reuters reported. The snapshot Brent row is the Yahoo BZ=F bar.",
-        "zh": "路透：WTI 2月合约下跌0.36美元，即0.44%，至每桶80.93美元；布伦特2月合约上涨0.15美元，即0.17%，至90.80美元。快照布伦特一行是Yahoo的BZ=F行情。"
+        "en": "The Shanghai Composite fell 0.72% to 3,557.74 on Friday, the Shenzhen Component fell 1.6% to 10,310.05, and the ChiNext fell 2.18% to 2,189.33, Yicai reported.",
+        "zh": "第一财经：上证指数周五下跌0.72%，至3,557.74；深证成指下跌1.6%，至10,310.05；创业板指下跌2.18%，至2,189.33。"
+      },
+      "sources": [
+        {
+          "label": "第一财经 12月25日A股",
+          "href": "https://www.yicai.com/news/103507173.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Nikkei 225 fell 0.61% to 60,245.04 on Friday. Hong Kong was closed that day; the Hang Seng last closed at 22,697.41 on Thursday, up 0.46%, and the Hang Seng Tech closed at 3,621.78, up 0.81%. The Kospi last closed at 5,246.43 on Thursday, up 0.44%.",
+        "zh": "日经225周五下跌0.61%，至60,245.04。港股当天休市；恒生指数周四收于22,697.41，上涨0.46%，恒生科技指数收于3,621.78，上涨0.81%。韩国综合指数周四收于5,246.43，上涨0.44%。"
+      },
+      "sources": [
+        {
+          "label": "日经指数 12月25日",
+          "href": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12252026&idx=nk225"
+        },
+        {
+          "label": "新华社 12月24日港股",
+          "href": "https://english.news.cn/20261224/ed1ecd9b992948c99dcae22966deb8a2/c.html"
+        },
+        {
+          "label": "联合通讯社 12月24日韩国",
+          "href": "https://en.yna.co.kr/view/AEN20261224006000320"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "February WTI settled at 80.93 dollars a barrel on Thursday, and February Brent settled at 90.80 dollars, Reuters reported. The snapshot Brent row is the Yahoo BZ=F bar. Monday's early move is still an open session.",
+        "zh": "路透：WTI 2月合约周四结算价为每桶80.93美元，布伦特2月合约结算价为90.80美元。快照布伦特一行是Yahoo的BZ=F行情。周一早盘仍是未收盘时段。"
       },
       "sources": [
         {
           "label": "路透 12月24日原油",
           "href": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
-        },
-        {
-          "label": "第一财经 12月25日美股",
-          "href": "https://www.yicai.com/news/103506163.html"
         }
       ]
     },
@@ -378,205 +463,148 @@
     },
     {
       "text": {
-        "en": "COMEX February gold settled 0.78% higher, at 3,646.70 dollars an ounce, Yicai reported. The snapshot row is the Yahoo gold-futures bar.",
-        "zh": "第一财经：COMEX 2月黄金结算价上涨0.78%，至每盎司3,646.70美元。快照一行是Yahoo黄金期货行情。"
+        "en": "Bitcoin traded above 50,000 dollars on Christmas Day, CoinDesk reported. On 27 December it briefly traded above 50,000 dollars, up 1.68% over 24 hours, BlockBeats reported. The snapshot bitcoin row is the CoinGecko quote.",
+        "zh": "CoinDesk：比特币圣诞节升至50,000美元上方。律动：12月27日比特币一度回到50,000美元上方，24小时上涨1.68%。快照比特币一行是CoinGecko行情。"
       },
       "sources": [
         {
-          "label": "第一财经 12月25日美股",
-          "href": "https://www.yicai.com/news/103506163.html"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Bitcoin was 2.7% higher at 48,500 dollars and still 18% lower in December, CoinDesk reported. The snapshot bitcoin row is the CoinGecko quote.",
-        "zh": "CoinDesk：比特币上涨2.7%，至48,500美元，12月以来仍下跌18%。快照比特币一行是CoinGecko行情。"
-      },
-      "sources": [
-        {
-          "label": "CoinDesk 12月24日比特币",
-          "href": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
+          "label": "CoinDesk 12月25日圣诞",
+          "href": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
         },
         {
-          "label": "律动 12月24日比特币",
-          "href": "https://www.theblockbeats.info/flash/384630"
+          "label": "律动 12月27日比特币",
+          "href": "https://www.theblockbeats.info/flash/384911"
         }
       ]
     }
   ],
   "signal": {
-    "en": "US stocks rose for a second day, while Trump's decision to sign the chip bill hit chip shares late and bitcoin moved back toward 50,000 dollars.",
-    "zh": "美股连涨两日；特朗普决定签署芯片法案后，芯片股尾盘下跌，比特币重新靠近50,000美元。"
+    "en": "The chip bill is set to take effect without a presidential signature, A-shares already fell on Friday, and the central bank is watching the bond rally.",
+    "zh": "芯片法案将在总统不签署的情况下生效；A股周五已经下跌，央行同时在关注债市上涨。"
   },
   "watch": {
-    "en": "US stocks are closed today for Christmas. China publishes industrial profits at 09:30 on 27 December. The Bank of Japan publishes December meeting opinions at 07:50 on 28 December. The Fed publishes December minutes at 03:00 on 31 December. China publishes the December PMIs at 09:30 that morning.",
-    "zh": "美国股市今天因圣诞节休市。中国在12月27日09:30公布工业企业利润。日本央行在12月28日07:50公布12月会议意见摘要。美联储在12月31日03:00公布12月会议纪要。中国在当天早上09:30公布12月PMI。"
+    "en": "The US publishes the November goods-trade balance at 21:30 today. China robot export controls take effect on 29 December. The Fed publishes December minutes at 03:00 on 31 December. China publishes the December PMIs at 09:30 that morning. The chip bill is set to become law on 1 January.",
+    "zh": "美国今天21:30公布11月商品贸易余额。中国机器人出口管制在12月29日施行。美联储在12月31日03:00公布12月会议纪要。中国在当天早上09:30公布12月PMI。芯片法案定于1月1日成为法律。"
   },
   "themeCards": [
     {
-      "id": "us-equities",
-      "title": {
-        "en": "US stocks rose for a second day in a short session",
-        "zh": "美股在缩短交易日里连涨两日"
-      },
-      "grade": "STRONG",
-      "assets": [
-        {
-          "en": "US stocks",
-          "zh": "美股"
-        }
-      ],
-      "status": "continuing",
-      "fact": {
-        "en": "The Dow rose 432.69 points, or 0.86%, to 50,539.15, the S&P 500 rose 0.71% to 7,430.93, and the Nasdaq rose 0.63% to 25,187.15. The session ended at 1 p.m. eastern time.",
-        "zh": "道指上涨432.69点，即0.86%，至50,539.15；标普500上涨0.71%至7,430.93；纳斯达克上涨0.63%至25,187.15。交易在美东时间下午1时结束。"
-      },
-      "factSources": [
-        {
-          "label": "CNBC 12月24日美股",
-          "href": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
-        },
-        {
-          "label": "第一财经 12月25日美股",
-          "href": "https://www.yicai.com/news/103506163.html"
-        },
-        {
-          "label": "华尔街见闻 12月25日早餐",
-          "href": "https://wallstreetcn.com/articles/3788858"
-        }
-      ],
-      "mechanism": {
-        "en": "The indexes closed higher even after chip shares turned down late. Stankiewicz (24 December): the S&P 500 closed above its 40-week average, the level he was watching for a further rise.",
-        "zh": "芯片股尾盘转跌，指数仍然收高。Stankiewicz（12月24日）：标普500收在40周均线上方，这是他观察后续上涨的位置。"
-      }
-    },
-    {
       "id": "chip-controls",
       "title": {
-        "en": "Trump said he will sign the chip-export bill",
-        "zh": "特朗普表示将签署芯片出口法案"
+        "en": "The chip-export bill is set to become law without a signature",
+        "zh": "芯片出口法案将在不签署的情况下成为法律"
       },
       "grade": "STRONG",
       "assets": [
         {
           "en": "Chip shares",
           "zh": "芯片股"
+        },
+        {
+          "en": "China stocks",
+          "zh": "中国股票"
         }
       ],
       "status": "escalated",
       "fact": {
-        "en": "Trump said he would sign the export-controls bill and would not veto it. The Philadelphia semiconductor index fell 0.90% to 9,743.25.",
-        "zh": "特朗普表示将签署出口管制法案，并且不会否决。费城半导体指数下跌0.90%，至9,743.25。"
+        "en": "Trump said he would not sign the export-controls bill and would let it become law. The ChiNext index fell 2.18% to 2,189.33 on Friday.",
+        "zh": "特朗普表示不会签署出口管制法案，并允许其成为法律。创业板指周五下跌2.18%，至2,189.33。"
       },
       "factSources": [
         {
-          "label": "CNBC 12月24日美股",
-          "href": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+          "label": "财新 12月28日芯片",
+          "href": "https://international.caixin.com/2026-12-28/102519445.html"
         },
         {
-          "label": "第一财经 12月25日美股",
-          "href": "https://www.yicai.com/news/103506163.html"
+          "label": "第一财经 12月25日A股",
+          "href": "https://www.yicai.com/news/103507173.html"
         },
         {
-          "label": "华尔街见闻 12月25日芯片",
-          "href": "https://wallstreetcn.com/articles/3788855"
-        },
-        {
-          "label": "律动 12月24日芯片",
-          "href": "https://www.theblockbeats.info/flash/384558"
+          "label": "律动 12月28日芯片",
+          "href": "https://www.theblockbeats.info/flash/384925"
         }
       ],
       "mechanism": {
-        "en": "The veto question closed, and chip shares fell in the last minutes of the session. SemiAnalysis (24 December): the Commerce Department unit that would enforce the new rules is short of staff and money, so the bill's reach depends on enforcement.",
-        "zh": "否决的问题已经关上，芯片股在收盘前下跌。SemiAnalysis（12月24日）：负责执行新规的商务部部门缺人和缺钱，法案能走多远取决于执行。"
+        "en": "Skipping the signature still lets the new export limits take effect, so Beijing's warning of countermeasures is now tied to a dated law. Friday's ChiNext drop came while US stocks were closed, so the China chip chain had already moved on the bill.",
+        "zh": "不签署仍会让新的出口限制生效，北京所说的反制因此对着一部有日期的法律。周五创业板下跌时美股休市，中国芯片链已经先对法案作出反应。"
       }
     },
     {
-      "id": "trade-truce",
+      "id": "oil",
       "title": {
-        "en": "Beijing confirmed the trade arrangement runs to July",
-        "zh": "北京确认经贸安排延至明年7月"
+        "en": "Weekend tanker attacks continued around Hormuz",
+        "zh": "霍尔木兹海峡附近周末仍有油轮遇袭"
       },
       "grade": "MODERATE",
       "assets": [
         {
-          "en": "China stocks",
-          "zh": "中国股票"
-        },
-        {
-          "en": "US stocks",
-          "zh": "美股"
+          "en": "Crude",
+          "zh": "原油"
         }
       ],
-      "status": "continuing",
+      "status": "escalated",
       "fact": {
-        "en": "The commerce ministry said the Kuala Lumpur trade arrangement now runs to 10 July 2027, from 10 January.",
-        "zh": "商务部表示，吉隆坡经贸安排由2027年1月10日延长至2027年7月10日。"
+        "en": "February WTI settled at 80.93 dollars a barrel on Thursday, and February Brent settled at 90.80 dollars. A tanker was hit 18 nautical miles from Khasab on Sunday.",
+        "zh": "WTI 2月合约周四结算价为每桶80.93美元，布伦特2月合约结算价为90.80美元。周日一艘油轮在哈萨卜外海18海里处遇袭。"
       },
       "factSources": [
         {
-          "label": "财新 12月24日休战",
-          "href": "https://international.caixin.com/2026-12-24/102518505.html"
+          "label": "路透 12月24日原油",
+          "href": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+        },
+        {
+          "label": "阿拉伯新闻 12月28日油轮",
+          "href": "https://www.arabnews.com/world/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-3017985"
         },
         {
           "label": "第一财经 12月25日美股",
           "href": "https://www.yicai.com/news/103506163.html"
-        },
-        {
-          "label": "律动 12月24日休战",
-          "href": "https://www.theblockbeats.info/flash/384512"
         }
       ],
       "mechanism": {
-        "en": "China's confirmation turns Wednesday's US announcement into a joint extension, so the January expiry is off until July. BlockBeats (24 December): the chip bill sits outside that arrangement, so the truce does not settle export controls.",
-        "zh": "中方确认后，周三美方的宣布成为双方延期，1月到期延到7月。律动（12月24日）：芯片法案不在该安排之内，休战并没有解决出口管制。"
+        "en": "The last completed settle stayed close to Wednesday's level even as shipping attacks continued, so the weekend strike has not yet shown up as a new close. Monday's early drop is still an open session.",
+        "zh": "航运袭击仍在继续，最近一次完成的结算价仍靠近周三水平，周末这次遇袭还没有变成新的收盘价。周一早盘仍是未收盘时段。"
       }
     },
     {
       "id": "bitcoin",
       "title": {
-        "en": "Bitcoin moved back toward 50,000 dollars",
-        "zh": "比特币重新靠近50,000美元"
+        "en": "Bitcoin moved above 50,000 dollars and then slipped back",
+        "zh": "比特币升破50,000美元后又回落"
       },
-      "grade": "STRONG",
+      "grade": "MODERATE",
       "assets": [
         {
           "en": "Bitcoin",
           "zh": "比特币"
         }
       ],
-      "status": "escalated",
+      "status": "continuing",
       "fact": {
-        "en": "Bitcoin was 2.7% higher at 48,500 dollars and still 18% lower in December. It later moved back above 49,000 dollars.",
-        "zh": "比特币上涨2.7%，至48,500美元，12月以来仍下跌18%。随后又回到49,000美元上方。"
+        "en": "Bitcoin traded above 50,000 dollars on Christmas Day. On 27 December it briefly moved back above that level, up 1.68% over 24 hours.",
+        "zh": "比特币圣诞节升至50,000美元上方。12月27日一度回到这一水平上方，24小时上涨1.68%。"
       },
       "factSources": [
         {
-          "label": "CoinDesk 12月24日比特币",
-          "href": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
+          "label": "CoinDesk 12月25日圣诞",
+          "href": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
         },
         {
-          "label": "CoinDesk 12月24日走势",
-          "href": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
-        },
-        {
-          "label": "律动 12月24日比特币",
-          "href": "https://www.theblockbeats.info/flash/384630"
+          "label": "律动 12月27日比特币",
+          "href": "https://www.theblockbeats.info/flash/384911"
         }
       ],
       "mechanism": {
-        "en": "The bounce still sits inside December's decline. Glassnode (22 December): after past crashes, price typically stayed close to its low for about two months, and half of the later upside breaks failed within three months.",
-        "zh": "这次反弹仍在12月的下跌之内。Glassnode（12月22日）：过去几次大跌之后，价格通常在低位附近停留约两个月，此后向上突破里有一半在三个月内失败。"
+        "en": "The weekend bounce still sits inside December's decline, so a move through 50,000 dollars has not held as a new range.",
+        "zh": "周末反弹仍在12月的下跌之内，升破50,000美元还没有变成新的区间。"
       }
     },
     {
       "id": "fed-hike",
       "title": {
-        "en": "The 10-year yield rose to 5.04%",
-        "zh": "10年期收益率升至5.04%"
+        "en": "January hike odds stayed at 85% over the holiday",
+        "zh": "假期里1月加息概率仍为85%"
       },
-      "grade": "STRONG",
+      "grade": "MODERATE",
       "assets": [
         {
           "en": "US rates",
@@ -589,8 +617,8 @@
       ],
       "status": "continuing",
       "fact": {
-        "en": "On 24 December the 2-year par yield was 4.85%, the 10-year was 5.04%, and the 30-year was 5.43%. Traders still put the chance of a January increase at about 85%.",
-        "zh": "12月24日，2年期票面收益率为4.85%，10年期为5.04%，30年期为5.43%。交易员仍认为1月加息的可能性约为85%。"
+        "en": "On 24 December the 2-year par yield was 4.85% and the 10-year was 5.04%. Traders still put the chance of a January increase at 85%.",
+        "zh": "12月24日，2年期票面收益率为4.85%，10年期为5.04%。交易员仍认为1月加息的可能性为85%。"
       },
       "factSources": [
         {
@@ -598,37 +626,8 @@
           "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_yield_curve"
         },
         {
-          "label": "第一财经 12月25日美股",
-          "href": "https://www.yicai.com/news/103506163.html"
-        }
-      ],
-      "mechanism": {
-        "en": "The 10-year yield rose while the 2-year yield eased, so the gap between them widened into the holiday. CICC (14 December): markets have already priced most of the extra increases, so yields need data that lift those odds again before they rise further.",
-        "zh": "10年期收益率上升，2年期收益率回落，两者差距在假期前扩大。中金（12月14日）：市场已经计入大部分额外加息，收益率要再往上，需要数据把这些概率重新抬高。"
-      }
-    },
-    {
-      "id": "oil",
-      "title": {
-        "en": "Crude barely moved after Wednesday's drop",
-        "zh": "原油在周三下跌后几乎持平"
-      },
-      "grade": "MODERATE",
-      "assets": [
-        {
-          "en": "Crude",
-          "zh": "原油"
-        }
-      ],
-      "status": "continuing",
-      "fact": {
-        "en": "February WTI fell 0.36 dollars, or 0.44%, to 80.93 dollars a barrel, and February Brent rose 0.15 dollars, or 0.17%, to 90.80 dollars.",
-        "zh": "WTI 2月合约下跌0.36美元，即0.44%，至每桶80.93美元；布伦特2月合约上涨0.15美元，即0.17%，至90.80美元。"
-      },
-      "factSources": [
-        {
-          "label": "路透 12月24日原油",
-          "href": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+          "label": "律动 12月27日美联储",
+          "href": "https://www.theblockbeats.info/flash/384920"
         },
         {
           "label": "第一财经 12月25日美股",
@@ -636,81 +635,15 @@
         }
       ],
       "mechanism": {
-        "en": "Tanker attacks near Hormuz continued, and the price still finished close to Wednesday's settle. Energy Aspects (24 December): crude gave back some of the geopolitical premium after Trump ruled out immediate action against Iran.",
-        "zh": "霍尔木兹海峡附近的油轮遇袭仍在继续，价格仍收在周三结算价附近。Energy Aspects（12月24日）：特朗普排除立即对伊朗采取行动后，原油吐回一部分地缘溢价。"
-      }
-    },
-    {
-      "id": "gold",
-      "title": {
-        "en": "February gold rose and the week still finished lower",
-        "zh": "2月黄金上涨，全周仍收跌"
-      },
-      "grade": "STRONG",
-      "assets": [
-        {
-          "en": "Gold",
-          "zh": "黄金"
-        }
-      ],
-      "status": "continuing",
-      "fact": {
-        "en": "COMEX February gold settled 0.78% higher, at 3,646.70 dollars an ounce. For the week, gold futures fell 0.85%.",
-        "zh": "COMEX 2月黄金结算价上涨0.78%，至每盎司3,646.70美元。全周期金下跌0.85%。"
-      },
-      "factSources": [
-        {
-          "label": "第一财经 12月25日美股",
-          "href": "https://www.yicai.com/news/103506163.html"
-        },
-        {
-          "label": "华尔街见闻 12月25日早餐",
-          "href": "https://wallstreetcn.com/articles/3788858"
-        }
-      ],
-      "mechanism": {
-        "en": "The daily rise did not reverse the weekly drop. The 10-year yield is still above 5%, so the cost of holding gold stays high.",
-        "zh": "单日上涨没有扭转全周的下跌。10年期收益率仍在5%上方，持有黄金的成本仍然偏高。"
-      }
-    },
-    {
-      "id": "aluminum",
-      "title": {
-        "en": "The London Metal Exchange cut the aluminum premium cap again",
-        "zh": "伦敦金属交易所再次下调铝升水上限"
-      },
-      "grade": "MODERATE",
-      "assets": [
-        {
-          "en": "Aluminum",
-          "zh": "铝"
-        }
-      ],
-      "status": "new",
-      "fact": {
-        "en": "The exchange cut the overnight aluminum premium cap to 0.25% of the cash price, from 0.5%. The cash premium over the three-month contract was about 22 dollars a tonne, from more than 400 dollars a month earlier.",
-        "zh": "交易所把铝隔夜升水上限从现货价格的0.5%下调至0.25%。现货较三个月合约的升水约每吨22美元，一个月前曾超过400美元。"
-      },
-      "factSources": [
-        {
-          "label": "华尔街见闻 12月25日铝",
-          "href": "https://wallstreetcn.com/articles/3788852"
-        },
-        {
-          "label": "彭博财经早茶 Dec 25",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ],
-      "mechanism": {
-        "en": "The squeeze is about metal that can be delivered to the exchange, and the cash premium has already collapsed from its peak. The exchange is still capping the overnight spread because nearby tightness has not fully cleared.",
-        "zh": "这次挤仓针对的是能交到交易所的金属，现货升水已经从高点大幅回落。交易所仍在限制隔夜价差，因为近月的紧张还没有完全解除。"
+        "en": "The 10-year yield is still above the 2-year yield, and a January increase is already the base case, so yields need a new data surprise before they move much further.",
+        "zh": "10年期收益率仍高于2年期，1月加息已经是基准情形，收益率要再明显变动，需要新的数据意外。"
       }
     },
     {
       "id": "boj-cpi",
       "title": {
-        "en": "Tokyo core inflation returned to 3%",
-        "zh": "东京核心通胀回到3%"
+        "en": "Japan's November output barely rose after the December hike",
+        "zh": "日本12月加息后，11月产出几乎持平"
       },
       "grade": "MODERATE",
       "assets": [
@@ -723,28 +656,201 @@
           "zh": "日本利率"
         }
       ],
-      "status": "new",
+      "status": "continuing",
       "fact": {
-        "en": "December Tokyo core consumer prices rose 3.1% from a year earlier, below the 3.2% forecast and above November's 2.8%. Energy prices rose 12.9%.",
-        "zh": "12月东京核心消费者物价同比上涨3.1%，低于3.2%的预期，高于11月的2.8%。能源价格上涨12.9%。"
+        "en": "November industrial production rose 0.2% from October. One board member said holding off a December increase entailed considerable risk because of the weak yen.",
+        "zh": "11月工业生产环比上涨0.2%。一名政策委员表示，因日元偏弱，12月若不加息将有相当风险。"
       },
       "factSources": [
         {
-          "label": "日经 12月25日东京物价",
-          "href": "https://www.nikkei.com/article/DGXZQOUA211IJ0R21C26A2000000/"
+          "label": "路透 12月28日日本生产",
+          "href": "https://www.channelnewsasia.com/business/japan-november-factory-output-edges-up-02-month-month-6738776"
         },
         {
-          "label": "OANDA 12月25日东京物价",
-          "href": "https://www.oanda.jp/lab-education/market_news/tokyocpi-dec-2026-review/"
-        },
-        {
-          "label": "华尔街见闻 12月25日植田",
-          "href": "https://wallstreetcn.com/articles/3788834"
+          "label": "路透 12月28日日本央行",
+          "href": "https://www.channelnewsasia.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-6738791"
         }
       ],
       "mechanism": {
-        "en": "Energy led the faster yearly pace, even though the reading missed the forecast. Ueda (24 December): AI demand is lifting Japanese prices in the near term and could lower inflation later, so the next increase still depends on that path.",
-        "zh": "能源推高了同比涨幅，尽管读数低于预期。植田和男（12月24日）：人工智能需求短期推高日本物价，之后可能压低通胀，下一次加息仍取决于这条路径。"
+        "en": "Output barely rose, while the published opinions show the weak yen was part of the case for the December increase. The yen and Japanese rates now have to absorb both a soft factory reading and that inflation worry.",
+        "zh": "产出几乎没有增加，已公布的意见显示弱日元是12月加息理由的一部分。日元和日本利率现在要同时消化偏弱的工厂数据和这份通胀担忧。"
+      }
+    },
+    {
+      "id": "trade-truce",
+      "title": {
+        "en": "Beijing finished two US trade-barrier probes and held the findings",
+        "zh": "北京完成两起对美贸易壁垒调查，结论尚未公布"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "China stocks",
+          "zh": "中国股票"
+        },
+        {
+          "en": "US stocks",
+          "zh": "美股"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "The commerce ministry said two investigations into US trade barriers are finished and the conclusions will be published later.",
+        "zh": "商务部表示，对美两起贸易壁垒调查已经完成，结论将适时公布。"
+      },
+      "factSources": [
+        {
+          "label": "商务部 12月27日调查",
+          "href": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_fbaaf51cf0b84caa83dee6e48b2c063b.html"
+        },
+        {
+          "label": "华尔街见闻 12月28日早餐",
+          "href": "https://wallstreetcn.com/articles/3788963"
+        }
+      ],
+      "mechanism": {
+        "en": "Holding the conclusions back leaves Beijing a later step outside the July trade arrangement. The chip bill still sits outside that deal, so the truce does not settle export controls.",
+        "zh": "结论暂不公布，北京在7月经贸安排之外仍留有后续步骤。芯片法案仍不在该安排之内，休战并没有解决出口管制。"
+      }
+    },
+    {
+      "id": "euro-pmi",
+      "title": {
+        "en": "Euro-area private-sector growth slowed and stayed above 50",
+        "zh": "欧元区私营部门增速放缓，仍在50上方"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Euro",
+          "zh": "欧元"
+        },
+        {
+          "en": "Bunds",
+          "zh": "德国国债"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "The December flash composite PMI was 51.3, down from 51.9. Manufacturing was 52.1 and services activity was 50.9.",
+        "zh": "12月综合PMI初值为51.3，低于51.9。制造业为52.1，服务业活动为50.9。"
+      },
+      "factSources": [
+        {
+          "label": "标普全球 12月16日PMI",
+          "href": "https://pmi.spglobal.com/Public/Home/PressRelease/082491cfe96649da932cb5cc356565ae"
+        },
+        {
+          "label": "彭博财经早茶 Dec 28",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "Output is still rising, and this was the weakest expansion in six months, so another ECB increase is less urgent. Williamson (16 December): slowing growth and cooling inflation will temper expectations of further rate increases.",
+        "zh": "产出仍在上升，但这是六个月来最弱的一次扩张，欧洲央行再次加息的紧迫性下降。Williamson（12月16日）：增长放缓和通胀降温，会压低进一步加息的预期。"
+      }
+    },
+    {
+      "id": "china-profits",
+      "title": {
+        "en": "Industrial profits rose 14.8% through November",
+        "zh": "前11个月工业企业利润增长14.8%"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "China stocks",
+          "zh": "中国股票"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "January-November profits of industrial firms rose 14.8%. November alone rose 4.9%.",
+        "zh": "1至11月规模以上工业企业利润同比增长14.8%。11月当月增长4.9%。"
+      },
+      "factSources": [
+        {
+          "label": "新华社 12月27日利润",
+          "href": "https://www.news.cn/fortune/20261227/ab8d3e4e3a2f4c1ea15a197ceec88582/c.html"
+        },
+        {
+          "label": "华尔街见闻 12月28日早餐",
+          "href": "https://wallstreetcn.com/articles/3788963"
+        }
+      ],
+      "mechanism": {
+        "en": "The year-to-date gain is still large, and the November pace is much slower, so the profit rebound is narrowing. CICC (28 December): higher costs dragged November profits, and electronics still carried most of the year's gain.",
+        "zh": "年初至今的增幅仍然较大，11月当月增速明显放慢，利润回升在收窄。中金（12月28日）：成本上升拖累了11月利润，电子行业仍贡献了全年大部分增量。"
+      }
+    },
+    {
+      "id": "pboc-bonds",
+      "title": {
+        "en": "The central bank flagged irrational trading in the bond market",
+        "zh": "央行提示关注债市非理性交易"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "China bonds",
+          "zh": "中国国债"
+        },
+        {
+          "en": "China rates",
+          "zh": "中国利率"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "The central bank said it will watch irrational bond trading after the 10-year yield first fell below 1.5%, and it named the reserve requirement among its tools.",
+        "zh": "10年期国债收益率首次跌破1.5%后，央行表示将关注债市非理性交易，并把存款准备金率列在工具之中。"
+      },
+      "factSources": [
+        {
+          "label": "人民银行 12月25日例会",
+          "href": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html"
+        },
+        {
+          "label": "第一财经 12月28日央行",
+          "href": "https://www.yicai.com/epaper/pc/202612/28/content_56185.html"
+        }
+      ],
+      "mechanism": {
+        "en": "The bank is trying to slow a bond rally without draining cash, so a reserve-ratio cut can sit next to a warning on long yields. CICC (28 December): the wording shift, from watching long yields to watching irrational trades, fits a mix of easy short-term cash and a slower drop in long yields.",
+        "zh": "央行想放慢债市上涨，同时不抽走资金，降准可以和长端收益率的警示放在一起。中金（12月28日）：表述从关注长期收益率改为关注非理性交易，对应的是短端资金偏松、长端收益率下行放慢的组合。"
+      }
+    },
+    {
+      "id": "china-stabilization",
+      "title": {
+        "en": "Four agencies lined up a larger stabilization role for Huijin",
+        "zh": "四部门明确加大汇金稳市作用"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "China stocks",
+          "zh": "中国股票"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "The securities regulator met the central bank, the state-asset agency, and the financial regulator on market stabilization. They said they will refine Central Huijin's quasi-stabilization role and the rules for insurance and pension money.",
+        "zh": "证监会与央行、国资委、金融监管总局就稳市工作交流。各方表示将优化中央汇金的类平准基金功能，并完善保险资金和年金入市安排。"
+      },
+      "factSources": [
+        {
+          "label": "财新 12月28日早知道",
+          "href": "https://finance.caixin.com/2026-12-28/102519434.html"
+        },
+        {
+          "label": "华尔街见闻 12月28日早餐",
+          "href": "https://wallstreetcn.com/articles/3788963"
+        }
+      ],
+      "mechanism": {
+        "en": "The talks turn last week's Huijin discussion into a four-agency plan, so the stabilization tools are meant to be used after the announcement.",
+        "zh": "这次交流把上周的汇金讨论变成四部门安排，稳市工具是准备动用的，而不只是宣布。"
       }
     }
   ],
@@ -752,72 +858,12 @@
     "items": [
       {
         "label": {
-          "en": "US stocks",
-          "zh": "美国股市"
+          "en": "Markets",
+          "zh": "市场"
         },
         "text": {
-          "en": "The S&P 500 rose for a second week, and technology shares kept recovering.",
-          "zh": "标普500指数连续两周上涨，科技股延续反弹势头。"
-        }
-      },
-      {
-        "label": {
-          "en": "China ADRs",
-          "zh": "中概股"
-        },
-        "text": {
-          "en": "The Golden Dragon China Index closed at a more than one-month high, with NetEase and JD.com among the largest contributors.",
-          "zh": "金龙中国指数收于逾一个月高位，网易和京东对指数涨幅贡献居前。"
-        }
-      },
-      {
-        "label": {
-          "en": "US Treasuries",
-          "zh": "美国债市"
-        },
-        "text": {
-          "en": "Longer-dated Treasuries led the decline before Christmas, the yield curve steepened, and futures volume was well below average.",
-          "zh": "圣诞节前长期国债领跌，收益率曲线趋陡，国债期货成交量远低于平均水平。"
-        }
-      },
-      {
-        "label": {
-          "en": "Foreign exchange",
-          "zh": "外汇市场"
-        },
-        "text": {
-          "en": "The dollar eased in thin trading as liquidity dried up ahead of the Christmas holiday.",
-          "zh": "美元在清淡交投中走低，随着圣诞假期临近，市场流动性逐渐枯竭。"
-        }
-      },
-      {
-        "label": {
-          "en": "Europe",
-          "zh": "欧洲股债"
-        },
-        "text": {
-          "en": "UK gilts rose, French and UK stocks rose for a sixth day, and Imperial Brands shares rose.",
-          "zh": "英国国债上涨，法国和英国股市连续第六日走高，Imperial Brands股价上涨。"
-        }
-      },
-      {
-        "label": {
-          "en": "Energy",
-          "zh": "能源"
-        },
-        "text": {
-          "en": "Oil held steady, and Iranian attacks had a limited effect on crude shipments through the Strait of Hormuz.",
-          "zh": "油价持稳，伊朗袭击对霍尔木兹海峡原油运输影响有限。"
-        }
-      },
-      {
-        "label": {
-          "en": "Metals",
-          "zh": "金属"
-        },
-        "text": {
-          "en": "London copper rose, the London Metal Exchange intervened in aluminum for a fourth time, and aluminum futures fell.",
-          "zh": "伦敦期铜上涨，LME第四次出手干预铝市场，期铝下跌。"
+          "en": "Major US and European markets were closed on Friday for the Christmas holiday.",
+          "zh": "欧美主要金融市场上周五因圣诞假期休市。"
         }
       }
     ],
@@ -827,127 +873,179 @@
     }
   },
   "globalRegime": {
-    "en": "US stocks rose in a short session, Trump said he would sign the chip bill, and bitcoin moved back toward 50,000 dollars. Crude finished close to Wednesday's settle.",
-    "zh": "美股在缩短交易日上涨，特朗普表示将签署芯片法案，比特币重新靠近50,000美元。原油收在周三结算价附近。"
+    "en": "US and European markets were closed on Friday. Trump said the chip bill will become law without his signature, and tanker attacks continued near Hormuz.",
+    "zh": "欧美市场周五休市。特朗普表示芯片法案将在他不签署的情况下成为法律，霍尔木兹海峡附近的油轮遇袭仍在继续。"
   },
   "globalChanged": [
     {
       "text": {
-        "en": "US retail diesel prices fell below 5 dollars a gallon for the first time since July, the morning brief said.",
-        "zh": "财经早茶：美国柴油零售价格自7月以来首次跌破每加仑5美元。"
+        "en": "Israel's strike killed a senior Hezbollah commander, and Houthi forces attacked Riyadh, the morning brief said. An Iran-aligned group in Iraq threatened the US embassy in Baghdad.",
+        "zh": "财经早茶：以色列空袭击杀真主党高级指挥官，也门胡塞武装袭击沙特利雅得。伊拉克一个亲伊朗武装威胁袭击美国驻巴格达大使馆。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "Russia and Ukraine largely kept the Christmas ceasefire, and the Kremlin played down the chance of extending it, the morning brief said.",
-        "zh": "财经早茶：俄罗斯和乌克兰基本遵守圣诞节停火协议，克里姆林宫淡化延长停火的可能性。"
+        "en": "Iran's foreign minister said there are no substantive talks with the United States and that the Strait of Hormuz will stay shut unless Tehran's demands are met, the morning brief said.",
+        "zh": "财经早茶：伊朗外长称与美国目前没有实质性谈判，除非德黑兰的要求得到满足，否则霍尔木兹海峡不会重新开放。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "Trump said he would decide in the coming weeks whether military action against Cuba is needed, the morning brief said, citing NBC.",
-        "zh": "财经早茶援引NBC：特朗普称将在未来几周内确定有无必要对古巴采取军事行动。"
+        "en": "Russia resumed strikes on Ukrainian energy sites after the two-day Christmas ceasefire, the morning brief said.",
+        "zh": "财经早茶：圣诞节两天停火结束后，俄罗斯恢复袭击，主要目标是乌克兰能源设施。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "A storm in the US Northeast cancelled hundreds of flights and delayed many more over the Christmas holiday, the morning brief said.",
-        "zh": "财经早茶：美国东北部强风暴扰乱圣诞假期出行，大量航班取消或延误。"
+        "en": "The Bank of Korea said it will set next year's rate path from inflation, growth, and financial stability, and it dropped the line on a possible further increase, the morning brief said.",
+        "zh": "财经早茶：韩国央行表示，明年利率路径将根据通胀、经济增长和金融稳定来决定，并删去了可能进一步加息的表述。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "European Central Bank policymaker Stournaras said the economy has yet to show stagflation and the next meeting is likely to pause rate increases, the morning brief said, citing Reuters.",
-        "zh": "财经早茶援引路透：欧洲央行管委Stournaras称经济尚未出现滞胀，下次会议很可能暂停加息。"
+        "en": "SK hynix started volume production of next-generation HBM4E memory, the morning brief said.",
+        "zh": "财经早茶：SK海力士提前量产下一代高带宽存储器HBM4E。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "The Imperial Brands board is willing to support a takeover offer from Altria and Japan Tobacco, the morning brief said.",
-        "zh": "财经早茶：英国烟草公司Imperial Brands董事会有意支持Altria与日本烟草提出的收购提议。"
+        "en": "Coinbase said a deposit-processing bug took a small amount of corporate cash on Christmas Day and customer funds were unaffected, CoinDesk reported.",
+        "zh": "CoinDesk：Coinbase称圣诞节入金处理漏洞带走少量公司资金，客户资金未受影响。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "CoinDesk 12月25日Coinbase",
+          "href": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+        },
+        {
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "The Pentagon published a new cyber strategy that would lean on private firms in military cyber operations, the morning brief said.",
-        "zh": "财经早茶：美国国防部发布新网络战略，计划借助私营企业协助军方开展网络行动。"
+        "en": "Trump said the Federal Reserve is the country's most dangerous enemy and that US rates should be the lowest in the world, the morning brief said.",
+        "zh": "财经早茶：特朗普称美联储才是美国最大、最危险的敌人，美国利率应该是全球最低。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "Japan's government expects Prime Minister Sanae Takaichi's growth plan to add to corporate capital spending, the morning brief said.",
-        "zh": "财经早茶：日本政府预计，首相高市早苗的促增长计划将增加企业资本支出。"
+        "en": "Japan's November retail sales rose 2.2% from a year earlier, below the 2.4% forecast, Reuters reported.",
+        "zh": "路透：日本11月零售销售同比上涨2.2%，低于2.4%的预期。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "路透 12月28日日本零售",
+          "href": "https://www.newsweekjapan.jp/articles/-/344562"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Iranian media said the Revolutionary Guards are trying to reduce dependence on crude exports, and the parliament speaker said Tehran wants to expand strategic energy cooperation with China, the morning brief said.",
+        "zh": "财经早茶：据伊朗媒体报道，伊斯兰革命卫队发言人表示伊朗正努力摆脱对原油出口的依赖，伊朗议会议长称德黑兰寻求扩大与中国的战略能源合作。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "Israel is said to be planning military action to support a US blockade of Iran, Wallstreetcn reported, citing CCTV.",
-        "zh": "华尔街见闻援引央视：以色列据称正筹划军事行动，以配合美国对伊朗的封锁。"
+        "en": "Putin signed a decree on next year's conscription, raising the planned intake of men aged 18 to 30 from this year's decree, the morning brief said.",
+        "zh": "财经早茶：普京签署法令，俄罗斯计划明年征召18至30岁男性入伍，人数高于今年法令设定的规模。"
       },
       "sources": [
         {
-          "label": "华尔街见闻 12月25日早餐",
-          "href": "https://wallstreetcn.com/articles/3788858"
+          "label": "彭博财经早茶 Dec 28",
+          "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "Japan's November unemployment rate rose to 2.5%, above the 2.4% forecast, OANDA reported.",
-        "zh": "OANDA：日本11月失业率升至2.5%，高于2.4%的预期。"
+        "en": "Trump accused Cuba of expanding its drone and missile arsenal and said the United States has a chance to \"liberate Cuba,\" the morning brief said.",
+        "zh": "财经早茶：特朗普指责古巴扩充无人机和导弹武库，并称美国有机会“解放古巴”。"
       },
       "sources": [
         {
-          "label": "OANDA 12月25日东京物价",
-          "href": "https://www.oanda.jp/lab-education/market_news/tokyocpi-dec-2026-review/"
+          "label": "彭博财经早茶 Dec 28",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "More than a dozen US aerial refueling tankers arrived in Florida on Friday and Saturday, and cruise passengers reported seeing US warships off Cuba, the morning brief said.",
+        "zh": "财经早茶：据报美军十余架空中加油机上周五和周六飞抵佛罗里达州，并有游轮乘客在古巴近海目击美国军舰。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 28",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Japan's Digital Agency said the My Number government portal was hacked and personal data may have leaked, and the service is paused, the morning brief said.",
+        "zh": "财经早茶：日本数字厅称政府服务门户网站My Number遭黑客攻击，个人信息可能泄露，相关服务已经暂停。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 28",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Korea's customs service said its website leaked personal data, Yonsei University reported a hack, and Korean media said Samsung Electronics had a data leak, the morning brief said.",
+        "zh": "财经早茶：韩国关税厅称其网站发生数据泄露，延世大学称遭黑客攻击，另据韩媒报道三星电子发生数据泄露。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 28",
+          "href": "https://www.bloomberg.com/asia"
         }
       ]
     }
@@ -955,163 +1053,119 @@
   "globalImplies": [
     {
       "text": {
-        "en": "A diesel price below 5 dollars a gallon eases one household fuel cost while the 10-year yield stays above 5%.",
-        "zh": "柴油价格跌破每加仑5美元，减轻了一项家庭燃料成本，10年期收益率仍在5%上方。"
+        "en": "Korea dropping the further-increase line leaves the next won move less tied to another rate rise.",
+        "zh": "韩国删去进一步加息的表述后，韩元下一步走势与再加息的绑定变弱。"
       }
     },
     {
       "text": {
-        "en": "An ECB pause, if it happens, would leave euro-area policy still waiting on the next inflation readings.",
-        "zh": "欧洲央行若暂停加息，欧元区政策仍要等后续通胀读数。"
+        "en": "A closed Hormuz, if Tehran keeps that condition, would keep tanker risk in the crude price even after Thursday's quiet settle.",
+        "zh": "若德黑兰维持这一条件，霍尔木兹海峡继续关闭，周四结算价平静之后，油轮风险仍会留在原油价格里。"
       }
     }
   ],
   "globalTensions": {
-    "en": "US stocks rose after Trump said he would sign the chip bill, while chip shares fell. Crude barely moved even as attacks near Hormuz continued.",
-    "zh": "特朗普表示将签署芯片法案后，美股上涨，芯片股下跌。霍尔木兹海峡附近的袭击仍在继续，原油几乎持平。"
+    "en": "The chip bill is set to take effect without a signature, while A-shares already fell on Friday. Tanker attacks continued near Hormuz after Thursday's crude settle barely moved.",
+    "zh": "芯片法案将在不签署的情况下生效，A股周五已经下跌。周四原油结算价几乎未动，霍尔木兹海峡附近的油轮遇袭仍在继续。"
   },
   "chinaStance": {
-    "en": "The central bank governor and the securities regulator discussed a larger role for Central Huijin's stabilization funds. The housing ministry said 2027 work will try to steady the property market.",
-    "zh": "央行行长与证监会主席讨论加大中央汇金稳市资金的作用。住建部门表示，2027年将努力稳住房地产市场。"
+    "en": "The central bank kept a moderately loose stance, named the reserve requirement among its tools, and said it will watch irrational bond trading. The securities regulator lined up a larger stabilization role for Central Huijin and more insurance and pension inflows.",
+    "zh": "央行延续适度宽松，把存款准备金率列在工具之中，并表示将关注债市非理性交易。证监会明确加大中央汇金稳市作用，并推动保险资金和年金入市。"
   },
   "chinaChanged": [
     {
       "text": {
-        "en": "The People's Bank of China and the China Securities Regulatory Commission discussed improving the stabilization-fund role of Central Huijin and keeping liquidity ample, the morning brief said.",
-        "zh": "财经早茶：中国央行与证监会讨论优化中央汇金的类平准基金功能，并提供充足流动性保障。"
+        "en": "The commerce ministry and the foreign ministry said China will take countermeasures if the US chip bill takes effect, Wallstreetcn reported.",
+        "zh": "华尔街见闻：商务部和外交部表示，美国芯片法案若落地生效，中方必将坚决反制。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "华尔街见闻 12月28日早餐",
+          "href": "https://wallstreetcn.com/articles/3788963"
+        },
+        {
+          "label": "彭博财经早茶 Dec 28",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The industry ministry said 2027 work will include capacity controls on solar and battery makers and a push on 6G, the morning brief said.",
+        "zh": "财经早茶：工信部表示，2027年将对光伏、锂电池等行业进行产能调控，并推进6G创新发展。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         },
         {
-          "label": "华尔街见闻 12月25日早餐",
-          "href": "https://wallstreetcn.com/articles/3788858"
+          "label": "华尔街见闻 12月28日早餐",
+          "href": "https://wallstreetcn.com/articles/3788963"
         }
       ]
     },
     {
       "text": {
-        "en": "The PBOC will run 200 billion yuan of one-year MLF on 25 December. December MLF maturities are 400 billion yuan, the third straight smaller rollover, and December medium-term net injection is zero.",
-        "zh": "人民银行将于12月25日开展2000亿元1年期MLF。当月有4000亿元MLF到期，这是连续第三个月缩量续作，12月中期流动性净投放为零。"
+        "en": "Hackers using AI tools hit settlement accounts at more than 50 payment firms, and one firm lost several million yuan, Caixin reported.",
+        "zh": "财新：黑客借助人工智能工具攻击50多家支付机构的结算账户，其中一家企业被盗划数百万元。"
       },
       "sources": [
         {
-          "label": "人民银行 12月25日MLF",
-          "href": "https://www.chinanews.com.cn/cj/2026/12-24/10754364.shtml"
+          "label": "财新 12月28日早知道",
+          "href": "https://finance.caixin.com/2026-12-28/102519434.html"
         },
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "The Shanghai exchange said it will push to include REITs in Stock Connect and study REIT exchange-traded funds, the morning brief said.",
-        "zh": "财经早茶：上交所表示，将推动REITs纳入沪深港通，并研究推出REITs交易型开放式基金产品。"
+        "en": "The national fiscal work conference said 2027 fiscal policy will be more proactive and effective, Wallstreetcn reported.",
+        "zh": "华尔街见闻：全国财政工作会议表示，2027年财政政策将更加积极有效。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "华尔街见闻 12月28日早餐",
+          "href": "https://wallstreetcn.com/articles/3788963"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Actual foreign investment used in November fell from a year earlier, the morning brief said.",
+        "zh": "财经早茶：据彭博计算，中国11月实际使用外资金额同比下降。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "Huafa converted a loan from its controlling shareholder into perpetual debt, and a rating firm ended coverage of the parent, the morning brief said.",
-        "zh": "财经早茶：华发股份已完成将控股股东借款转为永续债权，一家评级机构终止对华发集团的评级。"
+        "en": "China issued a five-year plan for construction standards that calls for faster work on standards for better housing, the morning brief said.",
+        "zh": "财经早茶：中国印发工程建设标准“十五五”规划，要求加快“好房子”标准体系建设。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       ]
     },
     {
       "text": {
-        "en": "Vanke said noteholders rejected a change to repayment terms on one medium-term note and approved a 30-working-day grace period, the morning brief said.",
-        "zh": "财经早茶：万科称，债券持有人反对一笔中票的本息兑付安排调整，增加30个工作日宽限期的议案获得批准。"
+        "en": "Xi told a Politburo democratic life meeting that leading officials must resist hunting and erosion, the morning brief said.",
+        "zh": "财经早茶：习近平在中共中央政治局民主生活会上要求领导干部抵住围猎和侵蚀。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "The National Association of Financial Market Institutional Investors said it will tighten self-regulation of bond issuance, the morning brief said.",
-        "zh": "财经早茶：中国银行间市场交易商协会承诺强化债券发行自律管理。"
-      },
-      "sources": [
-        {
-          "label": "彭博财经早茶 Dec 25",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Moonshot is said to have formed an embodied-AI research team, the morning brief said.",
-        "zh": "财经早茶：月之暗面据报已组建具身智能研究团队。"
-      },
-      "sources": [
-        {
-          "label": "彭博财经早茶 Dec 25",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "ByteDance's former AI head Wu Yonghui will leave the company for personal reasons, the morning brief said, citing The Information.",
-        "zh": "财经早茶援引The Information：字节跳动前AI负责人吴永辉因个人原因将离开公司。"
-      },
-      "sources": [
-        {
-          "label": "彭博财经早茶 Dec 25",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Tesla was cleared to road-test its driver-assistance system in Taiwan, with tests expected to start next week, the morning brief said.",
-        "zh": "财经早茶：特斯拉获准在台湾开展智能辅助驾驶系统道路测试，预计下周启动。"
-      },
-      "sources": [
-        {
-          "label": "彭博财经早茶 Dec 25",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Taiwan's central bank will pause issuance of two-year certificates of deposit in January and cut issuance of shorter-dated certificates, the morning brief said.",
-        "zh": "财经早茶：台湾央行1月将暂停发行2年期存单，并减发较短期存单。"
-      },
-      "sources": [
-        {
-          "label": "彭博财经早茶 Dec 25",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Onshore yuan rose 0.34% to 6.6815 per dollar, and offshore yuan rose 0.35% to 6.6852, Wallstreetcn reported. The snapshot USD/CNY row is the Yahoo bar.",
-        "zh": "华尔街见闻：在岸人民币兑美元上涨0.34%，至6.6815；离岸人民币上涨0.35%，至6.6852。快照美元兑人民币一行是Yahoo行情。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月25日人民币",
-          "href": "https://wallstreetcn.com/articles/3788828"
         }
       ]
     }
@@ -1119,90 +1173,91 @@
   "chinaImplies": [
     {
       "text": {
-        "en": "A smaller MLF rollover still leaves December medium-term liquidity roughly matched, because other facilities added funds this month.",
-        "zh": "MLF缩量续作之后，12月中期流动性仍大致对冲，因为本月其他工具补进了资金。"
+        "en": "Capacity rules for solar and battery makers in 2027 are a supply cap, separate from this month's profit figures.",
+        "zh": "2027年对光伏和锂电池的产能调控是供给上限，和本月的利润数字是两件事。"
       }
     },
     {
       "text": {
-        "en": "A failed Vanke extension vote leaves the note on a grace period, so the repayment talks continue past the original due date.",
-        "zh": "万科展期议案未获通过后，这笔票据进入宽限期，兑付谈判会拖过原来的到期日。"
+        "en": "A payment-account theft that starts on the company side can move cash even when the bank's own checks still run.",
+        "zh": "从企业一侧开始的支付账户盗划，即使银行自身核验仍在运行，资金也可能被转走。"
       }
     }
   ],
   "chinaDivergences": {
-    "en": "US stocks rose, and the Golden Dragon China Index closed at a more than one-month high. Mainland shares rose only a little in the same session.",
-    "zh": "美股上涨，金龙中国指数收于逾一个月高位。同一时段内地股市只小幅上涨。"
+    "en": "Mainland shares fell on Friday while US and Hong Kong markets were shut. The ChiNext drop was larger than the Shanghai drop.",
+    "zh": "周五内地股市下跌，美股和港股休市。创业板的跌幅大于上证指数。"
   },
   "signals": [],
   "eventCalendar": {
-    "windowStart": "2026-12-25",
-    "windowEnd": "2027-01-01",
+    "windowStart": "2026-12-28",
+    "windowEnd": "2027-01-08",
     "watchItems": [],
     "note": {
-      "en": "Dates run from this briefing, 25 December, through Friday 1 January. Rows marked China are mainland China only. December is on US eastern standard time, so 14:00 ET is 03:00 Beijing the next day, and 08:30 ET is 21:30 Beijing the same day. Times taken from the morning brief are already in Beijing time.",
-      "zh": "日期从本期简报的12月25日到周五1月1日。标为中国的，只包括中国内地。12月美国使用东部标准时间，美东14:00对应北京时间次日03:00，美东08:30对应北京时间当日21:30。下面来自早茶的时间已经是北京时间。"
+      "en": "Dates run from this briefing, 28 December, through Friday 8 January. Rows marked China are mainland China only. December is on US eastern standard time, so 14:00 ET is 03:00 Beijing the next day, and 08:30 ET is 21:30 Beijing the same day. Times taken from the morning brief are already in Beijing time.",
+      "zh": "日期从本期简报的12月28日到周五1月8日。标为中国的，只包括中国内地。12月美国使用东部标准时间，美东14:00对应北京时间次日03:00，美东08:30对应北京时间当日21:30。下面来自早茶的时间已经是北京时间。"
     },
     "events": [
       {
-        "id": "us-christmas-2026-12-25",
-        "date": "2026-12-25",
-        "timing": "all-day",
+        "id": "us-2y-auction-2026-12-28",
+        "date": "2026-12-28",
+        "timing": "tbd",
         "region": "US",
-        "category": "holiday",
+        "category": "rates",
+        "themeId": "fed-hike",
         "event": {
-          "en": "US stock markets are closed for Christmas Day.",
-          "zh": "美国股市因圣诞节休市。"
+          "en": "The US Treasury auctions 2-year notes.",
+          "zh": "美国财政部标售2年期国债。"
         },
         "source": {
-          "label": "华尔街见闻 12月21日日程",
-          "href": "https://wallstreetcn.com/articles/3788523"
+          "label": "华尔街见闻 12月28日早餐",
+          "href": "https://wallstreetcn.com/articles/3788963"
         }
       },
       {
-        "id": "china-mlf-2026-12-25",
-        "date": "2026-12-25",
+        "id": "us-5y-auction-2026-12-28",
+        "date": "2026-12-28",
         "timing": "tbd",
-        "region": "China",
-        "category": "central-bank",
+        "region": "US",
+        "category": "rates",
+        "themeId": "fed-hike",
         "event": {
-          "en": "The People's Bank of China conducts a one-year MLF operation.",
-          "zh": "中国人民银行开展1年期MLF操作。"
+          "en": "The US Treasury auctions 5-year notes.",
+          "zh": "美国财政部标售5年期国债。"
         },
         "source": {
-          "label": "彭博财经早茶 Dec 25",
+          "label": "华尔街见闻 12月28日早餐",
+          "href": "https://wallstreetcn.com/articles/3788963"
+        }
+      },
+      {
+        "id": "us-goods-trade-2026-12-28",
+        "date": "2026-12-28",
+        "timeBeijing": "21:30",
+        "region": "US",
+        "category": "data",
+        "event": {
+          "en": "The US publishes the November advance goods-trade balance.",
+          "zh": "美国公布11月先期商品贸易余额。"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 28",
           "href": "https://www.bloomberg.com/asia"
         }
       },
       {
-        "id": "china-profits-2026-12-27",
-        "date": "2026-12-27",
-        "timeBeijing": "09:30",
-        "region": "China",
+        "id": "dallas-fed-2026-12-28",
+        "date": "2026-12-28",
+        "timeBeijing": "23:30",
+        "region": "US",
         "category": "data",
         "event": {
-          "en": "China publishes January-November industrial profits.",
-          "zh": "中国公布1至11月规模以上工业企业利润。"
+          "en": "The Dallas Fed publishes its December manufacturing index.",
+          "zh": "达拉斯联储公布12月制造业指数。"
         },
         "source": {
-          "label": "华尔街见闻 12月21日日程",
-          "href": "https://wallstreetcn.com/articles/3788523"
-        }
-      },
-      {
-        "id": "boj-opinions-2026-12-28",
-        "date": "2026-12-28",
-        "timeBeijing": "07:50",
-        "region": "Japan",
-        "category": "central-bank",
-        "themeId": "boj-cpi",
-        "event": {
-          "en": "The Bank of Japan publishes the summary of opinions from the December meeting at 8:50 Tokyo time.",
-          "zh": "日本央行在东京时间8:50公布12月会议的意见摘要。"
-        },
-        "source": {
-          "label": "华尔街见闻 12月21日日程",
-          "href": "https://wallstreetcn.com/articles/3788523"
+          "label": "彭博财经早茶 Dec 28",
+          "href": "https://www.bloomberg.com/asia"
         }
       },
       {
@@ -1252,18 +1307,19 @@
         }
       },
       {
-        "id": "china-drug-prices-2027-01-01",
+        "id": "chip-bill-2027-01-01",
         "date": "2027-01-01",
         "timing": "all-day",
-        "region": "China",
+        "region": "US",
         "category": "policy",
+        "themeId": "chip-controls",
         "event": {
-          "en": "China's rule on the first listed price of new medicines takes effect.",
-          "zh": "中国创新药首发价格新规开始施行。"
+          "en": "The US chip-export bill is set to become law.",
+          "zh": "美国芯片出口法案定于成为法律。"
         },
         "source": {
-          "label": "彭博财经早茶 Dec 25",
-          "href": "https://www.bloomberg.com/asia"
+          "label": "财新 12月28日芯片",
+          "href": "https://international.caixin.com/2026-12-28/102519445.html"
         }
       },
       {
@@ -1284,7 +1340,7 @@
     ]
   },
   "marketDashboard": {
-    "asOf": "2026-12-25T01:12:45.171Z",
+    "asOf": "2026-12-28T01:10:57.380Z",
     "note": {
       "en": "Equities, FX, gold futures, and Brent futures use the latest Yahoo daily bar; a session still open at the snapshot is intraday, not a close (Brent row is Yahoo BZ=F — not the same print as the CNBC settle); US Treasuries use the official daily yield curve (bp vs prior print); BTC is CoinGecko 24h change; funding compares adjacent OKX prints. Snapshot captured at generate time — not live on the page.",
       "zh": "股票、外汇、黄金期货和布伦特期货采用 Yahoo 最近日线柱；快照时尚未收盘的时段是盘中，不是收盘（布伦特一行是 Yahoo BZ=F，与 CNBC 结算价不是同一报价）；美国国债采用官方日度收益率曲线（相对前值的基点）；比特币为 CoinGecko 的 24 小时变动；资金费率比较相邻的 OKX 报价。快照取自生成时点，不是本页实时行情。"
@@ -1304,6 +1360,10 @@
             "source": {
               "label": "Yahoo Finance (^GSPC)",
               "href": "https://finance.yahoo.com/quote/%5EGSPC/"
+            },
+            "printNote": {
+              "en": "CNBC reported the S&P 500 closed at 7,430.93 on 24 December. This row is the Yahoo bar. Previous-session close. Holiday 2026-12-25.",
+              "zh": "CNBC报标普500于12月24日收于7,430.93。这一行是Yahoo行情。上一交易日收盘。休市 2026-12-25。"
             }
           },
           {
@@ -1316,6 +1376,10 @@
             "source": {
               "label": "Yahoo Finance (^IXIC)",
               "href": "https://finance.yahoo.com/quote/%5EIXIC/"
+            },
+            "printNote": {
+              "en": "CNBC reported the Nasdaq closed at 25,187.15 on 24 December. This row is the Yahoo bar. Previous-session close. Holiday 2026-12-25.",
+              "zh": "CNBC报纳斯达克于12月24日收于25,187.15。这一行是Yahoo行情。上一交易日收盘。休市 2026-12-25。"
             }
           },
           {
@@ -1328,18 +1392,26 @@
             "source": {
               "label": "Yahoo Finance (^VIX)",
               "href": "https://finance.yahoo.com/quote/%5EVIX/"
+            },
+            "printNote": {
+              "en": "Previous-session close. Holiday 2026-12-25.",
+              "zh": "上一交易日收盘。休市 2026-12-25。"
             }
           },
           {
             "id": "nikkei",
             "asset": "Nikkei 225",
-            "latest": "60,615.39",
-            "change": "+0.70%",
-            "changeDirection": "up",
-            "asOfDate": "2026-12-24",
+            "latest": "60,245.04",
+            "change": "−0.61%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-25",
             "source": {
               "label": "Yahoo Finance (^N225)",
               "href": "https://finance.yahoo.com/quote/%5EN225/"
+            },
+            "printNote": {
+              "en": "Nikkei Indexes reported the Nikkei 225 closed at 60,245.04 on 25 December. This row is the Yahoo bar.",
+              "zh": "日经指数报日经225于12月25日收于60,245.04。这一行是Yahoo行情。"
             }
           },
           {
@@ -1352,6 +1424,10 @@
             "source": {
               "label": "Yahoo Finance (^KS11)",
               "href": "https://finance.yahoo.com/quote/%5EKS11/"
+            },
+            "printNote": {
+              "en": "Yonhap reported the Kospi closed at 5,246.43 on 24 December. This row is the Yahoo bar.",
+              "zh": "联合通讯社报韩国综合指数于12月24日收于5,246.43。这一行是Yahoo行情。"
             }
           },
           {
@@ -1364,6 +1440,10 @@
             "source": {
               "label": "Yahoo Finance (^HSI)",
               "href": "https://finance.yahoo.com/quote/%5EHSI/"
+            },
+            "printNote": {
+              "en": "Xinhua reported the Hang Seng closed at 22,697.41 on 24 December. This row is the Yahoo bar. Previous-session close. Holiday 2026-12-25.",
+              "zh": "新华社报恒生指数于12月24日收于22,697.41。这一行是Yahoo行情。上一交易日收盘。休市 2026-12-25。"
             }
           },
           {
@@ -1376,18 +1456,26 @@
             "source": {
               "label": "Yahoo Finance (HSTECH.HK)",
               "href": "https://finance.yahoo.com/quote/HSTECH.HK/"
+            },
+            "printNote": {
+              "en": "Xinhua reported the Hang Seng Tech closed at 3,621.78 on 24 December. This row is the Yahoo bar. Previous-session close. Holiday 2026-12-25.",
+              "zh": "新华社报恒生科技指数于12月24日收于3,621.78。这一行是Yahoo行情。上一交易日收盘。休市 2026-12-25。"
             }
           },
           {
             "id": "shanghai",
             "asset": "Shanghai Composite",
-            "latest": "3,583.72",
-            "change": "+0.14%",
-            "changeDirection": "up",
-            "asOfDate": "2026-12-24",
+            "latest": "3,557.74",
+            "change": "−0.73%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-25",
             "source": {
               "label": "Yahoo Finance (000001.SS)",
               "href": "https://finance.yahoo.com/quote/000001.SS/"
+            },
+            "printNote": {
+              "en": "Yicai reported the Shanghai Composite fell 0.72% to 3,557.74 on 25 December. This row is the Yahoo bar, which shows a 0.73% decline.",
+              "zh": "第一财经报上证指数12月25日下跌0.72%，至3,557.74。这一行是Yahoo行情，显示下跌0.73%。"
             }
           }
         ]
@@ -1453,10 +1541,10 @@
           {
             "id": "usdjpy",
             "asset": "USD/JPY",
-            "latest": "161.8960",
-            "change": "+0.05%",
+            "latest": "162.0080",
+            "change": "+0.12%",
             "changeDirection": "up",
-            "asOfDate": "2026-12-25",
+            "asOfDate": "2026-12-28",
             "source": {
               "label": "Yahoo Finance (JPY=X)",
               "href": "https://finance.yahoo.com/quote/JPY%3DX/"
@@ -1465,75 +1553,67 @@
           {
             "id": "usdcny",
             "asset": "USD/CNY",
-            "latest": "6.6780",
-            "change": "−0.41%",
+            "latest": "6.6703",
+            "change": "−0.52%",
             "changeDirection": "down",
-            "asOfDate": "2026-12-25",
+            "asOfDate": "2026-12-28",
             "source": {
               "label": "Yahoo Finance (CNY=X)",
               "href": "https://finance.yahoo.com/quote/CNY%3DX/"
-            },
-            "printNote": {
-              "en": "Wallstreetcn reported onshore yuan at 6.6815 per dollar. This row is the Yahoo CNY=X bar.",
-              "zh": "华尔街见闻报在岸人民币兑美元6.6815。这一行是Yahoo的CNY=X行情。"
             }
           },
           {
             "id": "gold",
             "asset": "Gold (futures)",
-            "latest": "$3,646.70",
-            "change": "+0.78%",
-            "changeDirection": "up",
-            "asOfDate": "2026-12-24",
+            "latest": "$3,644.70",
+            "change": "−0.05%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-28",
             "source": {
               "label": "Yahoo Finance (GC=F)",
               "href": "https://finance.yahoo.com/quote/GC%3DF/"
             },
-            "contract": "2027-02",
-            "printNote": {
-              "en": "Yicai reported COMEX February gold settled 0.78% higher, at 3,646.70. This row is the Yahoo GC=F bar.",
-              "zh": "第一财经报COMEX 2月黄金结算价上涨0.78%，至3,646.70。这一行是Yahoo的GC=F行情。"
-            }
+            "contract": "2027-02"
           },
           {
             "id": "brent",
             "asset": "Brent futures (Yahoo)",
-            "latest": "$88.22",
-            "change": "−2.68%",
+            "latest": "$87.34",
+            "change": "−3.81%",
             "changeDirection": "down",
-            "asOfDate": "2026-12-24",
+            "asOfDate": "2026-12-28",
             "source": {
               "label": "Yahoo Finance (BZ=F)",
               "href": "https://finance.yahoo.com/quote/BZ%3DF/"
             },
             "printNote": {
-              "en": "Reuters reported February Brent settled 0.15 dollars higher, at 90.80. This row is the Yahoo BZ=F bar.",
-              "zh": "路透报布伦特2月合约结算价上涨0.15美元，至90.80。这一行是Yahoo的BZ=F行情。"
+              "en": "Reuters reported February Brent settled at 90.80 on 24 December. This row is the Yahoo BZ=F bar, and Monday's session is still open.",
+              "zh": "路透报布伦特2月合约12月24日结算价为90.80。这一行是Yahoo的BZ=F行情，周一交易尚未收盘。"
             }
           },
           {
             "id": "btc",
             "asset": "BTC/USD",
-            "latest": "$49,453",
-            "change": "+4.97%",
+            "latest": "$49,371",
+            "change": "+0.41%",
             "changeDirection": "up",
-            "asOfDate": "2026-12-25",
+            "asOfDate": "2026-12-28",
             "source": {
               "label": "CoinGecko",
               "href": "https://www.coingecko.com/en/coins/bitcoin"
             },
             "printNote": {
-              "en": "CoinDesk reported bitcoin 2.7% higher at 48,500. This row is the CoinGecko quote.",
-              "zh": "CoinDesk报比特币上涨2.7%，至48,500。这一行是CoinGecko行情。"
+              "en": "CoinDesk reported bitcoin above 50,000 on Christmas Day, and BlockBeats reported a brief move above 50,000 on 27 December. This row is the CoinGecko quote.",
+              "zh": "CoinDesk报比特币圣诞节升至50,000上方，律动报12月27日一度回到50,000上方。这一行是CoinGecko行情。"
             }
           },
           {
             "id": "btc-funding",
             "asset": "BTC funding rate",
-            "latest": "0.0021%",
-            "change": "−0.790 bp",
-            "changeDirection": "down",
-            "asOfDate": "2026-12-25",
+            "latest": "0.0023%",
+            "change": "+0.533 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-28",
             "source": {
               "label": "OKX funding API",
               "href": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP"
@@ -1543,5 +1623,5 @@
       }
     ]
   },
-  "slug": "2026-12-25"
+  "slug": "2026-12-28"
 }
