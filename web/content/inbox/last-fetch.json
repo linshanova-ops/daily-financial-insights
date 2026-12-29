@@ -1,8 +1,18 @@
 {
-  "at": "2026-12-28T07:37:55.267Z",
-  "briefingDate": "2026-12-28",
+  "at": "2026-12-29T01:04:37.537Z",
+  "briefingDate": "2026-12-29",
   "ok": true,
   "saved": [
+    {
+      "sourceId": "bloomberg-markets-daily-china",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-29.md",
+      "subject": "彭博财经早茶:  美国空袭古巴；中国银企直连交易管控趋严",
+      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
+      "chars": 5987,
+      "mailbox": "[Gmail]/All Mail",
+      "chartImage": "/inbox-charts/bloomberg-2026-12-29.png",
+      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-29.png"
+    },
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-28.md",
@@ -61,11 +71,6 @@
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-15.md",
-      "skipped": true
-    },
-    {
-      "sourceId": "bloomberg-markets-daily-china",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-14.md",
       "skipped": true
     }
   ],
@@ -139,11 +144,6 @@
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 中国信贷数据疲软；LME干预铝市",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-15.md"
-    },
-    {
-      "reason": "exists-keep",
-      "subject": "彭博财经早茶：G20峰会难有大成果；华为昇腾出货量突破百万",
-      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-14.md"
     }
   ]
 }
