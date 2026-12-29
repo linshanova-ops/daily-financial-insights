@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-29T01:04:37.537Z",
+  "at": "2026-12-29T01:22:49.362Z",
   "briefingDate": "2026-12-29",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-29.md",
-      "subject": "彭博财经早茶:  美国空袭古巴；中国银企直连交易管控趋严",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 5987,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-29.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-29.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶:  美国空袭古巴；中国银企直连交易管控趋严",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-29.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 美国芯片法案料生效；人行关注债市风险",
