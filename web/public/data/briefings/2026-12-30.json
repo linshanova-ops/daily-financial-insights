@@ -1,0 +1,1568 @@
+{
+  "date": "2026-12-30",
+  "title": {
+    "en": "Daily Financial Briefing",
+    "zh": "每日金融简报"
+  },
+  "spine": {
+    "en": "Yields Up, Google Hacked",
+    "zh": "收益率上行谷歌遭黑"
+  },
+  "coverageWindow": {
+    "en": "December 29–30, 2026",
+    "zh": "2026年12月29日至30日"
+  },
+  "publishedAt": "2026-12-30T01:13:12.309Z",
+  "marketTone": {
+    "en": "US stocks fell for a second session as the 10-year Treasury yield climbed back toward its mid-November high. Google said a hacker copied code from two Gemini models, and chip shares led the decline.",
+    "zh": "美股连续第二个交易日下跌，10年期国债收益率重新靠近11月中旬高点。谷歌称黑客复制了两款Gemini模型的代码，芯片股领跌。"
+  },
+  "keySources": [
+    {
+      "label": "彭博财经早茶 Dec 30",
+      "href": "https://www.bloomberg.com/asia",
+      "books": [
+        "us-equities",
+        "asia-equities",
+        "rates",
+        "fx",
+        "commodities",
+        "crypto"
+      ],
+      "influence": {
+        "en": "Bloomberg morning brief (30 December). Markets at a glance, the international and Greater China items, today's chart, and the calendar.",
+        "zh": "财经早茶（12月30日）。市场一览、国际要闻、大中华新闻、今日图表，以及日程。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月29日美债",
+      "href": "https://wallstreetcn.com/articles/3789143",
+      "books": [
+        "rates",
+        "us-equities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (29 December). The 10-year Treasury yield rose after the Cuba strike as investors focused on fiscal and inflation risk.",
+        "zh": "华尔街见闻（12月29日）。空袭古巴后，10年期国债收益率上行，市场转向财政和通胀风险。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月29日谷歌",
+      "href": "https://wallstreetcn.com/articles/3789156",
+      "books": [
+        "us-equities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (29 December). Google said a hacker copied code from two Gemini models.",
+        "zh": "华尔街见闻（12月29日）。谷歌称黑客复制了两款Gemini模型的代码。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月29日公安",
+      "href": "https://wallstreetcn.com/articles/3789120",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (29 December). The public-security ministry warned that hackers used AI to break into bank-enterprise payment links.",
+        "zh": "华尔街见闻（12月29日）。公安部提示黑客借助人工智能入侵银企直联。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月29日汽车",
+      "href": "https://wallstreetcn.com/articles/3789154",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (29 December). The passenger-car association raised its 2027 sales outlook after the new auto subsidies.",
+        "zh": "华尔街见闻（12月29日）。新的汽车补贴公布后，乘联分会提高了2027年销量预期。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月29日国资",
+      "href": "https://wallstreetcn.com/articles/3789135",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (29 December). SASAC said it would guide central firms to step up share buybacks and holdings increases.",
+        "zh": "华尔街见闻（12月29日）。国资委表示将指导央企加大回购增持力度。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月29日房价",
+      "href": "https://wallstreetcn.com/articles/3789157",
+      "books": [
+        "rates",
+        "us-equities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (29 December). The October FHFA house-price index fell against a forecast for a small rise.",
+        "zh": "华尔街见闻（12月29日）。10月FHFA房价指数下跌，而预期为小幅上涨。"
+      }
+    },
+    {
+      "label": "财新 12月30日早知道",
+      "href": "https://finance.caixin.com/2026-12-30/102520325.html",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Caixin (30 December). SASAC buyback guidance and the police warning on bank-enterprise payment links.",
+        "zh": "财新（12月30日）。国资委回购增持指引，以及公安部对银企直联的风险提示。"
+      }
+    },
+    {
+      "label": "财新 12月29日国补",
+      "href": "https://www.caixin.com/2026-12-29/102520282.html",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Caixin (29 December). The 2027 trade-in rules drop petrol cars and set caps for new-energy purchases.",
+        "zh": "财新（12月29日）。2027年以旧换新不再支持燃油车，并给出新能源车补贴上限。"
+      }
+    },
+    {
+      "label": "第一财经 12月30日美股",
+      "href": "https://www.yicai.com/news/103512629.html",
+      "books": [
+        "us-equities",
+        "commodities"
+      ],
+      "influence": {
+        "en": "Yicai (30 December). Tuesday's US closes, chip shares, China ADRs, and the oil and gold settles.",
+        "zh": "第一财经（12月30日）。周二美股收盘、芯片股、中概股，以及原油和黄金结算价。"
+      }
+    },
+    {
+      "label": "第一财经 12月30日隔夜",
+      "href": "https://www.yicai.com/news/103512657.html",
+      "books": [
+        "us-equities",
+        "rates"
+      ],
+      "influence": {
+        "en": "Yicai (30 December). The overnight wrap, including the UN meeting on Cuba and the January hike odds.",
+        "zh": "第一财经（12月30日）。隔夜汇总，包括安理会古巴会议和1月加息概率。"
+      }
+    },
+    {
+      "label": "第一财经 12月29日A股",
+      "href": "https://www.yicai.com/news/103511713.html",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Yicai (29 December). Tuesday's Shanghai, Shenzhen, and ChiNext closes, and the rise in cybersecurity shares.",
+        "zh": "第一财经（12月29日）。周二上证、深证和创业板收盘，以及网络安全板块上涨。"
+      }
+    },
+    {
+      "label": "律动 12月30日快讯",
+      "href": "https://www.theblockbeats.info/newsflash",
+      "books": [
+        "us-equities",
+        "crypto"
+      ],
+      "influence": {
+        "en": "BlockBeats (30 December). The S&P 500 death cross, the US close, and crypto-market flashes.",
+        "zh": "律动（12月30日）。标普500死亡交叉、美股收盘，以及加密市场快讯。"
+      }
+    },
+    {
+      "label": "CNBC 12月29日美股",
+      "href": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+      "books": [
+        "us-equities",
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "CNBC (29 December). Tuesday's Dow, S&P 500, and Nasdaq closes, and Asia closes.",
+        "zh": "CNBC（12月29日）。周二道指、标普500和纳斯达克收盘，以及亚洲收盘。"
+      }
+    },
+    {
+      "label": "CNBC 12月29日黄金",
+      "href": "https://www.cnbc.com/2026/12/29/gold-price-today-metals-federal-reserve.html",
+      "books": [
+        "commodities"
+      ],
+      "influence": {
+        "en": "CNBC (29 December). Tuesday's gold futures settle and the spot move.",
+        "zh": "CNBC（12月29日）。周二黄金期货结算价和现货走势。"
+      }
+    },
+    {
+      "label": "CNBC 12月29日原油",
+      "href": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html",
+      "books": [
+        "commodities"
+      ],
+      "influence": {
+        "en": "CNBC (29 December). Tuesday's Brent and WTI settles after the Hormuz attacks.",
+        "zh": "CNBC（12月29日）。霍尔木兹海峡遇袭后周二布伦特和WTI结算价。"
+      }
+    },
+    {
+      "label": "CNBC 12月29日美债",
+      "href": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "CNBC (29 December). The 7-year auction showed weak demand, and January hike odds stayed at 85%.",
+        "zh": "CNBC（12月29日）。7年期国债招标需求疲软，1月加息概率仍为85%。"
+      }
+    },
+    {
+      "label": "新华社 12月29日港股",
+      "href": "https://www.xinhuanet.com/20261229/4e771fefc8f34e339b46f83bc717cf86/c.html",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Xinhua (29 December). Tuesday's Hang Seng and Hang Seng Tech closes.",
+        "zh": "新华社（12月29日）。周二恒生指数和恒生科技指数收盘。"
+      }
+    },
+    {
+      "label": "联合通讯社 12月29日韩国",
+      "href": "https://en.yna.co.kr/view/AEN20261229006100320",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Yonhap (29 December). Tuesday's Kospi close.",
+        "zh": "联合通讯社（12月29日）。周二韩国综合指数收盘。"
+      }
+    },
+    {
+      "label": "日经指数 12月29日",
+      "href": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12292026&idx=nk225",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Nikkei Indexes (29 December). Tuesday's Nikkei 225 close.",
+        "zh": "日经指数（12月29日）。周二的日经225收盘。"
+      }
+    },
+    {
+      "label": "美国财政部收益率",
+      "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_yield_curve",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "US Treasury. The 29 December par yield curve.",
+        "zh": "美国财政部。12月29日票面收益率曲线。"
+      }
+    },
+    {
+      "label": "Cointelegraph 12月29日比特币",
+      "href": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+      "books": [
+        "crypto",
+        "rates"
+      ],
+      "influence": {
+        "en": "Cointelegraph (29 December). Bitcoin's Tuesday high and the later move back near 48,000 dollars.",
+        "zh": "Cointelegraph（12月29日）。比特币周二高点，以及随后回到48,000美元附近。"
+      }
+    },
+    {
+      "label": "Cointelegraph 12月29日ETF",
+      "href": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
+      "books": [
+        "crypto"
+      ],
+      "influence": {
+        "en": "Cointelegraph (29 December). US spot bitcoin ETFs took in funds over three sessions.",
+        "zh": "Cointelegraph（12月29日）。美国现货比特币ETF连续三个交易日录得资金流入。"
+      }
+    },
+    {
+      "label": "Glassnode 12月29日",
+      "href": "https://research.glassnode.com/the-week-onchain-week-52-2026/",
+      "books": [
+        "crypto"
+      ],
+      "influence": {
+        "en": "Glassnode (29 December). Bitcoin held near the top of its December range after a futures-led holiday push.",
+        "zh": "Glassnode（12月29日）。假期上涨由期货推动后，比特币仍停在12月区间上沿附近。"
+      }
+    },
+    {
+      "label": "中金 12月16日配置",
+      "href": "http://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875076&idx=1&sn=4b0c877ed9064ea713df207f391ef4ca&chksm=eb84f1507f0f08ef7c4bd95e38e8d18fb7bf81d6aff247f03a539d9fc9792caf14d4147a64c7&scene=0&xtrack=1#rd",
+      "books": [
+        "rates",
+        "commodities"
+      ],
+      "influence": {
+        "en": "CICC (16 December). Further rate increases can still lift Treasury yields in the near term.",
+        "zh": "中金（12月16日）。进一步加息仍可能在近端推高美债收益率。"
+      }
+    },
+    {
+      "label": "每经 12月29日国补",
+      "href": "https://www.nbd.com.cn/articles/2026-12-29/4690835.html",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "National Business Daily (29 December). The 2027 caps for scrappage, trade-in, and new purchases of new-energy cars.",
+        "zh": "每经（12月29日）。2027年新能源车报废、置换和购新的补贴上限。"
+      }
+    },
+    {
+      "label": "美联储 12月日历",
+      "href": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "Federal Reserve. December minutes are due on 30 December at 2:00 p.m. ET.",
+        "zh": "美联储。12月会议纪要定于美东时间12月30日下午2:00公布。"
+      }
+    },
+    {
+      "label": "MNI芝加哥PMI",
+      "href": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar",
+      "books": [
+        "us-equities"
+      ],
+      "influence": {
+        "en": "MNI. The December Chicago PMI is due on 30 December at 09:45 ET.",
+        "zh": "MNI。12月芝加哥PMI定于美东时间12月30日09:45公布。"
+      }
+    },
+    {
+      "label": "纽约证券交易所休市",
+      "href": "https://ir.theice.com/press/news-details/2026/NYSE-Group-Announces-2027-2028-and-2029-Holiday-and-Early-Closings-Calendar/default.aspx",
+      "books": [
+        "us-equities"
+      ],
+      "influence": {
+        "en": "NYSE. The 1 January 2027 market holiday.",
+        "zh": "纽约证券交易所。2027年1月1日休市。"
+      }
+    },
+    {
+      "label": "财新 12月28日芯片",
+      "href": "https://international.caixin.com/2026-12-28/102519445.html",
+      "books": [
+        "us-equities",
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Caixin (28 December). The chip-export bill is set to take effect on 1 January without a presidential signature.",
+        "zh": "财新（12月28日）。芯片出口法案将在总统不签署的情况下于1月1日生效。"
+      }
+    },
+    {
+      "label": "央视 12月29日关税",
+      "href": "https://news.cctv.com/2026/12/29/ARTIgYyYdjhkm1M5TXswkM6c261229.shtml",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "CCTV (29 December). From 1 January, 936 items get provisional import rates below the most-favoured-nation rate.",
+        "zh": "央视（12月29日）。明年1月1日起，936项商品实施低于最惠国税率的进口暂定税率。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月21日日程",
+      "href": "https://wallstreetcn.com/articles/3788523",
+      "books": [
+        "asia-equities",
+        "rates"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (21 December). China's December PMIs are still in this window.",
+        "zh": "华尔街见闻（12月21日）。中国12月PMI仍在本窗口内。"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "id": "bloomberg-chart-of-day",
+      "title": {
+        "en": "The US 10-year yield is back near its mid-November high",
+        "zh": "美国10年期国债收益率重新靠近11月中旬高点"
+      },
+      "kind": "insight",
+      "imageSrc": "/inbox-charts/bloomberg-2026-12-30.png",
+      "imageSrcEn": "/inbox-charts/bloomberg-2026-12-30-en.png",
+      "analysis": {
+        "en": "The latest point on the chart sits near the top of the December rise. The official Treasury par yield for the 10-year note was 5.07% on 29 December. The yield has climbed back toward the mid-November high after the Cuba strike, and that rise weighed on US stocks and on gold.",
+        "zh": "图上最新一点靠近12月这一轮上行的顶部。财政部12月29日10年期票面收益率为5.07%。空袭古巴后，收益率重新靠近11月中旬高点，这一上行压着美股和黄金。"
+      },
+      "source": {
+        "label": "彭博财经早茶 Dec 30",
+        "href": "https://www.bloomberg.com/asia"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        },
+        {
+          "label": "美国财政部收益率",
+          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_yield_curve"
+        },
+        {
+          "label": "华尔街见闻 12月29日美债",
+          "href": "https://wallstreetcn.com/articles/3789143"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "text": {
+        "en": "The Dow fell 0.05% to 50,455.94 on Tuesday, the S&P 500 fell 0.34% to 7,393.40, and the Nasdaq fell 0.61% to 24,936.33, CNBC reported.",
+        "zh": "CNBC：道指周二下跌0.05%，至50,455.94；标普500下跌0.34%，至7,393.40；纳斯达克下跌0.61%，至24,936.33。"
+      },
+      "sources": [
+        {
+          "label": "CNBC 12月29日美股",
+          "href": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "第一财经 12月30日美股",
+          "href": "https://www.yicai.com/news/103512629.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Shanghai Composite rose 0.25% to 3,562.5 on Tuesday, the Shenzhen Component rose 0.42% to 10,317.81, and the ChiNext rose 0.23% to 2,199.48, Yicai reported.",
+        "zh": "第一财经：上证指数周二上涨0.25%，至3,562.5；深证成指上涨0.42%，至10,317.81；创业板指上涨0.23%，至2,199.48。"
+      },
+      "sources": [
+        {
+          "label": "第一财经 12月29日A股",
+          "href": "https://www.yicai.com/news/103511713.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Nikkei 225 rose 1.35% to 60,755.81 on Tuesday. The Hang Seng rose 0.50% to 22,496.09, and the Hang Seng Tech rose 0.48% to 3,512.56. The Kospi rose 1.93% to 5,238.44.",
+        "zh": "日经225周二上涨1.35%，至60,755.81。恒生指数上涨0.50%，至22,496.09；恒生科技指数上涨0.48%，至3,512.56。韩国综合指数上涨1.93%，至5,238.44。"
+      },
+      "sources": [
+        {
+          "label": "日经指数 12月29日",
+          "href": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12292026&idx=nk225"
+        },
+        {
+          "label": "新华社 12月29日港股",
+          "href": "https://www.xinhuanet.com/20261229/4e771fefc8f34e339b46f83bc717cf86/c.html"
+        },
+        {
+          "label": "联合通讯社 12月29日韩国",
+          "href": "https://en.yna.co.kr/view/AEN20261229006100320"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Brent settled at 89.37 dollars a barrel on Tuesday, and WTI settled at 78.93 dollars, CNBC reported. The snapshot Brent row is the Yahoo BZ=F bar.",
+        "zh": "CNBC：布伦特周二结算价为每桶89.37美元，WTI结算价为78.93美元。快照布伦特一行是Yahoo的BZ=F行情。"
+      },
+      "sources": [
+        {
+          "label": "CNBC 12月29日原油",
+          "href": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "On the Treasury par curve the 2-year yield was 4.85%, the 10-year was 5.07%, and the 30-year was 5.46% on 29 December.",
+        "zh": "财政部票面曲线上，12月29日2年期收益率为4.85%，10年期为5.07%，30年期为5.46%。"
+      },
+      "sources": [
+        {
+          "label": "美国财政部收益率",
+          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_yield_curve"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Bitcoin reached 49,258 dollars on Tuesday and later traded near 48,000 dollars, Cointelegraph reported. The snapshot bitcoin row is the CoinGecko quote.",
+        "zh": "Cointelegraph：比特币周二曾升至49,258美元，随后在48,000美元附近交易。快照比特币一行是CoinGecko行情。"
+      },
+      "sources": [
+        {
+          "label": "Cointelegraph 12月29日比特币",
+          "href": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb"
+        }
+      ]
+    }
+  ],
+  "signal": {
+    "en": "The 10-year yield climbed back toward its mid-November high, US stocks fell for a second session, and chip shares led the drop after Google disclosed the Gemini code theft.",
+    "zh": "10年期收益率重新靠近11月中旬高点，美股连续第二个交易日下跌；谷歌披露Gemini代码失窃后，芯片股领跌。"
+  },
+  "watch": {
+    "en": "The US publishes the December Chicago PMI at 22:45 today. The Fed publishes December minutes at 03:00 on 31 December. China publishes the December PMIs at 09:30 that morning. The chip bill takes effect on 1 January, and US stock markets are closed that day.",
+    "zh": "美国今天22:45公布12月芝加哥PMI。美联储在12月31日03:00公布12月会议纪要。中国在当天早上09:30公布12月PMI。芯片法案在1月1日生效，美国股市当天休市。"
+  },
+  "themeCards": [
+    {
+      "id": "fed-hike",
+      "title": {
+        "en": "The 10-year yield climbed back toward its mid-November high",
+        "zh": "10年期收益率重新靠近11月中旬高点"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "US rates",
+          "zh": "美国利率"
+        },
+        {
+          "en": "Treasuries",
+          "zh": "美债"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "On 29 December the 2-year par yield was 4.85%, the 10-year was 5.07%, and the 30-year was 5.46%. Demand at the 7-year auction was weak, and traders put the chance of a January increase at 85%.",
+        "zh": "12月29日，2年期票面收益率为4.85%，10年期为5.07%，30年期为5.46%。7年期国债招标需求疲软，交易员认为1月加息的可能性为85%。"
+      },
+      "factSources": [
+        {
+          "label": "美国财政部收益率",
+          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_yield_curve"
+        },
+        {
+          "label": "CNBC 12月29日美债",
+          "href": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+        },
+        {
+          "label": "华尔街见闻 12月29日美债",
+          "href": "https://wallstreetcn.com/articles/3789143"
+        },
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "Investors treated the Cuba strike as a fiscal and inflation risk, so the 10-year yield rose and US stocks fell for a second session. CICC (16 December): further rate increases can still lift yields in the near term, even if the bank expects the 10-year yield to peak as the hiking cycle ends.",
+        "zh": "投资者把空袭古巴看成财政和通胀风险，10年期收益率上行，美股连续第二个交易日下跌。中金（12月16日）：进一步加息仍可能在近端推高收益率，即便该行认为加息周期结束时10年期收益率会见顶。"
+      }
+    },
+    {
+      "id": "chip-controls",
+      "title": {
+        "en": "US chip shares fell as the export bill nears 1 January",
+        "zh": "出口法案临近1月1日，美国芯片股下跌"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "Chip shares",
+          "zh": "芯片股"
+        },
+        {
+          "en": "US stocks",
+          "zh": "美股"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "The Philadelphia semiconductor index fell 1.94% on Tuesday, and Micron fell 4.54%. The chip-export bill is set to become law on 1 January.",
+        "zh": "费城半导体指数周二下跌1.94%，美光科技下跌4.54%。芯片出口法案定于1月1日成为法律。"
+      },
+      "factSources": [
+        {
+          "label": "第一财经 12月30日美股",
+          "href": "https://www.yicai.com/news/103512629.html"
+        },
+        {
+          "label": "财新 12月28日芯片",
+          "href": "https://international.caixin.com/2026-12-28/102519445.html"
+        },
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "The export bill is two days from taking effect, and US chip shares fell again after Monday's rebound. Investors still worry that Beijing could answer with its own curbs.",
+        "zh": "出口法案还有两天生效，美国芯片股在周一反弹后再度下跌。投资者仍担心北京可能拿出自己的限制措施。"
+      }
+    },
+    {
+      "id": "cuba-strike",
+      "title": {
+        "en": "The UN Security Council criticised the US strike on Cuba",
+        "zh": "联合国安理会批评美国空袭古巴"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "US stocks",
+          "zh": "美股"
+        },
+        {
+          "en": "Dollar",
+          "zh": "美元"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "The Security Council held an emergency meeting on the Cuba strike. China, Russia, and other members criticised the military action.",
+        "zh": "安理会就空袭古巴召开紧急会议。中国、俄罗斯等多国批评这次军事行动。"
+      },
+      "factSources": [
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        },
+        {
+          "label": "第一财经 12月30日隔夜",
+          "href": "https://www.yicai.com/news/103512657.html"
+        }
+      ],
+      "mechanism": {
+        "en": "The strike stayed on the diplomatic calendar, so the dollar rose for a second day and US stocks stayed under pressure. The criticism at the UN did not produce a Cuban military reply.",
+        "zh": "这次打击仍留在外交日程上，美元连续第二天上涨，美股继续承压。联合国的批评没有引出古巴的军事回应。"
+      }
+    },
+    {
+      "id": "oil",
+      "title": {
+        "en": "Brent settled below 90 dollars despite new Hormuz attacks",
+        "zh": "霍尔木兹海峡再遭袭击，布伦特结算价仍跌破90美元"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Crude",
+          "zh": "原油"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "Brent settled at 89.37 dollars a barrel on Tuesday, down 0.87%, and WTI settled at 78.93 dollars, down 1.20%. Both contracts had risen more than 1% earlier after fresh attacks near the Strait of Hormuz, and the Brent settle stayed below 90 dollars.",
+        "zh": "布伦特周二结算价为每桶89.37美元，下跌0.87%；WTI结算价为78.93美元，下跌1.20%。霍尔木兹海峡附近再遭袭击后，两个合约盘中都曾上涨超过1%，布伦特结算价仍低于90美元。"
+      },
+      "factSources": [
+        {
+          "label": "CNBC 12月29日原油",
+          "href": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html"
+        },
+        {
+          "label": "第一财经 12月30日美股",
+          "href": "https://www.yicai.com/news/103512629.html"
+        },
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "Oil rose on the shipping attacks and then gave back the gain in thin holiday trading, so the settle fell below 90 dollars. Middle East crude flows stayed large enough that the attacks did not hold a higher close.",
+        "zh": "油价因航运遇袭上涨，随后在假期清淡交投中回吐涨幅，结算价跌破90美元。中东原油流量仍然较大，袭击没有留在更高的收盘价上。"
+      }
+    },
+    {
+      "id": "gold",
+      "title": {
+        "en": "Gold fell as the dollar firmed and Treasury yields rose",
+        "zh": "美元走强、美债收益率上行，黄金下跌"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Gold",
+          "zh": "黄金"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "February gold futures settled at 3,564.20 dollars an ounce on Tuesday, down 1.1%. Spot gold fell to 3,540.74 dollars. The snapshot gold row is the Yahoo GC=F bar.",
+        "zh": "2月黄金期货周二结算价为每盎司3,564.20美元，下跌1.1%。现货黄金跌至3,540.74美元。快照黄金一行是Yahoo的GC=F行情。"
+      },
+      "factSources": [
+        {
+          "label": "CNBC 12月29日黄金",
+          "href": "https://www.cnbc.com/2026/12/29/gold-price-today-metals-federal-reserve.html"
+        },
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "Gold fell with the firmer dollar and the higher Treasury yield, so the metal did not act as a haven. CICC (16 December): gold's negative link with the dollar strengthened this year, so a firmer dollar weighs on bullion.",
+        "zh": "黄金随美元走强和国债收益率上行一起下跌，没有充当避险资产。中金（12月16日）：今年黄金与美元的负相关明显增强，美元走强时金价更容易受压。"
+      }
+    },
+    {
+      "id": "bitcoin",
+      "title": {
+        "en": "Bitcoin slipped back toward 48,000 dollars",
+        "zh": "比特币回落到48,000美元附近"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Bitcoin",
+          "zh": "比特币"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "Bitcoin reached 49,258 dollars on Tuesday and later traded near 48,000 dollars. US spot bitcoin ETFs took in 449 million dollars over three sessions.",
+        "zh": "比特币周二曾升至49,258美元，随后在48,000美元附近交易。美国现货比特币ETF连续三个交易日流入4.49亿美元。"
+      },
+      "factSources": [
+        {
+          "label": "Cointelegraph 12月29日比特币",
+          "href": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb"
+        },
+        {
+          "label": "Cointelegraph 12月29日ETF",
+          "href": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day"
+        },
+        {
+          "label": "Glassnode 12月29日",
+          "href": "https://research.glassnode.com/the-week-onchain-week-52-2026/"
+        }
+      ],
+      "mechanism": {
+        "en": "Bitcoin gave back the early gain as Treasury yields rose. Glassnode (29 December): perpetual futures did most of the holiday push, while Coinbase buyers stayed net positive and absorbed the pullback.",
+        "zh": "国债收益率上行后，比特币回吐早盘涨幅。Glassnode（12月29日）：假期上涨主要由永续合约推动，Coinbase买盘保持净流入，承接了回落。"
+      }
+    },
+    {
+      "id": "google-gemini",
+      "title": {
+        "en": "Google said a hacker copied code from two Gemini models",
+        "zh": "谷歌称黑客复制了两款Gemini模型的代码"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "US tech shares",
+          "zh": "美国科技股"
+        },
+        {
+          "en": "Cybersecurity shares",
+          "zh": "网络安全股"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "Google said an attacker copied code from two Gemini models over Christmas. Alphabet fell 1.59% on Tuesday.",
+        "zh": "谷歌称攻击者在圣诞假期复制了两款Gemini模型的代码。Alphabet周二下跌1.59%。"
+      },
+      "factSources": [
+        {
+          "label": "华尔街见闻 12月29日谷歌",
+          "href": "https://wallstreetcn.com/articles/3789156"
+        },
+        {
+          "label": "第一财经 12月30日美股",
+          "href": "https://www.yicai.com/news/103512629.html"
+        },
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "The theft hit a widely used AI product, so Alphabet fell and cybersecurity shares rose as investors priced a higher cost of protecting model code.",
+        "zh": "失窃对象是广泛使用的人工智能产品，Alphabet下跌，网络安全股上涨，投资者在计入保护模型代码的更高成本。"
+      }
+    },
+    {
+      "id": "china-cyber",
+      "title": {
+        "en": "Police warned that AI attacks had stolen company funds",
+        "zh": "公安部提示人工智能攻击已盗走企业资金"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "China banks",
+          "zh": "中国银行股"
+        },
+        {
+          "en": "China stocks",
+          "zh": "中国股票"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "The public-security ministry said hackers used AI to break into bank-enterprise payment links at several payment firms, and that company funds had already been stolen.",
+        "zh": "公安部称，黑客借助人工智能入侵多家支付机构的银企直联端口，已有企业账户资金被盗。"
+      },
+      "factSources": [
+        {
+          "label": "华尔街见闻 12月29日公安",
+          "href": "https://wallstreetcn.com/articles/3789120"
+        },
+        {
+          "label": "财新 12月30日早知道",
+          "href": "https://finance.caixin.com/2026-12-30/102520325.html"
+        },
+        {
+          "label": "第一财经 12月29日A股",
+          "href": "https://www.yicai.com/news/103511713.html"
+        }
+      ],
+      "mechanism": {
+        "en": "The warning moved the attack from bank notices to a police case of stolen cash, so Shanghai cybersecurity shares rose on Tuesday. Firms that use automatic payment links now face a direct cash risk.",
+        "zh": "这次提示把攻击从银行通知推进到警方所说的资金被盗，上证网络安全股周二上涨。使用自动支付连接的企业现在面临直接的资金风险。"
+      }
+    },
+    {
+      "id": "china-subsidy",
+      "title": {
+        "en": "China set 2027 subsidies for new-energy cars",
+        "zh": "中国明确2027年新能源车补贴"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "China auto shares",
+          "zh": "中国汽车股"
+        },
+        {
+          "en": "China stocks",
+          "zh": "中国股票"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "A trade-in of a new-energy car is capped at 1.5, a scrappage replacement at 2, and a new purchase at 1.3. Petrol cars drop out of the national trade-in support.",
+        "zh": "置换新能源车最高补贴1.5万元，报废更新最高2万元，直接购新最高1.3万元。燃油车退出全国以旧换新支持。"
+      },
+      "factSources": [
+        {
+          "label": "财新 12月29日国补",
+          "href": "https://www.caixin.com/2026-12-29/102520282.html"
+        },
+        {
+          "label": "每经 12月29日国补",
+          "href": "https://www.nbd.com.cn/articles/2026-12-29/4690835.html"
+        },
+        {
+          "label": "华尔街见闻 12月29日汽车",
+          "href": "https://wallstreetcn.com/articles/3789154"
+        },
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "The 2027 rules keep support on new-energy cars and add a payment for buyers with no old car to trade in. That widens the set of purchases that can receive a subsidy next year.",
+        "zh": "2027年规则把支持留在新能源车上，并给没有旧车可换的买家新增一档补贴。明年能拿到补贴的购车情形因此变宽。"
+      }
+    }
+  ],
+  "marketOverview": {
+    "items": [
+      {
+        "label": {
+          "en": "US stocks",
+          "zh": "美国股市"
+        },
+        "text": {
+          "en": "The S&P 500 moving averages formed a death cross. Investors worried that the US chip-export law would bring retaliation from Beijing and that the military strike on Cuba could cause a shock.",
+          "zh": "标普500指数移动均线形成死亡交叉，投资者担心美国芯片出口管制法将招致北京报复且军事打击古巴可能造成冲击。"
+        }
+      },
+      {
+        "label": {
+          "en": "China ADRs",
+          "zh": "中概股"
+        },
+        "text": {
+          "en": "The Nasdaq Golden Dragon China index fell for a second day, with JD.com the largest drag.",
+          "zh": "金龙中国指数两连跌，京东集团对指数拖累居前。"
+        }
+      },
+      {
+        "label": {
+          "en": "US Treasuries",
+          "zh": "美国债市"
+        },
+        "text": {
+          "en": "Treasuries pared their losses. Yields rose during the session to the highest level in several weeks, and demand at the 7-year auction was weak.",
+          "zh": "国债收窄跌幅，盘中收益率一度升至数周以来最高水平，7年期国债招标需求疲软。"
+        }
+      },
+      {
+        "label": {
+          "en": "FX",
+          "zh": "外汇市场"
+        },
+        "text": {
+          "en": "The Bloomberg dollar index rose for a second day as markets worried that the US-Cuba conflict would add to inflation pressure.",
+          "zh": "彭博美元指数连续第二天上涨，市场担忧美国和古巴冲突加剧通胀压力。"
+        }
+      },
+      {
+        "label": {
+          "en": "European stocks and bonds",
+          "zh": "欧洲股债"
+        },
+        "text": {
+          "en": "Most UK and European government bonds fell, and yield curves steepened. European stocks closed near a record high, led by banks and energy shares.",
+          "zh": "英国和欧洲多数国债下跌，收益率曲线趋陡。欧洲股市收盘逼近纪录高位，银行和能源股领涨。"
+        }
+      },
+      {
+        "label": {
+          "en": "Energy",
+          "zh": "能源"
+        },
+        "text": {
+          "en": "Brent crude fell below 90 dollars in thin holiday trading, and the Strait of Hormuz stayed in focus.",
+          "zh": "布伦特原油在假期清淡交投中跌破90美元，霍尔木兹海峡局势成焦点。"
+        }
+      },
+      {
+        "label": {
+          "en": "Metals",
+          "zh": "金属"
+        },
+        "text": {
+          "en": "London aluminium prices fell as the worst squeeze in decades eased further. Higher Treasury yields weighed on gold.",
+          "zh": "随着数十年来最严重的逼仓行情进一步缓解，伦敦市场铝价走低。美债收益率上涨令金价承压。"
+        }
+      }
+    ],
+    "source": {
+      "label": "彭博 Markets Daily China / 财经早茶",
+      "href": "https://www.bloomberg.com/asia"
+    }
+  },
+  "globalRegime": {
+    "en": "US stocks fell for a second session. The 10-year yield rose, the dollar firmed, and oil and gold both settled lower.",
+    "zh": "美股连续第二个交易日下跌。10年期收益率上行，美元走强，油价和黄金结算价都走低。"
+  },
+  "globalChanged": [
+    {
+      "text": {
+        "en": "Five chief executives of large technology firms are due to testify on AI safety in the US House in early February, the morning brief said.",
+        "zh": "财经早茶：五大科技公司首席执行官将在明年2月初就人工智能安全出席美国众议院听证会。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "CapitaLand Investment faces pressure from Temasek to write down China property assets after a large bet on that market weighed on profit, the morning brief said.",
+        "zh": "财经早茶：凯德投资因在中国房地产市场的大规模押注拖累利润和回报，面临淡马锡要求其减记中国资产价值的压力。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Hong Kong Monetary Authority said it was very concerned about the wide Standard Chartered outage and asked the bank to investigate and submit a report, the morning brief said.",
+        "zh": "财经早茶：香港金管局称非常关注近期渣打银行服务出现的大范围中断，要求该行彻查原因并尽快提交报告。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Trump said a Russia-Ukraine New Year ceasefire would start at 00:01 Moscow time on 31 December, the morning brief said.",
+        "zh": "财经早茶：特朗普表示，俄乌新年停火将于莫斯科时间12月31日凌晨0时01分开始。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The October FHFA house-price index fell 0.6% from the prior month, against a forecast for a 0.1% rise, Wallstreetcn reported.",
+        "zh": "华尔街见闻：10月FHFA房价指数环比下跌0.6%，预期为上涨0.1%。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月29日房价",
+          "href": "https://wallstreetcn.com/articles/3789157"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "BlockBeats reported that 21shares will close three US crypto ETFs, and that a court paused single-stock perpetual futures on Kalshi.",
+        "zh": "律动：21shares将关闭三只美国加密ETF，法院暂停了Kalshi的单只股票永续期货。"
+      },
+      "sources": [
+        {
+          "label": "律动 12月30日快讯",
+          "href": "https://www.theblockbeats.info/newsflash"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "BTIG cut its Coinbase price target to 170 dollars from 240 dollars, CNBC reported.",
+        "zh": "CNBC：BTIG把Coinbase目标价从240美元下调至170美元。"
+      },
+      "sources": [
+        {
+          "label": "CNBC 12月29日美股",
+          "href": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Nasdaq Golden Dragon China index fell 3.79% on Tuesday, Yicai reported.",
+        "zh": "第一财经：纳斯达克金龙中国指数周二下跌3.79%。"
+      },
+      "sources": [
+        {
+          "label": "第一财经 12月30日美股",
+          "href": "https://www.yicai.com/news/103512629.html"
+        }
+      ]
+    }
+  ],
+  "globalImplies": [
+    {
+      "text": {
+        "en": "A second day of dollar gains, if the Cuba dispute stays open, would keep pressure on gold even after Tuesday's drop.",
+        "zh": "若古巴争端继续，美元再涨一天，即便周二已经下跌，黄金仍会继续承压。"
+      }
+    },
+    {
+      "text": {
+        "en": "Weak demand at the 7-year sale keeps the chance that later coupon auctions also clear at higher yields.",
+        "zh": "7年期招标需求疲软，后面的附息国债拍卖也可能以更高收益率成交。"
+      }
+    }
+  ],
+  "globalTensions": {
+    "en": "The 10-year yield rose and US stocks fell, while Asia shares closed higher. Google's code theft added a security worry on top of the Cuba dispute.",
+    "zh": "10年期收益率上行，美股下跌，亚洲股市收高。谷歌代码失窃在古巴争端之外又加上一层安全担忧。"
+  },
+  "chinaStance": {
+    "en": "Beijing criticised the Cuba strike at the UN. SASAC said it would guide central firms to step up buybacks, and China set 2027 support for new-energy cars.",
+    "zh": "北京在联合国批评美国打击古巴。国资委表示将指导央企加大回购增持，中国明确了2027年对新能源车的支持。"
+  },
+  "chinaChanged": [
+    {
+      "text": {
+        "en": "The finance ministry and other agencies extended four loan-interest subsidy programmes to 31 December 2027 and widened the support, the morning brief said.",
+        "zh": "财经早茶：财政部等多部门将四类贷款贴息政策延续实施至2027年12月31日，并扩大支持范围。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "SASAC said it would guide central firms to step up share buybacks and holdings increases, and to use buyback loans, the morning brief said.",
+        "zh": "财经早茶：国资委拟指导央企加大回购增持力度，用好股票回购增持贷款。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        },
+        {
+          "label": "华尔街见闻 12月29日国资",
+          "href": "https://wallstreetcn.com/articles/3789135"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The securities regulator is studying a second batch of active ETFs that could widen investment strategies beyond the first products, the morning brief said.",
+        "zh": "财经早茶：证监会正在研究推出第二批主动ETF，有望在首批产品基础上进一步拓宽投资策略。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Taiwan's economy minister said US chip-export limits would have a neutral effect on Taiwan, though chip firms would face extra compliance costs, the morning brief said.",
+        "zh": "财经早茶：台湾经济部长表示，美国芯片出口限制对台湾的影响将是中性的，但半导体企业将面临额外的合规成本和核查要求。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The passenger-car association secretary-general raised the 2027 China sales-growth forecast to about 3% and said the new-energy retail share could reach about 75%, Wallstreetcn reported.",
+        "zh": "华尔街见闻：乘联分会秘书长将2027年中国乘用车销量增幅预期提高至约3%，预计新能源车零售渗透率有望达到75%左右。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月29日汽车",
+          "href": "https://wallstreetcn.com/articles/3789154"
+        }
+      ]
+    }
+  ],
+  "chinaImplies": [
+    {
+      "text": {
+        "en": "A second batch of active ETFs would give mainland funds a wider set of strategies than the first products allowed.",
+        "zh": "第二批主动ETF若推出，内地基金可用的策略会比首批产品更宽。"
+      }
+    },
+    {
+      "text": {
+        "en": "Extending the four loan-interest subsidies through 2027 keeps a cheaper funding channel open for small firms and household borrowers.",
+        "zh": "四类贷款贴息延续到2027年，小微企业和居民借款人仍能走这条更便宜的融资渠道。"
+      }
+    }
+  ],
+  "chinaDivergences": {
+    "en": "Mainland and Hong Kong shares rose on Tuesday, while China ADRs in New York fell for a second day.",
+    "zh": "周二内地和香港股市上涨，纽约中概股连续第二个交易日下跌。"
+  },
+  "signals": [],
+  "eventCalendar": {
+    "windowStart": "2026-12-30",
+    "windowEnd": "2027-01-08",
+    "watchItems": [],
+    "note": {
+      "en": "Dates run from this briefing, 30 December, through Friday 8 January. Rows marked China are mainland China only. December is on US eastern standard time, so 14:00 ET is 03:00 Beijing the next day, and 09:45 ET is 22:45 Beijing the same day. Times taken from the morning brief are already in Beijing time.",
+      "zh": "日期从本期简报的12月30日到周五1月8日。标为中国的，只包括中国内地。12月美国使用东部标准时间，美东14:00对应北京时间次日03:00，美东09:45对应北京时间当日22:45。下面来自早茶的时间已经是北京时间。"
+    },
+    "events": [
+      {
+        "id": "uk-house-prices-2026-12-30",
+        "date": "2026-12-30",
+        "timeBeijing": "15:00",
+        "region": "UK",
+        "category": "data",
+        "event": {
+          "en": "The UK publishes the December nationwide house-price change.",
+          "zh": "英国公布12月全国房价环比。"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "china-ca-2026-12-30",
+        "date": "2026-12-30",
+        "timing": "tbd",
+        "region": "China",
+        "category": "data",
+        "event": {
+          "en": "China publishes the final third-quarter current-account balance.",
+          "zh": "中国公布第三季度经常帐户余额终值。"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "us-chicago-pmi-2026-12-30",
+        "date": "2026-12-30",
+        "timeBeijing": "22:45",
+        "region": "US",
+        "category": "data",
+        "event": {
+          "en": "The US publishes the December Chicago PMI.",
+          "zh": "美国公布12月芝加哥PMI。"
+        },
+        "source": {
+          "label": "MNI芝加哥PMI",
+          "href": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar"
+        }
+      },
+      {
+        "id": "fomc-minutes-2026-12-31",
+        "date": "2026-12-31",
+        "timeBeijing": "03:00",
+        "region": "US",
+        "category": "central-bank",
+        "themeId": "fed-hike",
+        "event": {
+          "en": "The Fed publishes minutes of the December meeting.",
+          "zh": "美联储公布12月会议纪要。"
+        },
+        "source": {
+          "label": "美联储 12月日历",
+          "href": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        }
+      },
+      {
+        "id": "russia-ukraine-ceasefire-2026-12-31",
+        "date": "2026-12-31",
+        "timeBeijing": "05:01",
+        "region": "Europe",
+        "category": "geopolitics",
+        "event": {
+          "en": "A Russia-Ukraine New Year ceasefire is set to start.",
+          "zh": "俄乌新年停火定于开始。"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 30",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "china-pmi-2026-12-31",
+        "date": "2026-12-31",
+        "timeBeijing": "09:30",
+        "region": "China",
+        "category": "data",
+        "event": {
+          "en": "China publishes the December official manufacturing and services PMIs.",
+          "zh": "中国公布12月官方制造业和服务业PMI。"
+        },
+        "source": {
+          "label": "华尔街见闻 12月21日日程",
+          "href": "https://wallstreetcn.com/articles/3788523"
+        }
+      },
+      {
+        "id": "chip-bill-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "US",
+        "category": "policy",
+        "themeId": "chip-controls",
+        "event": {
+          "en": "The US chip-export bill is set to become law.",
+          "zh": "美国芯片出口法案定于成为法律。"
+        },
+        "source": {
+          "label": "财新 12月28日芯片",
+          "href": "https://international.caixin.com/2026-12-28/102519445.html"
+        }
+      },
+      {
+        "id": "china-tariffs-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "China",
+        "category": "policy",
+        "event": {
+          "en": "China's lower provisional import tariffs on 936 items take effect.",
+          "zh": "中国对936项商品的进口暂定税率开始实施。"
+        },
+        "source": {
+          "label": "央视 12月29日关税",
+          "href": "https://news.cctv.com/2026/12/29/ARTIgYyYdjhkm1M5TXswkM6c261229.shtml"
+        }
+      },
+      {
+        "id": "us-new-year-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "US",
+        "category": "holiday",
+        "event": {
+          "en": "US stock markets are closed for New Year's Day.",
+          "zh": "美国股市因元旦休市。"
+        },
+        "source": {
+          "label": "纽约证券交易所休市",
+          "href": "https://ir.theice.com/press/news-details/2026/NYSE-Group-Announces-2027-2028-and-2029-Holiday-and-Early-Closings-Calendar/default.aspx"
+        }
+      }
+    ]
+  },
+  "marketDashboard": {
+    "asOf": "2026-12-30T01:13:12.309Z",
+    "note": {
+      "en": "Equities, FX, gold futures, and Brent futures use the latest Yahoo daily bar; a session still open at the snapshot is intraday, not a close (Brent row is Yahoo BZ=F — not the same print as the CNBC settle); US Treasuries use the official daily yield curve (bp vs prior print); BTC is CoinGecko 24h change; funding compares adjacent OKX prints. Snapshot captured at generate time — not live on the page.",
+      "zh": "股票、外汇、黄金期货和布伦特期货采用 Yahoo 最近日线柱；快照时尚未收盘的时段是盘中，不是收盘（布伦特一行是 Yahoo BZ=F，与 CNBC 结算价不是同一报价）；美国国债采用官方日度收益率曲线（相对前值的基点）；比特币为 CoinGecko 的 24 小时变动；资金费率比较相邻的 OKX 报价。快照取自生成时点，不是本页实时行情。"
+    },
+    "groups": [
+      {
+        "id": "global-equities",
+        "title": "Global equities",
+        "rows": [
+          {
+            "id": "spx",
+            "asset": "S&P 500",
+            "latest": "7,393.40",
+            "change": "−0.34%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "Yahoo Finance (^GSPC)",
+              "href": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          },
+          {
+            "id": "nasdaq",
+            "asset": "Nasdaq Composite",
+            "latest": "24,936.33",
+            "change": "−0.61%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "Yahoo Finance (^IXIC)",
+              "href": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          },
+          {
+            "id": "vix",
+            "asset": "VIX",
+            "latest": "15.55",
+            "change": "+0.78%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "Yahoo Finance (^VIX)",
+              "href": "https://finance.yahoo.com/quote/%5EVIX/"
+            }
+          },
+          {
+            "id": "nikkei",
+            "asset": "Nikkei 225",
+            "latest": "60,755.81",
+            "change": "+1.35%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "Yahoo Finance (^N225)",
+              "href": "https://finance.yahoo.com/quote/%5EN225/"
+            }
+          },
+          {
+            "id": "kospi",
+            "asset": "Kospi",
+            "latest": "5,238.44",
+            "change": "+1.93%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "Yahoo Finance (^KS11)",
+              "href": "https://finance.yahoo.com/quote/%5EKS11/"
+            }
+          },
+          {
+            "id": "hsi",
+            "asset": "Hang Seng",
+            "latest": "22,496.09",
+            "change": "+0.50%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "Yahoo Finance (^HSI)",
+              "href": "https://finance.yahoo.com/quote/%5EHSI/"
+            }
+          },
+          {
+            "id": "hstech",
+            "asset": "Hang Seng Tech",
+            "latest": "3,512.56",
+            "change": "+0.48%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "Yahoo Finance (HSTECH.HK)",
+              "href": "https://finance.yahoo.com/quote/HSTECH.HK/"
+            }
+          },
+          {
+            "id": "shanghai",
+            "asset": "Shanghai Composite",
+            "latest": "3,562.50",
+            "change": "+0.25%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "Yahoo Finance (000001.SS)",
+              "href": "https://finance.yahoo.com/quote/000001.SS/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "us-treasuries",
+        "title": "US Treasuries",
+        "rows": [
+          {
+            "id": "us02y",
+            "asset": "US 2Y yield",
+            "latest": "4.85%",
+            "change": "0.0 bp",
+            "changeDirection": "flat",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us05y",
+            "asset": "US 5Y yield",
+            "latest": "4.89%",
+            "change": "+2.0 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us10y",
+            "asset": "US 10Y yield",
+            "latest": "5.07%",
+            "change": "+3.0 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us30y",
+            "asset": "US 30Y yield",
+            "latest": "5.46%",
+            "change": "+2.0 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-29",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fx-commodities-crypto",
+        "title": "FX / Commodities / Crypto",
+        "rows": [
+          {
+            "id": "usdjpy",
+            "asset": "USD/JPY",
+            "latest": "162.6650",
+            "change": "+0.05%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-30",
+            "source": {
+              "label": "Yahoo Finance (JPY=X)",
+              "href": "https://finance.yahoo.com/quote/JPY%3DX/"
+            }
+          },
+          {
+            "id": "usdcny",
+            "asset": "USD/CNY",
+            "latest": "6.6624",
+            "change": "−0.64%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-30",
+            "source": {
+              "label": "Yahoo Finance (CNY=X)",
+              "href": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          },
+          {
+            "id": "gold",
+            "asset": "Gold (futures)",
+            "latest": "$3,551.90",
+            "change": "−1.42%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-30",
+            "source": {
+              "label": "Yahoo Finance (GC=F)",
+              "href": "https://finance.yahoo.com/quote/GC%3DF/"
+            },
+            "printNote": {
+              "en": "CNBC reported February gold futures settled at 3,564.20 dollars on 29 December. This row is the Yahoo GC=F bar.",
+              "zh": "CNBC报2月黄金期货12月29日结算价为3,564.20美元。这一行是Yahoo的GC=F行情。"
+            },
+            "contract": "2027-02"
+          },
+          {
+            "id": "brent",
+            "asset": "Brent futures (Yahoo)",
+            "latest": "$86.61",
+            "change": "−3.93%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-30",
+            "source": {
+              "label": "Yahoo Finance (BZ=F)",
+              "href": "https://finance.yahoo.com/quote/BZ%3DF/"
+            },
+            "printNote": {
+              "en": "CNBC reported Brent settled at 89.37 dollars on 29 December. This row is the Yahoo BZ=F bar.",
+              "zh": "CNBC报布伦特12月29日结算价为89.37美元。这一行是Yahoo的BZ=F行情。"
+            }
+          },
+          {
+            "id": "btc",
+            "asset": "BTC/USD",
+            "latest": "$47,994",
+            "change": "−2.29%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-30",
+            "source": {
+              "label": "CoinGecko",
+              "href": "https://www.coingecko.com/en/coins/bitcoin"
+            },
+            "printNote": {
+              "en": "Cointelegraph reported bitcoin reached 49,258 dollars on 29 December and later traded near 48,000 dollars. This row is the CoinGecko quote.",
+              "zh": "Cointelegraph报比特币12月29日曾升至49,258美元，随后在48,000美元附近交易。这一行是CoinGecko行情。"
+            }
+          },
+          {
+            "id": "btc-funding",
+            "asset": "BTC funding rate",
+            "latest": "0.0061%",
+            "change": "+0.054 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-30",
+            "source": {
+              "label": "OKX funding API",
+              "href": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "slug": "2026-12-30"
+}
