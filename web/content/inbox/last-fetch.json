@@ -1,25 +1,17 @@
 {
-  "at": "2026-12-30T01:04:15.037Z",
+  "at": "2026-12-30T01:17:30.327Z",
   "briefingDate": "2026-12-30",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-30.md",
-      "subject": "彭博财经早茶: 美国空袭古巴遭谴责；黑客入侵谷歌",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 5751,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-30.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-30.png"
+      "skipped": true
     },
     {
       "sourceId": "glassnode-insights",
       "path": "web/content/inbox/glassnode-insights/2026-W53.md",
-      "subject": "Bitcoin holds near the top of its range",
-      "from": "\"Glassnode\" <insights@glassnode.com>",
-      "chars": 2810,
-      "mailbox": "[Gmail]/All Mail"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -78,6 +70,16 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶: 美国空袭古巴遭谴责；黑客入侵谷歌",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-30.md"
+    },
+    {
+      "reason": "weekly-exists",
+      "subject": "Bitcoin holds near the top of its range",
+      "path": "web/content/inbox/glassnode-insights/2026-W53.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶:  美国空袭古巴；中国银企直连交易管控趋严",
