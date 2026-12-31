@@ -37,7 +37,7 @@ const SOURCE_EN = [
   ["ChainCatcher 12月31日比特币", "ChainCatcher Dec 31 bitcoin"],
   ["TradingView 12月30日芝加哥PMI", "TradingView Dec 30 Chicago PMI"],
   ["美联储 12月纪要", "Fed December minutes"],
-  ["深交所 2027休市", "SZSE 2027 holidays"],
+  ["证券时报 2027休市", "STCN 2027 holidays"],
   ["港交所 2026假期", "HKEX 2026 holidays"],
   ["日本交易所休市", "JPX market holidays"],
   ["ISM 2027日历", "ISM 2027 calendar"],
