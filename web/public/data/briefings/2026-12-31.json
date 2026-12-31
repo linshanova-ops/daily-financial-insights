@@ -1756,7 +1756,7 @@
             "asOfDate": "2026-12-31",
             "source": {
               "label": "CoinGecko",
-              "href": "https://www.coingecko.com/en/coins/bitcoin"
+              "href": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true"
             },
             "printNote": {
               "en": "BSCN reported bitcoin at 50,881 dollars at 00:45 UTC on 31 December. This row is the CoinGecko quote.",
