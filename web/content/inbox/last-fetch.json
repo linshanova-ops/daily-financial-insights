@@ -1,17 +1,12 @@
 {
-  "at": "2026-12-31T01:05:36.168Z",
+  "at": "2026-12-31T01:32:52.843Z",
   "briefingDate": "2026-12-31",
   "ok": true,
   "saved": [
     {
       "sourceId": "bloomberg-markets-daily-china",
       "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-31.md",
-      "subject": "彭博财经早茶:  美联储鹰派纪要；中国外卖补贴新规",
-      "from": "\"Bloomberg\" <noreply@news.bloomberg.com>",
-      "chars": 6466,
-      "mailbox": "[Gmail]/All Mail",
-      "chartImage": "/inbox-charts/bloomberg-2026-12-31.png",
-      "chartRel": "web/public/inbox-charts/bloomberg-2026-12-31.png"
+      "skipped": true
     },
     {
       "sourceId": "bloomberg-markets-daily-china",
@@ -75,6 +70,11 @@
     }
   ],
   "skipped": [
+    {
+      "reason": "exists-keep",
+      "subject": "彭博财经早茶:  美联储鹰派纪要；中国外卖补贴新规",
+      "path": "web/content/inbox/bloomberg-markets-daily-china/2026-12-31.md"
+    },
     {
       "reason": "exists-keep",
       "subject": "彭博财经早茶: 美国空袭古巴遭谴责；黑客入侵谷歌",
