@@ -1,142 +1,68 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "title": {
     "en": "Daily Financial Briefing",
     "zh": "每日金融简报"
   },
   "spine": {
-    "en": "Hawkish Minutes, Delivery Rules",
-    "zh": "鹰派纪要外卖新规"
+    "en": "Iran Oil Jump, Year-End Selloff",
+    "zh": "伊朗油价大涨年末下跌"
   },
   "coverageWindow": {
-    "en": "December 30–31, 2026",
-    "zh": "2026年12月30日至31日"
+    "en": "December 31, 2026 – January 1, 2027",
+    "zh": "2026年12月31日至2027年1月1日"
   },
-  "publishedAt": "2026-12-31T01:13:47.708Z",
+  "publishedAt": "2027-01-01T01:14:52.975Z",
   "marketTone": {
-    "en": "US stocks fell for a third session after hawkish Federal Reserve minutes. China issued new rules on food-delivery subsidies.",
-    "zh": "美股连续第三个交易日下跌，因美联储会议纪要偏鹰。中国出台外卖平台补贴新规。"
+    "en": "US stocks fell for a fourth session as oil jumped on reports that Washington was weighing new strikes on Iran. US, mainland, Hong Kong, Tokyo, and Seoul markets are closed for New Year's Day.",
+    "zh": "美股连续第四个交易日下跌，因有关美国考虑再袭伊朗的报道推高油价。美国、内地、香港、东京和首尔市场因元旦休市。"
   },
   "keySources": [
     {
-      "label": "彭博财经早茶 Dec 31",
-      "href": "https://www.bloomberg.com/asia",
-      "books": [
-        "us-equities",
-        "asia-equities",
-        "rates",
-        "fx",
-        "commodities",
-        "crypto"
-      ],
-      "influence": {
-        "en": "Bloomberg morning brief (31 December). Markets at a glance, the international and Greater China items, today's chart, and the calendar.",
-        "zh": "财经早茶（12月31日）。市场一览、国际要闻、大中华新闻、今日图表，以及日程。"
-      }
-    },
-    {
-      "label": "美联储 12月纪要",
-      "href": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
-      "books": [
-        "rates",
-        "us-equities",
-        "fx"
-      ],
-      "influence": {
-        "en": "Federal Reserve. December minutes said almost all participants saw further rate increases as likely to be appropriate.",
-        "zh": "美联储。12月会议纪要显示，几乎所有与会者认为进一步加息很可能是合适的。"
-      }
-    },
-    {
-      "label": "华尔街见闻 12月31日纪要",
-      "href": "https://wallstreetcn.com/articles/3789260",
-      "books": [
-        "rates",
-        "us-equities"
-      ],
-      "influence": {
-        "en": "Wallstreetcn (31 December). The December minutes showed almost all participants still saw a need for further rate increases.",
-        "zh": "华尔街见闻（12月31日）。12月会议纪要显示几乎全体与会者认为仍需加息。"
-      }
-    },
-    {
-      "label": "华尔街见闻 12月31日美股",
-      "href": "https://wallstreetcn.com/articles/3789207",
-      "books": [
-        "us-equities",
-        "commodities",
-        "fx"
-      ],
-      "influence": {
-        "en": "Wallstreetcn (31 December). US stocks fell for a third session as the minutes and chip-export worry weighed on technology shares.",
-        "zh": "华尔街见闻（12月31日）。会议纪要和芯片出口担忧压着科技股，美股连续第三个交易日下跌。"
-      }
-    },
-    {
-      "label": "CNBC 12月30日美股",
-      "href": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-      "books": [
-        "us-equities"
-      ],
-      "influence": {
-        "en": "CNBC. US cash closes on 30 December.",
-        "zh": "CNBC。12月30日美股收盘。"
-      }
-    },
-    {
-      "label": "第一财经 12月31日美股",
-      "href": "https://www.yicai.com/news/103514414.html",
+      "label": "CNBC 12月31日美股",
+      "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
       "books": [
         "us-equities",
         "commodities"
       ],
       "influence": {
-        "en": "Yicai. US cash closes, chip shares, and oil settles on 30 December.",
-        "zh": "第一财经。12月30日美股收盘、芯片股和原油结算价。"
+        "en": "CNBC. US cash closes on 31 December, the copper tariff, and the Iran strike reports.",
+        "zh": "CNBC。12月31日美股收盘、铜关税，以及有关伊朗打击的报道。"
       }
     },
     {
-      "label": "第一财经 12月30日A股",
-      "href": "https://www.yicai.com/news/103513690.html",
+      "label": "第一财经 1月1日美股",
+      "href": "https://www.yicai.com/news/103516257.html",
       "books": [
-        "asia-equities"
+        "us-equities",
+        "commodities",
+        "rates"
       ],
       "influence": {
-        "en": "Yicai. Mainland cash closes on 30 December.",
-        "zh": "第一财经。12月30日A股收盘。"
+        "en": "Yicai (1 January). US closes, chip shares, copper miners, February gold, and oil on 31 December.",
+        "zh": "第一财经（1月1日）。12月31日美股收盘、芯片股、铜矿股、2月黄金和原油。"
       }
     },
     {
-      "label": "新华社 12月30日港股",
-      "href": "http://www.xinhuanet.com/gangao/20261230/dc4bb09b09984ea58dd819a58089648c/c.html",
+      "label": "CNBC 12月31日原油",
+      "href": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
       "books": [
-        "asia-equities"
+        "commodities"
       ],
       "influence": {
-        "en": "Xinhua. Hang Seng, HSCEI, and Hang Seng Tech closes on 30 December.",
-        "zh": "新华社。12月30日恒生指数、国企指数和恒生科技指数收盘。"
+        "en": "CNBC. Brent and WTI settles on 31 December after the Iran strike reports.",
+        "zh": "CNBC。有关伊朗打击的报道后，12月31日布伦特和WTI结算价。"
       }
     },
     {
-      "label": "日经指数 12月30日",
-      "href": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?date=20261230&idx=nk225",
+      "label": "CNBC 12月31日美债",
+      "href": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
       "books": [
-        "asia-equities"
+        "rates"
       ],
       "influence": {
-        "en": "Nikkei Indexes. The Nikkei 225 close on 30 December.",
-        "zh": "日经指数。12月30日日经225收盘。"
-      }
-    },
-    {
-      "label": "联合通讯社 12月30日韩国",
-      "href": "https://en.yna.co.kr/view/AEN20261230005100320",
-      "books": [
-        "asia-equities"
-      ],
-      "influence": {
-        "en": "Yonhap. The Kospi close on 30 December, the last Seoul session of 2026.",
-        "zh": "联合通讯社。12月30日韩国综合指数收盘，为2026年最后一个首尔交易日。"
+        "en": "CNBC. Treasury market yields on 31 December as oil rallied.",
+        "zh": "CNBC。油价上涨时，12月31日美债市场收益率。"
       }
     },
     {
@@ -151,172 +77,118 @@
       }
     },
     {
-      "label": "CNBC 12月30日原油",
-      "href": "https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html",
+      "label": "华尔街见闻 1月1日早餐",
+      "href": "https://wallstreetcn.com/articles/3789352",
       "books": [
-        "commodities"
-      ],
-      "influence": {
-        "en": "CNBC. Brent and WTI settles on 30 December, and the EIA crude build.",
-        "zh": "CNBC。12月30日布伦特和WTI结算价，以及EIA原油库存增加。"
-      }
-    },
-    {
-      "label": "CNBC 12月30日黄金",
-      "href": "https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html",
-      "books": [
-        "commodities",
-        "rates"
-      ],
-      "influence": {
-        "en": "CNBC. Gold settles on 30 December and the January hike odds.",
-        "zh": "CNBC。12月30日黄金结算价，以及1月加息概率。"
-      }
-    },
-    {
-      "label": "中金 12月18日美元",
-      "href": "http://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875500&idx=4&sn=dce7c7024af9bfa596385a6bbe21a266&chksm=eba91cd2d8ff7199a232c13aa362ed39a9dcf2c6901120c69f327cdcc9510e81218f80ea069e&scene=0&xtrack=1#rd",
-      "books": [
-        "fx",
-        "rates"
-      ],
-      "influence": {
-        "en": "CICC (18 December). Higher US policy rates and AI investment supported the dollar in 2026.",
-        "zh": "中金（12月18日）。更高的美国政策利率和人工智能投资在2026年支撑了美元。"
-      }
-    },
-    {
-      "label": "中金 12月16日贵金属",
-      "href": "http://mp.weixin.qq.com/s?__biz=MzkzNjI4NjIxNA==&mid=2247508039&idx=1&sn=0a4f78a6e1dec9d2c60a1b8990d04cfd&chksm=c39c18ed114cd43cb81939a3b9c5ec950e84973d160fa6c075f921526a57303141e95af2ae43&scene=0&xtrack=1#rd",
-      "books": [
-        "commodities"
-      ],
-      "influence": {
-        "en": "CICC (16 December). The rate headwind on gold was still hard to fade after the December hike.",
-        "zh": "中金（12月16日）。12月加息后，黄金面对的利率逆风仍难言消退。"
-      }
-    },
-    {
-      "label": "BSCN 12月31日比特币",
-      "href": "https://bsc.news/news/bitcoin-btc-price-back-over-50000-year-end",
-      "books": [
-        "crypto"
-      ],
-      "influence": {
-        "en": "BSCN. Bitcoin traded back above 50,000 dollars on 31 December.",
-        "zh": "BSCN。比特币在12月31日重新站上50,000美元。"
-      }
-    },
-    {
-      "label": "ChainCatcher 12月31日比特币",
-      "href": "https://www.chaincatcher.com/en/article/2316425",
-      "books": [
-        "crypto"
-      ],
-      "influence": {
-        "en": "ChainCatcher. Bitcoin broke above 51,000 dollars on 31 December.",
-        "zh": "ChainCatcher。比特币在12月31日突破51,000美元。"
-      }
-    },
-    {
-      "label": "律动 12月31日快讯",
-      "href": "https://www.theblockbeats.info/newsflash",
-      "books": [
-        "crypto",
         "us-equities",
-        "rates"
+        "asia-equities",
+        "commodities",
+        "fx",
+        "crypto"
       ],
       "influence": {
-        "en": "BlockBeats (31 December). Bitcoin, the Fed minutes, the Musk-Anthropic dispute, and the US post-quantum crypto warning.",
-        "zh": "律动（12月31日）。比特币、美联储纪要、马斯克与Anthropic争议，以及美国后量子密码提示。"
+        "en": "Wallstreetcn (1 January). The morning wrap, including A-share and Hong Kong closes, copper, and the Iran headlines.",
+        "zh": "华尔街见闻（1月1日）。早盘综述，包括A股和港股收盘、铜，以及伊朗相关消息。"
       }
     },
     {
-      "label": "华尔街见闻 12月31日SpaceX",
-      "href": "https://wallstreetcn.com/articles/3789254",
+      "label": "华尔街见闻 12月31日高盛",
+      "href": "https://wallstreetcn.com/articles/3789329",
       "books": [
+        "rates",
         "us-equities"
       ],
       "influence": {
-        "en": "Wallstreetcn (31 December). Musk said the Anthropic dispute was resolved and that Tesla signed a long-term deal.",
-        "zh": "华尔街见闻（12月31日）。马斯克称与Anthropic的争端已解决，特斯拉已签署长期协议。"
+        "en": "Wallstreetcn (31 December). Goldman Sachs said a January increase could be the last hike of this cycle.",
+        "zh": "华尔街见闻（12月31日）。高盛称1月加息可能是本轮最后一次。"
       }
     },
     {
-      "label": "华尔街见闻 12月30日外卖",
-      "href": "https://wallstreetcn.com/articles/3789237",
+      "label": "华尔街见闻 12月31日碧桂园",
+      "href": "https://wallstreetcn.com/articles/3789335",
       "books": [
         "asia-equities"
       ],
       "influence": {
-        "en": "Wallstreetcn (30 December). SAMR issued ten rules on food-delivery subsidies.",
-        "zh": "华尔街见闻（12月30日）。市场监管总局发布外卖平台补贴行为规范十条。"
+        "en": "Wallstreetcn (31 December). Country Garden stopped paying some offshore debt principal and interest.",
+        "zh": "华尔街见闻（12月31日）。碧桂园暂停偿付部分境外债务本息。"
       }
     },
     {
-      "label": "华尔街见闻 12月30日罚款",
-      "href": "https://wallstreetcn.com/articles/3789223",
+      "label": "第一财经 12月31日A股",
+      "href": "https://www.yicai.com/news/103515504.html",
       "books": [
         "asia-equities"
       ],
       "influence": {
-        "en": "Wallstreetcn (30 December). Beijing and Shanghai fined Meituan delivery and Taobao Flash.",
-        "zh": "华尔街见闻（12月30日）。京沪监管部门处罚美团外卖和淘宝闪购。"
+        "en": "Yicai. Mainland cash closes on 31 December.",
+        "zh": "第一财经。12月31日A股收盘。"
       }
     },
     {
-      "label": "财新 12月31日早知道",
-      "href": "https://finance.caixin.com/2026-12-31/102520766.html",
+      "label": "新华社 12月31日港股",
+      "href": "https://www.news.cn/20261231/ed4f83337a2c4829877c51d3ca01ea03/c.html",
       "books": [
         "asia-equities"
       ],
       "influence": {
-        "en": "Caixin (31 December). Delivery-subsidy rules and the Chengtong and Guoxin share-purchase statements.",
-        "zh": "财新（12月31日）。外卖补贴规则，以及诚通、国新的增持表态。"
+        "en": "Xinhua. Hang Seng, HSCEI, and Hang Seng Tech closes on 31 December.",
+        "zh": "新华社。12月31日恒生指数、国企指数和恒生科技指数收盘。"
       }
     },
     {
-      "label": "华尔街见闻 12月30日国新",
-      "href": "https://wallstreetcn.com/articles/3789227",
+      "label": "国家统计局 12月31日PMI",
+      "href": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966219.html",
       "books": [
         "asia-equities"
       ],
       "influence": {
-        "en": "Wallstreetcn (30 December). China Chengtong and China Guoxin said they would keep buying Chinese shares.",
-        "zh": "华尔街见闻（12月30日）。中国诚通、中国国新称将继续增持中国股票资产。"
+        "en": "NBS. China's December official manufacturing and non-manufacturing PMIs.",
+        "zh": "国家统计局。中国12月官方制造业和非制造业PMI。"
       }
     },
     {
-      "label": "证券时报 12月30日银行",
-      "href": "https://www.stcn.com/article/detail/4402767.html",
+      "label": "中国政府网 12月31日PMI",
+      "href": "https://english.www.gov.cn/archive/statistics/202612/31/content_WS6b360818c6d00ca5f9a0f2cd.html",
       "books": [
         "asia-equities"
       ],
       "influence": {
-        "en": "STCN (30 December). The finance ministry subscribed ICBC and ABC A shares.",
-        "zh": "证券时报（12月30日）。财政部认购工商银行和农业银行A股。"
+        "en": "gov.cn. The December manufacturing PMI and the prior reading.",
+        "zh": "中国政府网。12月制造业PMI及前值。"
       }
     },
     {
-      "label": "中国政府网 12月30日条例",
-      "href": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090051.htm",
+      "label": "中金 12月31日PMI",
+      "href": "https://mp.weixin.qq.com/s?__biz=MzU0MTkwMTczOQ==&mid=2247515570&idx=1&sn=8e9b9944025563fc2d3a42e4bc1b2b37",
       "books": [
         "asia-equities"
       ],
       "influence": {
-        "en": "The State Council. Counter-espionage implementing rules take effect on 1 February 2027 and cover AI and drones.",
-        "zh": "国务院。反间谍法实施条例自2027年2月1日起施行，并把人工智能和无人机纳入规制。"
+        "en": "CICC (31 December). December PMI comment on stronger supply and weaker demand.",
+        "zh": "中金（12月31日）。12月PMI点评，供强需弱。"
       }
     },
     {
-      "label": "华尔街见闻 12月31日意大利",
-      "href": "https://wallstreetcn.com/articles/3789261",
+      "label": "中国政府网 12月31日国常会",
+      "href": "https://www.gov.cn/yaowen/liebiao/202612/content_7090271.htm",
       "books": [
-        "us-equities"
+        "asia-equities"
       ],
       "influence": {
-        "en": "Wallstreetcn (31 December). Italian cyberattacks in the fourth quarter rose more than tenfold.",
-        "zh": "华尔街见闻（12月31日）。意大利四季度网络攻击激增逾十倍。"
+        "en": "The State Council. The 31 December meeting on employment and major projects.",
+        "zh": "国务院。12月31日会议，涉及就业和重大项目。"
+      }
+    },
+    {
+      "label": "中国政府网 12月31日金融法",
+      "href": "https://www.gov.cn/yaowen/liebiao/202612/content_7090259.htm",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "The State Council. The Financial Law takes effect on 1 April 2027.",
+        "zh": "国务院。金融法自2027年4月1日起施行。"
       }
     },
     {
@@ -332,6 +204,66 @@
       }
     },
     {
+      "label": "Cointelegraph 12月31日比特币",
+      "href": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session",
+      "books": [
+        "crypto"
+      ],
+      "influence": {
+        "en": "Cointelegraph. Bitcoin reached 51,648 dollars on 31 December.",
+        "zh": "Cointelegraph。比特币在12月31日升至51,648美元。"
+      }
+    },
+    {
+      "label": "CoinDesk 12月31日比特币",
+      "href": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "books": [
+        "crypto",
+        "commodities",
+        "rates"
+      ],
+      "influence": {
+        "en": "CoinDesk. The 15% copper tariff starts on 1 January.",
+        "zh": "CoinDesk。15%铜关税自1月1日起实施。"
+      }
+    },
+    {
+      "label": "律动 1月1日快讯",
+      "href": "https://www.theblockbeats.info/newsflash",
+      "books": [
+        "crypto",
+        "us-equities",
+        "rates"
+      ],
+      "influence": {
+        "en": "BlockBeats (1 January). Bitcoin, Trump on Iran, the Canada auto tariff, and Virginia's cyber emergency.",
+        "zh": "律动（1月1日）。比特币、特朗普谈伊朗、加拿大汽车关税，以及弗吉尼亚州网络紧急状态。"
+      }
+    },
+    {
+      "label": "Glassnode 12月29日",
+      "href": "https://research.glassnode.com/the-week-onchain-week-52-2026/",
+      "books": [
+        "crypto"
+      ],
+      "influence": {
+        "en": "Glassnode (29 December). Sell orders above 50,000 dollars were still capping bitcoin.",
+        "zh": "Glassnode（12月29日）。50,000美元上方的卖单仍压着比特币。"
+      }
+    },
+    {
+      "label": "CNBC TV18 12月31日申领",
+      "href": "https://www.cnbctv18.com/world/us-initial-jobless-claims-rise-by-6000-to-188000-in-week-ended-december-26-20063699.htm",
+      "books": [
+        "rates",
+        "us-equities"
+      ],
+      "influence": {
+        "en": "CNBC TV18. Weekly jobless claims for the week ended 26 December.",
+        "zh": "CNBC TV18。截至12月26日当周的首次申领失业救济人数。"
+      }
+    },
+    {
       "label": "央视 12月29日关税",
       "href": "https://news.cctv.com/2026/12/29/ARTIgYyYdjhkm1M5TXswkM6c261229.shtml",
       "books": [
@@ -344,7 +276,7 @@
     },
     {
       "label": "纽约证券交易所休市",
-      "href": "https://ir.theice.com/press/news-details/2026/NYSE-Group-Announces-2027-2028-and-2029-Holiday-and-Early-Closings-Calendar/default.aspx",
+      "href": "https://www.nyse.com/trade/hours-calendars",
       "books": [
         "us-equities"
       ],
@@ -371,8 +303,8 @@
         "asia-equities"
       ],
       "influence": {
-        "en": "HKEX. Hong Kong has a half-day session on 31 December and is closed on 1 January.",
-        "zh": "港交所。香港12月31日半日市，1月1日休市。"
+        "en": "HKEX. Hong Kong is closed on 1 January.",
+        "zh": "港交所。香港1月1日休市。"
       }
     },
     {
@@ -382,8 +314,8 @@
         "asia-equities"
       ],
       "influence": {
-        "en": "JPX. Tokyo is closed on 31 December and 1 January.",
-        "zh": "日本交易所。东京12月31日和1月1日休市。"
+        "en": "JPX. Tokyo is closed on 1 January.",
+        "zh": "日本交易所。东京1月1日休市。"
       }
     },
     {
@@ -408,123 +340,69 @@
         "en": "S&P Global. China RatingDog manufacturing PMI is due 4 January.",
         "zh": "标普全球。中国RatingDog制造业PMI定于1月4日公布。"
       }
-    },
-    {
-      "label": "美国劳工部申领",
-      "href": "https://www.dol.gov/ui/data.pdf",
-      "books": [
-        "rates",
-        "us-equities"
-      ],
-      "influence": {
-        "en": "US Labor Department. Weekly jobless claims.",
-        "zh": "美国劳工部。每周首次申领失业救济人数。"
-      }
-    },
-    {
-      "label": "TradingView 12月30日芝加哥PMI",
-      "href": "https://www.tradingview.com/news/macenews:e09a04f72094b:0-us-chicago-pmi-53-9-in-dec-vs-57-4-in-nov-vs-56-0-markets-expected/",
-      "books": [
-        "us-equities",
-        "rates"
-      ],
-      "influence": {
-        "en": "TradingView. The December Chicago PMI printed 53.9 against 57.4 in November and a 56.0 consensus.",
-        "zh": "TradingView。12月芝加哥PMI公布值为53.9，11月为57.4，预期为56.0。"
-      }
-    }
-  ],
-  "figures": [
-    {
-      "id": "bloomberg-chart-of-day",
-      "title": {
-        "en": "Agriculture prices swung sharply in 2026 as weather and war hit supply",
-        "zh": "极端天气和战争扰乱供应，2026年农产品价格剧烈波动"
-      },
-      "kind": "insight",
-      "imageSrc": "/inbox-charts/bloomberg-2026-12-31.png",
-      "imageSrcEn": "/inbox-charts/bloomberg-2026-12-31-en.png",
-      "analysis": {
-        "en": "The Bloomberg Agriculture Spot Index tracks ten major crops. On the opened chart the latest point sits about 380, below the 2022 peak near 530. The index rose through the shaded 2026 band and then pulled back. The morning brief said the index is on track for its biggest annual gain in five years, which keeps food-inflation risk in view for next year.",
-        "zh": "彭博农业现货指数追踪10种主要农作物。打开的图上，最新一点约在380，低于2022年靠近530的高点。指数在2026年阴影区间里先升后回。财经早茶称该指数2026年势创五年来最大年涨幅，明年食品通胀风险仍在。"
-      },
-      "source": {
-        "label": "彭博财经早茶 Dec 31",
-        "href": "https://www.bloomberg.com/asia"
-      },
-      "sources": [
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
     }
   ],
   "summary": [
     {
       "text": {
-        "en": "The Dow fell 0.98% to 49,962.51 on Wednesday, the S&P 500 fell 0.84% to 7,331.44, and the Nasdaq fell 0.83% to 24,729.82, CNBC reported.",
-        "zh": "CNBC：道指周三下跌0.98%，至49,962.51；标普500下跌0.84%，至7,331.44；纳斯达克下跌0.83%，至24,729.82。"
+        "en": "The Dow fell 0.88% to 49,520.78 on Thursday, the S&P 500 fell 0.90% to 7,265.61, and the Nasdaq fell 0.96% to 24,493.17, CNBC reported.",
+        "zh": "CNBC：道指周四下跌0.88%，至49,520.78；标普500下跌0.90%，至7,265.61；纳斯达克下跌0.96%，至24,493.17。"
       },
       "sources": [
         {
-          "label": "CNBC 12月30日美股",
-          "href": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+          "label": "CNBC 12月31日美股",
+          "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
         },
         {
-          "label": "第一财经 12月31日美股",
-          "href": "https://www.yicai.com/news/103514414.html"
+          "label": "第一财经 1月1日美股",
+          "href": "https://www.yicai.com/news/103516257.html"
         }
       ]
     },
     {
       "text": {
-        "en": "The Shanghai Composite rose 0.59% to 3,583.57 on Wednesday, the Shenzhen Component rose 0.06% to 10,324.18, and the ChiNext fell 0.19% to 2,195.34, Yicai reported.",
-        "zh": "第一财经：上证指数周三上涨0.59%，至3,583.57；深证成指上涨0.06%，至10,324.18；创业板指下跌0.19%，至2,195.34。"
+        "en": "The Shanghai Composite rose 0.76% to 3,610.97 on Thursday, the Shenzhen Component rose 1.68% to 10,497.77, and the ChiNext rose 1.45% to 2,227.2, Yicai reported.",
+        "zh": "第一财经：上证指数周四上涨0.76%，至3,610.97；深证成指上涨1.68%，至10,497.77；创业板指上涨1.45%，至2,227.2。"
       },
       "sources": [
         {
-          "label": "第一财经 12月30日A股",
-          "href": "https://www.yicai.com/news/103513690.html"
+          "label": "第一财经 12月31日A股",
+          "href": "https://www.yicai.com/news/103515504.html"
         }
       ]
     },
     {
       "text": {
-        "en": "The Nikkei 225 rose 0.50% to 61,060.46 on Wednesday. The Hang Seng rose 1.01% to 22,723.81, and the Hang Seng Tech rose 0.37% to 3,525.40. The Kospi fell 1.16% to 5,177.80.",
-        "zh": "日经225周三上涨0.50%，至61,060.46。恒生指数上涨1.01%，至22,723.81；恒生科技指数上涨0.37%，至3,525.40。韩国综合指数下跌1.16%，至5,177.80。"
+        "en": "The Hang Seng rose 0.22% to 22,773.48 in a half-day session, and the Hang Seng Tech rose 0.09% to 3,528.55, Xinhua reported. Tokyo and Seoul were closed.",
+        "zh": "新华社：港股半日市，恒生指数上涨0.22%，至22,773.48；恒生科技指数上涨0.09%，至3,528.55。东京和首尔休市。"
       },
       "sources": [
         {
-          "label": "日经指数 12月30日",
-          "href": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?date=20261230&idx=nk225"
+          "label": "新华社 12月31日港股",
+          "href": "https://www.news.cn/20261231/ed4f83337a2c4829877c51d3ca01ea03/c.html"
         },
         {
-          "label": "新华社 12月30日港股",
-          "href": "http://www.xinhuanet.com/gangao/20261230/dc4bb09b09984ea58dd819a58089648c/c.html"
-        },
-        {
-          "label": "联合通讯社 12月30日韩国",
-          "href": "https://en.yna.co.kr/view/AEN20261230005100320"
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
         }
       ]
     },
     {
       "text": {
-        "en": "Brent settled at 87.03 dollars a barrel on Wednesday, and WTI settled at 76.36 dollars, CNBC reported. The snapshot Brent row is the Yahoo BZ=F bar.",
-        "zh": "CNBC：布伦特周三结算价为每桶87.03美元，WTI结算价为76.36美元。快照布伦特一行是Yahoo的BZ=F行情。"
+        "en": "Brent settled at 90.33 dollars a barrel on Thursday, and WTI settled at 80.87 dollars, CNBC reported. The snapshot Brent row is the Yahoo BZ=F bar.",
+        "zh": "CNBC：布伦特周四结算价为每桶90.33美元，WTI结算价为80.87美元。快照布伦特一行是Yahoo的BZ=F行情。"
       },
       "sources": [
         {
-          "label": "CNBC 12月30日原油",
-          "href": "https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html"
+          "label": "CNBC 12月31日原油",
+          "href": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
         }
       ]
     },
     {
       "text": {
-        "en": "On the Treasury par curve the 2-year yield was 4.83%, the 10-year was 5.06%, and the 30-year was 5.47% on 30 December.",
-        "zh": "财政部票面曲线上，12月30日2年期收益率为4.83%，10年期为5.06%，30年期为5.47%。"
+        "en": "On the Treasury par curve the 2-year yield was 4.98%, the 10-year was 5.21%, and the 30-year was 5.59% on 31 December.",
+        "zh": "财政部票面曲线上，12月31日2年期收益率为4.98%，10年期为5.21%，30年期为5.59%。"
       },
       "sources": [
         {
@@ -535,35 +413,72 @@
     },
     {
       "text": {
-        "en": "Bitcoin traded at 50,881 dollars at 00:45 UTC on 31 December, BSCN reported. The snapshot bitcoin row is the CoinGecko quote.",
-        "zh": "BSCN：比特币在协调世界时12月31日00:45报50,881美元。快照比特币一行是CoinGecko行情。"
+        "en": "Bitcoin reached 51,648 dollars on Thursday, Cointelegraph reported, and later traded near 49,400 dollars, Wallstreetcn reported. The snapshot bitcoin row is the CoinGecko quote.",
+        "zh": "Cointelegraph：比特币周四升至51,648美元。华尔街见闻：随后报约49,400美元。快照比特币一行是CoinGecko行情。"
       },
       "sources": [
         {
-          "label": "BSCN 12月31日比特币",
-          "href": "https://bsc.news/news/bitcoin-btc-price-back-over-50000-year-end"
+          "label": "Cointelegraph 12月31日比特币",
+          "href": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
         },
         {
-          "label": "ChainCatcher 12月31日比特币",
-          "href": "https://www.chaincatcher.com/en/article/2316425"
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
         }
       ]
     }
   ],
   "signal": {
-    "en": "Hawkish Fed minutes and a third down day in US stocks set the tone, while China moved on delivery subsidies and state buyers of shares.",
-    "zh": "美联储纪要偏鹰、美股三连跌定下基调，中国同时推进外卖补贴规则和国家买家增持。"
+    "en": "Reports that Washington was weighing new Iran strikes lifted oil and Treasury yields, and US stocks closed out 2026 with a fourth straight loss.",
+    "zh": "有关美国考虑再袭伊朗的报道推高油价和美债收益率，美股以四连跌结束2026年。"
   },
   "watch": {
-    "en": "China publishes the December PMIs at 09:30 today. The US publishes weekly jobless claims at 21:30. The chip-export bill takes effect on 1 January, and US stock markets are closed that day. China publishes the Caixin manufacturing PMI on 4 January.",
-    "zh": "中国今天09:30公布12月PMI。美国21:30公布每周首次申领失业救济人数。芯片出口法案在1月1日生效，美国股市当天休市。中国在1月4日公布财新制造业PMI。"
+    "en": "US, mainland, Hong Kong, Tokyo, and Seoul markets are closed today. Mainland markets stay closed through 3 January. China publishes the RatingDog manufacturing PMI on 4 January. The US publishes the December ISM manufacturing PMI on 5 January.",
+    "zh": "美国、内地、香港、东京和首尔市场今天休市。内地股市休市至1月3日。中国在1月4日公布RatingDog制造业PMI。美国在1月5日公布12月ISM制造业PMI。"
   },
   "themeCards": [
     {
+      "id": "oil",
+      "title": {
+        "en": "Crude jumped after reports of possible new Iran strikes",
+        "zh": "有关可能再袭伊朗的报道后，原油大涨"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "Crude",
+          "zh": "原油"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "Brent settled at 90.33 dollars a barrel on Thursday, and WTI settled at 80.87 dollars. The White House was weighing a fresh round of major strikes on Iran.",
+        "zh": "布伦特周四结算价为每桶90.33美元，WTI结算价为80.87美元。白宫正在考虑对伊朗发动新一轮大规模打击。"
+      },
+      "factSources": [
+        {
+          "label": "CNBC 12月31日原油",
+          "href": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "label": "第一财经 1月1日美股",
+          "href": "https://www.yicai.com/news/103516257.html"
+        },
+        {
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
+        }
+      ],
+      "mechanism": {
+        "en": "The strike reports put a supply risk back into crude, so oil settled sharply higher and US stocks fell with it. Trump later said he had not decided whether to resume large-scale action.",
+        "zh": "打击报道把供应风险重新放进原油，油价结算明显走高，美股随之走低。特朗普随后称尚未决定是否恢复大规模行动。"
+      }
+    },
+    {
       "id": "fed-hike",
       "title": {
-        "en": "Fed minutes kept further rate increases on the table",
-        "zh": "美联储纪要仍把进一步加息放在选项里"
+        "en": "Treasury yields jumped as oil rose on the last trading day",
+        "zh": "最后一个交易日油价上涨，美债收益率上升"
       },
       "grade": "STRONG",
       "assets": [
@@ -578,39 +493,146 @@
       ],
       "status": "escalated",
       "fact": {
-        "en": "Almost all participants viewed inflation risks as tilted to the upside and judged that further rate increases would likely be appropriate. On 30 December the 2-year par yield was 4.83%, the 10-year was 5.06%, and the 30-year was 5.47%. Traders put the chance of a January increase at 85%.",
-        "zh": "几乎所有与会者认为通胀风险偏向上行，并判断进一步加息很可能是合适的。12月30日，2年期票面收益率为4.83%，10年期为5.06%，30年期为5.47%。交易员认为1月加息的可能性为85%。"
+        "en": "On 31 December the 2-year par yield was 4.98%, the 10-year was 5.21%, and the 30-year was 5.59%. US stocks fell for a fourth session.",
+        "zh": "12月31日，2年期票面收益率为4.98%，10年期为5.21%，30年期为5.59%。美股连续第四个交易日下跌。"
       },
       "factSources": [
-        {
-          "label": "美联储 12月纪要",
-          "href": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-        },
         {
           "label": "美国财政部收益率",
           "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_yield_curve"
         },
         {
-          "label": "CNBC 12月30日黄金",
-          "href": "https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html"
+          "label": "CNBC 12月31日美债",
+          "href": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
         },
         {
-          "label": "华尔街见闻 12月31日纪要",
-          "href": "https://wallstreetcn.com/articles/3789260"
+          "label": "CNBC 12月31日美股",
+          "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "华尔街见闻 12月31日高盛",
+          "href": "https://wallstreetcn.com/articles/3789329"
         }
       ],
       "mechanism": {
-        "en": "The minutes confirmed that officials still want tighter policy, so US stocks fell for a third session. CICC (18 December): higher policy rates and resilient AI investment supported the dollar in 2026, and demand for the dollar rose when global stocks fell.",
-        "zh": "纪要确认官员仍要更紧的政策，美股连续第三个交易日下跌。中金（12月18日）：更高的政策利率和有韧性的人工智能投资在2026年支撑了美元，全球股市下跌时对美元的需求上升。"
+        "en": "Higher oil revived inflation worry, so Treasury yields rose and US stocks fell again. Goldman Sachs (30 December): the Fed may raise rates once more in January and then stop, with the first cut in November.",
+        "zh": "油价上升重新唤起通胀担忧，美债收益率走高，美股再度下跌。高盛（12月30日）：美联储可能在1月再加息一次后止步，并在11月首次降息。"
+      }
+    },
+    {
+      "id": "copper-tariff",
+      "title": {
+        "en": "A 15% US tariff on refined copper starts today",
+        "zh": "美国对精炼铜征收15%关税，今天开始实施"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "Copper",
+          "zh": "铜"
+        },
+        {
+          "en": "Copper miners",
+          "zh": "铜矿股"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "The 15% tariff on refined copper imports starts on 1 January and rises to 30% on 1 January 2028. Copper futures jumped 10%, and Freeport-McMoRan rose 12.5%.",
+        "zh": "精炼铜进口15%关税自1月1日起实施，2028年1月1日起升至30%。铜期货上涨10%，自由港麦克莫兰上涨12.5%。"
+      },
+      "factSources": [
+        {
+          "label": "CNBC 12月31日美股",
+          "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "第一财经 1月1日美股",
+          "href": "https://www.yicai.com/news/103516257.html"
+        },
+        {
+          "label": "CoinDesk 12月31日比特币",
+          "href": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
+        }
+      ],
+      "mechanism": {
+        "en": "The tariff raises the cost of imported refined copper from today, so copper futures and US copper miners rose on the last session of 2026.",
+        "zh": "关税从今天起抬高进口精炼铜的成本，铜期货和美国铜矿股在2026年最后一个交易日上涨。"
+      }
+    },
+    {
+      "id": "gold",
+      "title": {
+        "en": "Gold rose on the last session after a weak year",
+        "zh": "黄金在疲弱的一年后于最后一个交易日上涨"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Gold",
+          "zh": "黄金"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "February gold futures settled at 3,591.10 dollars an ounce on Thursday, up 1.63%. The metal still finished 2026 with a loss of about 16%. The snapshot gold row is the Yahoo GC=F bar.",
+        "zh": "2月黄金期货周四结算价为每盎司3,591.10美元，上涨1.63%。黄金2026年仍收跌约16%。快照黄金一行是Yahoo的GC=F行情。"
+      },
+      "factSources": [
+        {
+          "label": "第一财经 1月1日美股",
+          "href": "https://www.yicai.com/news/103516257.html"
+        }
+      ],
+      "mechanism": {
+        "en": "Gold rose after the Iran reports, a one-day rebound after a year in which the metal lost about 16%.",
+        "zh": "伊朗相关报道后黄金上涨。这是金价全年下跌约16%之后的单日反弹。"
+      }
+    },
+    {
+      "id": "bitcoin",
+      "title": {
+        "en": "Bitcoin gave back a rally above 51,000 dollars",
+        "zh": "比特币回吐升破51,000美元的涨幅"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Bitcoin",
+          "zh": "比特币"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "Bitcoin reached 51,648 dollars on Thursday, then traded near 49,400 dollars. Sell orders above 50,000 dollars had been capping the price.",
+        "zh": "比特币周四升至51,648美元，随后报约49,400美元。50,000美元上方的卖单此前一直压着价格。"
+      },
+      "factSources": [
+        {
+          "label": "Cointelegraph 12月31日比特币",
+          "href": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
+        },
+        {
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
+        },
+        {
+          "label": "Glassnode 12月29日",
+          "href": "https://research.glassnode.com/the-week-onchain-week-52-2026/"
+        }
+      ],
+      "mechanism": {
+        "en": "The rally to 51,648 dollars did not hold once Treasury yields jumped. Glassnode (29 December): sell orders above 50,000 dollars were still capping the price.",
+        "zh": "美债收益率上升后，升至51,648美元的涨势没有守住。Glassnode（12月29日）：50,000美元上方的卖单仍压着价格。"
       }
     },
     {
       "id": "chip-controls",
       "title": {
-        "en": "US chip shares fell as the export bill nears 1 January",
-        "zh": "出口法案临近1月1日，美国芯片股下跌"
+        "en": "Chip shares fell as the export bill takes effect today",
+        "zh": "出口法案今天生效，芯片股下跌"
       },
-      "grade": "STRONG",
+      "grade": "MODERATE",
       "assets": [
         {
           "en": "Chip shares",
@@ -623,550 +645,112 @@
       ],
       "status": "escalated",
       "fact": {
-        "en": "The Philadelphia semiconductor index fell 1.49% on Wednesday, and Micron fell 1.98%. The chip-export bill is set to become law on 1 January.",
-        "zh": "费城半导体指数周三下跌1.49%，美光科技下跌1.98%。芯片出口法案定于1月1日成为法律。"
+        "en": "The Philadelphia semiconductor index fell 1.60% on Thursday, and Micron fell 2.61%. The chip-export bill is set to become law on 1 January.",
+        "zh": "费城半导体指数周四下跌1.60%，美光科技下跌2.61%。芯片出口法案定于1月1日成为法律。"
       },
       "factSources": [
         {
-          "label": "第一财经 12月31日美股",
-          "href": "https://www.yicai.com/news/103514414.html"
-        },
-        {
-          "label": "华尔街见闻 12月31日美股",
-          "href": "https://wallstreetcn.com/articles/3789207"
+          "label": "第一财经 1月1日美股",
+          "href": "https://www.yicai.com/news/103516257.html"
         },
         {
           "label": "财新 12月28日芯片",
           "href": "https://international.caixin.com/2026-12-28/102519445.html"
-        },
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
         }
       ],
       "mechanism": {
-        "en": "The export bill is one day from taking effect, and US chip shares fell again. Chinese researchers said Beijing may start with a milder reply and keep stronger options.",
-        "zh": "出口法案还有一天生效，美国芯片股再度下跌。中国研究人员称，北京可能先采取力度较小的反制，同时保留更强选项。"
+        "en": "The export bill takes effect today, and US chip shares fell again on the last session of 2026.",
+        "zh": "出口法案今天生效，美国芯片股在2026年最后一个交易日再度下跌。"
       }
     },
     {
-      "id": "oil",
+      "id": "china-pmi",
       "title": {
-        "en": "Crude fell after US inventories rose more than expected",
-        "zh": "美国原油库存增幅超过预期，油价下跌"
+        "en": "China's factory PMI stayed below 50 as services returned to the line",
+        "zh": "中国工厂PMI仍低于50，服务业回到荣枯线"
       },
       "grade": "STRONG",
       "assets": [
         {
-          "en": "Crude",
-          "zh": "原油"
-        }
-      ],
-      "status": "escalated",
-      "fact": {
-        "en": "Brent settled at 87.03 dollars a barrel on Wednesday, down 2.62%, and WTI settled at 76.36 dollars, down 3.26%. EIA crude stocks rose by 5 million barrels to 428.3 million barrels, against a forecast draw of 2.1 million barrels.",
-        "zh": "布伦特周三结算价为每桶87.03美元，下跌2.62%；WTI结算价为76.36美元，下跌3.26%。EIA原油库存增加500万桶，至4.283亿桶，预期为减少210万桶。"
-      },
-      "factSources": [
-        {
-          "label": "CNBC 12月30日原油",
-          "href": "https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html"
-        },
-        {
-          "label": "第一财经 12月31日美股",
-          "href": "https://www.yicai.com/news/103514414.html"
-        },
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ],
-      "mechanism": {
-        "en": "The inventory build outweighed Middle East supply worry, so crude settled sharply lower. Holiday trading left less room for the Cuba and Houthi headlines to hold a higher close.",
-        "zh": "库存增加盖过中东供应担忧，原油结算价明显走低。假期交投清淡，古巴和胡塞武装的消息没有把收盘价留在更高位置。"
-      }
-    },
-    {
-      "id": "gold",
-      "title": {
-        "en": "Gold fell as the dollar firmed after the hawkish minutes",
-        "zh": "纪要偏鹰、美元走强，黄金下跌"
-      },
-      "grade": "MODERATE",
-      "assets": [
-        {
-          "en": "Gold",
-          "zh": "黄金"
-        }
-      ],
-      "status": "continuing",
-      "fact": {
-        "en": "February gold futures settled at 3,533.60 dollars an ounce on Wednesday, down 0.9%. Spot gold fell to 3,528.97 dollars. The snapshot gold row is the Yahoo GC=F bar.",
-        "zh": "2月黄金期货周三结算价为每盎司3,533.60美元，下跌0.9%。现货黄金跌至3,528.97美元。快照黄金一行是Yahoo的GC=F行情。"
-      },
-      "factSources": [
-        {
-          "label": "CNBC 12月30日黄金",
-          "href": "https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html"
-        },
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ],
-      "mechanism": {
-        "en": "Gold fell with the firmer dollar after the minutes, so the metal did not act as a haven. CICC (16 December): the rate headwind on gold was still hard to fade after the December hike, and a repair still waits on a turn in rates.",
-        "zh": "纪要公布后美元走强，黄金下跌，没有充当避险资产。中金（12月16日）：12月加息后黄金面对的利率逆风仍难言消退，金价修复仍要等利率转向。"
-      }
-    },
-    {
-      "id": "bitcoin",
-      "title": {
-        "en": "Bitcoin climbed back above 50,000 dollars",
-        "zh": "比特币重新站上50,000美元"
-      },
-      "grade": "MODERATE",
-      "assets": [
-        {
-          "en": "Bitcoin",
-          "zh": "比特币"
-        }
-      ],
-      "status": "escalated",
-      "fact": {
-        "en": "Bitcoin traded back above 50,000 dollars at 50,881 dollars at 00:45 UTC on 31 December, up 5.7% in a day. Gate later showed 51,076.5 dollars.",
-        "zh": "比特币重新站上50,000美元，协调世界时12月31日00:45报50,881美元，一日上涨5.7%。Gate随后报51,076.5美元。"
-      },
-      "factSources": [
-        {
-          "label": "BSCN 12月31日比特币",
-          "href": "https://bsc.news/news/bitcoin-btc-price-back-over-50000-year-end"
-        },
-        {
-          "label": "ChainCatcher 12月31日比特币",
-          "href": "https://www.chaincatcher.com/en/article/2316425"
-        },
-        {
-          "label": "律动 12月31日快讯",
-          "href": "https://www.theblockbeats.info/newsflash"
-        }
-      ],
-      "mechanism": {
-        "en": "Bitcoin recovered the 50,000 line after three sessions below it. The rebound was a crypto move on a day when the dollar was firm.",
-        "zh": "比特币在连续三个交易日低于50,000美元后重新站上该线。这次反弹发生在美元偏强的一天，仍是加密市场自己的走势。"
-      }
-    },
-    {
-      "id": "cuba-strike",
-      "title": {
-        "en": "Cuba said the warehouses hit in the US strike belonged to the military",
-        "zh": "古巴称遭美国打击的仓库属于军方"
-      },
-      "grade": "MODERATE",
-      "assets": [
-        {
-          "en": "Dollar",
-          "zh": "美元"
-        },
-        {
-          "en": "Crude",
-          "zh": "原油"
-        }
-      ],
-      "status": "continuing",
-      "fact": {
-        "en": "Cuba's UN ambassador said the warehouses hit in the US strike belonged to the Cuban military. Havana wants constructive ties with Washington and said the two sides are not in talks.",
-        "zh": "古巴驻联合国大使表示，遭美国打击的仓库属于古巴军方。古方希望与美国建立建设性关系，并称目前双方没有进行谈判。"
-      },
-      "factSources": [
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ],
-      "mechanism": {
-        "en": "The strike stayed an open dispute with no talks, so the dollar stayed firm. Oil still settled lower because the US inventory build was the larger supply print.",
-        "zh": "打击仍是没有谈判的公开争端，美元保持坚挺。油价结算仍下跌，因为美国库存增加是更大的供应数据。"
-      }
-    },
-    {
-      "id": "spacex-anthropic",
-      "title": {
-        "en": "Musk said the Anthropic access dispute was resolved",
-        "zh": "马斯克称与Anthropic的访问争端已经解决"
-      },
-      "grade": "MODERATE",
-      "assets": [
-        {
-          "en": "US tech shares",
-          "zh": "美国科技股"
-        }
-      ],
-      "status": "new",
-      "fact": {
-        "en": "Musk rebutted a report that SpaceX lost Anthropic access, said the dispute was resolved, and said Tesla signed a long-term Anthropic deal last week. SpaceX fell 2.27% on Wednesday.",
-        "zh": "马斯克反驳SpaceX被切断Anthropic访问权限的报道，称争端已解决，并称特斯拉上周与Anthropic签署了长期协议。SpaceX周三下跌2.27%。"
-      },
-      "factSources": [
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        },
-        {
-          "label": "华尔街见闻 12月31日SpaceX",
-          "href": "https://wallstreetcn.com/articles/3789254"
-        },
-        {
-          "label": "第一财经 12月31日美股",
-          "href": "https://www.yicai.com/news/103514414.html"
-        },
-        {
-          "label": "律动 12月31日快讯",
-          "href": "https://www.theblockbeats.info/newsflash"
-        }
-      ],
-      "mechanism": {
-        "en": "The report put AI model access on the equity tape, so SpaceX fell even after Musk said the dispute was closed. Investors still marked down a name tied to the training fight.",
-        "zh": "报道把人工智能模型访问权打到股票上，即便马斯克称争端已结束，SpaceX仍下跌。投资者仍在下调与这场训练争执相关的公司。"
-      }
-    },
-    {
-      "id": "agriculture",
-      "title": {
-        "en": "Crop prices swung in 2026 after weather and war hit supply",
-        "zh": "天气和战争冲击供应后，2026年农作物价格剧烈波动"
-      },
-      "grade": "MODERATE",
-      "assets": [
-        {
-          "en": "Agriculture",
-          "zh": "农产品"
-        }
-      ],
-      "status": "new",
-      "fact": {
-        "en": "The Bloomberg Agriculture Spot Index, which tracks ten major crops, is on track for its biggest annual gain in five years in 2026 after war and extreme weather disrupted supply.",
-        "zh": "追踪10种主要农作物的彭博农业现货指数，在战争和极端天气扰乱供应后，2026年势创五年来最大年涨幅。"
-      },
-      "factSources": [
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ],
-      "mechanism": {
-        "en": "A large annual rise in crop prices keeps food-inflation risk in view for next year. Food costs can keep household inflation sticky even when oil prices fall.",
-        "zh": "农作物价格全年大幅上涨，明年食品通胀风险仍在。即便油价下跌，食品成本仍可能让居民通胀保持黏性。"
-      }
-    },
-    {
-      "id": "china-delivery",
-      "title": {
-        "en": "China set new limits on food-delivery subsidies",
-        "zh": "中国对外卖补贴设下新限制"
-      },
-      "grade": "MODERATE",
-      "assets": [
-        {
-          "en": "China internet shares",
-          "zh": "中国互联网股"
-        },
-        {
           "en": "China stocks",
           "zh": "中国股票"
         }
       ],
       "status": "new",
       "fact": {
-        "en": "SAMR issued ten rules on food-delivery subsidies, including a ban on long, large subsidies and a bar on making merchants or riders bear the cost. Beijing and Shanghai fined Meituan delivery and Taobao Flash 2 million yuan each.",
-        "zh": "市场监管总局发布外卖平台补贴行为规范十条，禁止长期大额补贴，不得让商家或骑手承担补贴成本。京沪监管部门对美团外卖、淘宝闪购分别处以200万元罚款。"
+        "en": "The December manufacturing PMI rose to 49.5 from 49.4, with production at 51.2 and new orders at 49.3. The non-manufacturing PMI rose to 50.0.",
+        "zh": "12月制造业PMI从49.4升至49.5，生产指数为51.2，新订单指数为49.3。非制造业PMI升至50.0。"
       },
       "factSources": [
         {
-          "label": "华尔街见闻 12月30日外卖",
-          "href": "https://wallstreetcn.com/articles/3789237"
+          "label": "国家统计局 12月31日PMI",
+          "href": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966219.html"
         },
         {
-          "label": "华尔街见闻 12月30日罚款",
-          "href": "https://wallstreetcn.com/articles/3789223"
+          "label": "中国政府网 12月31日PMI",
+          "href": "https://english.www.gov.cn/archive/statistics/202612/31/content_WS6b360818c6d00ca5f9a0f2cd.html"
         },
         {
-          "label": "财新 12月31日早知道",
-          "href": "https://finance.caixin.com/2026-12-31/102520766.html"
-        },
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
         }
       ],
       "mechanism": {
-        "en": "The rules cap a subsidy war that had been used to buy orders. Delivery platforms now have less room to cut prices by shifting the cost onto merchants and riders.",
-        "zh": "这些规则限制了靠补贴抢订单的做法。外卖平台再靠把成本转给商家和骑手来压价的空间变小。"
-      }
-    },
-    {
-      "id": "china-stabilization",
-      "title": {
-        "en": "State buyers said they would keep adding Chinese shares",
-        "zh": "国家买家称将继续增持中国股票"
-      },
-      "grade": "MODERATE",
-      "assets": [
-        {
-          "en": "China stocks",
-          "zh": "中国股票"
-        },
-        {
-          "en": "China banks",
-          "zh": "中国银行股"
-        }
-      ],
-      "status": "new",
-      "fact": {
-        "en": "China Chengtong has used buyback loans to add more than 60 billion yuan of listed shares, and China Guoxin has added nearly 70 billion yuan since April 2025. The finance ministry subscribed 200 billion yuan of ICBC and ABC A shares.",
-        "zh": "中国诚通已用回购增持贷款增持上市公司股票超600亿元，中国国新自2025年4月以来累计增持近700亿元。财政部认购工商银行和农业银行A股合计2000亿元。"
-      },
-      "factSources": [
-        {
-          "label": "华尔街见闻 12月30日国新",
-          "href": "https://wallstreetcn.com/articles/3789227"
-        },
-        {
-          "label": "财新 12月31日早知道",
-          "href": "https://finance.caixin.com/2026-12-31/102520766.html"
-        },
-        {
-          "label": "证券时报 12月30日银行",
-          "href": "https://www.stcn.com/article/detail/4402767.html"
-        },
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ],
-      "mechanism": {
-        "en": "The two state buyers restated a bid for Chinese shares, and the finance ministry finished a large bank recapitalisation. That gives mainland stocks a domestic buyer while US stocks fell.",
-        "zh": "两家国家买家重申买入中国股票，财政部完成大规模银行注资。美股下跌时，内地股市仍有国内买家。"
-      }
-    },
-    {
-      "id": "china-cyber",
-      "title": {
-        "en": "China wrote AI and drone attacks into counter-espionage rules",
-        "zh": "中国把人工智能和无人机攻击写入反间谍条例"
-      },
-      "grade": "MODERATE",
-      "assets": [
-        {
-          "en": "China banks",
-          "zh": "中国银行股"
-        },
-        {
-          "en": "China stocks",
-          "zh": "中国股票"
-        }
-      ],
-      "status": "escalated",
-      "fact": {
-        "en": "The State Council published counter-espionage implementing rules that cover the use of AI and drones to harm national security, effective 1 February 2027. The HKMA said it had received more than ten cyber incident reports since mid-December endpoint scans.",
-        "zh": "国务院公布反间谍法实施条例，将利用人工智能、无人机等危害国家安全纳入规制，自2027年2月1日起施行。金管局称，自12月中旬要求银行扫描端点以来收到十多宗网络安全事故通报。"
-      },
-      "factSources": [
-        {
-          "label": "中国政府网 12月30日条例",
-          "href": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090051.htm"
-        },
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ],
-      "mechanism": {
-        "en": "The new rules turn AI and drone attacks into a named legal category, and Hong Kong banks are already filing incident reports. Firms that run those tools now face a clearer compliance duty.",
-        "zh": "新条例把人工智能和无人机攻击写成明确的法律类别，香港银行已经在报送事故。使用这些工具的机构现在面对更清楚的合规责任。"
+        "en": "Factory output improved, but new orders stayed in contraction, so the manufacturing reading remained below 50. CICC (31 December): the small rise was led by production, and weak demand left firms drawing down existing orders.",
+        "zh": "工厂产出改善，但新订单仍在收缩，制造业读数仍低于50。中金（12月31日）：这次小幅回升主要由生产带动，需求偏弱让企业更多消耗存量订单。"
       }
     }
   ],
-  "marketOverview": {
-    "items": [
-      {
-        "label": {
-          "en": "US stocks",
-          "zh": "美国股市"
-        },
-        "text": {
-          "en": "Major indexes fell for a third day, dragged by declines in Nvidia, Meta, and other technology giants. The Fed minutes supported expectations for a rate increase.",
-          "zh": "主要股指连续第三天走低，受英伟达、Meta等科技巨头股价下跌拖累。美联储会议纪要支持加息预期。"
-        }
-      },
-      {
-        "label": {
-          "en": "China ADRs",
-          "zh": "中概股"
-        },
-        "text": {
-          "en": "The Golden Dragon China index closed at its lowest level in more than a month, with Maase and Full Truck Alliance the largest drags.",
-          "zh": "金龙中国指数收于逾一个月最低，Maase和满帮集团对指数拖累最大。"
-        }
-      },
-      {
-        "label": {
-          "en": "US Treasuries",
-          "zh": "美国债市"
-        },
-        "text": {
-          "en": "Short-dated Treasuries rose slightly. Expectations of buying from an early month-end index rebalance supported the bond market.",
-          "zh": "短债小幅上涨，有关提前进行的月末指数再平衡将带来买盘的预期为债市提供了支撑。"
-        }
-      },
-      {
-        "label": {
-          "en": "FX",
-          "zh": "外汇市场"
-        },
-        "text": {
-          "en": "The Bloomberg dollar index touched its highest level in more than a year and a half. The yen outperformed every other G10 currency against the dollar.",
-          "zh": "彭博美元指数触及逾一年半最高水平，日元兑美元的表现优于其他所有G10货币。"
-        }
-      },
-      {
-        "label": {
-          "en": "European stocks and bonds",
-          "zh": "欧洲股债"
-        },
-        "text": {
-          "en": "European bonds were little changed on the last full trading day of 2026, and a drop in oil and gas prices helped short-dated bonds outperform. European stocks rose for a ninth day.",
-          "zh": "欧洲债券在2026年最后一个完整交易日基本持平，油气价格下跌推动短债跑赢。欧洲股市九连涨。"
-        }
-      },
-      {
-        "label": {
-          "en": "Energy",
-          "zh": "能源"
-        },
-        "text": {
-          "en": "Oil prices extended their decline. A large rise in US crude inventories outweighed Middle East supply worry.",
-          "zh": "油价延续跌势，美国原油库存大增盖过中东供应担忧。"
-        }
-      },
-      {
-        "label": {
-          "en": "Metals",
-          "zh": "金属"
-        },
-        "text": {
-          "en": "Aluminium fell for a sixth day to an 18-month low. Gold slipped as the Fed minutes showed almost all officials saw a need for further rate increases.",
-          "zh": "铝价六连跌，触及18个月低点。金价小幅走低，因美联储会议纪要显示几乎所有官员都认为有必要进一步加息。"
-        }
-      }
-    ],
-    "source": {
-      "label": "彭博 Markets Daily China / 财经早茶",
-      "href": "https://www.bloomberg.com/asia"
-    }
-  },
   "globalRegime": {
-    "en": "US stocks fell for a third session after hawkish Fed minutes. Oil and gold settled lower, and the dollar stayed firm.",
-    "zh": "美联储纪要偏鹰后，美股连续第三个交易日下跌。油价和黄金结算价走低，美元保持坚挺。"
+    "en": "US stocks fell for a fourth session as oil and Treasury yields jumped on Iran strike reports. Cash markets in the US, mainland China, Hong Kong, Tokyo, and Seoul are closed today.",
+    "zh": "有关伊朗打击的报道推高油价和美债收益率，美股连续第四个交易日下跌。美国、中国内地、香港、东京和首尔现货市场今天休市。"
   },
   "globalChanged": [
     {
       "text": {
-        "en": "ICE will launch macro futures tied to US CPI and payrolls, with trading set to start on 18 January, the morning brief said.",
-        "zh": "财经早茶：洲际交易所将推出与美国CPI和非农就业挂钩的宏观经济期货，定于1月18日开始交易。"
+        "en": "Initial jobless claims rose to 188,000 in the week ended 26 December from a revised 182,000, CNBC TV18 reported.",
+        "zh": "CNBC TV18：截至12月26日当周，首次申领失业救济人数升至18.8万，前值修正为18.2万。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
+          "label": "CNBC TV18 12月31日申领",
+          "href": "https://www.cnbctv18.com/world/us-initial-jobless-claims-rise-by-6000-to-188000-in-week-ended-december-26-20063699.htm"
         }
       ]
     },
     {
       "text": {
-        "en": "The French prime minister said cyberattacks were unprecedented in scale and intensity, and that some digital services may be temporarily unavailable, the morning brief said.",
-        "zh": "财经早茶：法国总理表示，该国面临规模和强度前所未有的网络攻击，部分数字服务可能暂时无法使用。"
+        "en": "Trump signed a notice raising the tariff on Canadian passenger cars from 25% to 35%, BlockBeats reported.",
+        "zh": "律动：特朗普签署公告，将加拿大产乘用车进口关税从25%上调至35%。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Italian officials said cyberattacks over the past three months were more than ten times the year-earlier count, Wallstreetcn reported.",
-        "zh": "华尔街见闻：意大利官员称，过去三个月该国遭遇的网络攻击数量为去年同期的十倍以上。"
-      },
-      "sources": [
-        {
-          "label": "华尔街见闻 12月31日意大利",
-          "href": "https://wallstreetcn.com/articles/3789261"
-        },
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "The Kremlin said Russia and Ukraine may hold a new round of talks in Abu Dhabi in January, the morning brief said.",
-        "zh": "财经早茶：克里姆林宫称，俄罗斯和乌克兰或于1月在阿布扎比举行新一轮和谈。"
-      },
-      "sources": [
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "SK Hynix plans to spend about 7 billion dollars on ASML lithography tools to compete with Samsung, the morning brief said.",
-        "zh": "财经早茶：SK海力士拟斥资约70亿美元向阿斯麦采购光刻设备，以与三星电子竞争。"
-      },
-      "sources": [
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "The Chicago PMI softened to 53.9 in December from 57.4 in November, against a consensus of 56.0, TradingView reported.",
-        "zh": "TradingView：芝加哥PMI从11月的57.4回落到12月的53.9，预期为56.0。"
-      },
-      "sources": [
-        {
-          "label": "TradingView 12月30日芝加哥PMI",
-          "href": "https://www.tradingview.com/news/macenews:e09a04f72094b:0-us-chicago-pmi-53-9-in-dec-vs-57-4-in-nov-vs-56-0-markets-expected/"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "BlockBeats reported that US agencies urged a faster move to post-quantum cryptography after new findings on older algorithms.",
-        "zh": "律动：美国政府部门在旧算法出现新发现后，敦促加快转向后量子密码。"
-      },
-      "sources": [
-        {
-          "label": "律动 12月31日快讯",
+          "label": "律动 1月1日快讯",
           "href": "https://www.theblockbeats.info/newsflash"
         }
       ]
     },
     {
       "text": {
-        "en": "The Kering chief executive apologised for calling Gucci high spenders crazy, and the Financial Times said George Soros restructured the family office, the morning brief said.",
-        "zh": "财经早茶：开云集团首席执行官为称古驰豪客是疯子道歉；英国《金融时报》称乔治·索罗斯重组了家族办公室。"
+        "en": "Virginia declared a 45-day emergency after cyberattacks on state systems, BlockBeats reported.",
+        "zh": "律动：弗吉尼亚州在州政府系统遭网络攻击后宣布为期45天的紧急状态。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
+          "label": "律动 1月1日快讯",
+          "href": "https://www.theblockbeats.info/newsflash"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Tanker explosions near the Strait of Hormuz added to the oil jump, Wallstreetcn reported.",
+        "zh": "华尔街见闻：霍尔木兹海峡附近的油轮爆炸，加重了油价涨势。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
         }
       ]
     }
@@ -1174,95 +758,71 @@
   "globalImplies": [
     {
       "text": {
-        "en": "ICE macro futures, if they start on 18 January, would give traders a listed hedge on CPI and payrolls.",
-        "zh": "洲际交易所的宏观期货若在1月18日开始交易，交易员将多一个针对CPI和非农的上市对冲工具。"
+        "en": "A confirmed decision on new Iran strikes could put another supply shock into crude after Thursday's jump.",
+        "zh": "若再袭伊朗的决定得到确认，周四油价大涨之后，原油可能再计入一次供应冲击。"
       }
     },
     {
       "text": {
-        "en": "A January talks round in Abu Dhabi would put the Russia-Ukraine war back on a diplomatic calendar.",
-        "zh": "若1月在阿布扎比举行和谈，俄乌战争会重新回到外交日程上。"
+        "en": "The Canada auto tariff, once the Commerce Department sets the start date, would raise the cost of those imported cars.",
+        "zh": "加拿大汽车关税一旦由商务部确定生效日，这些进口汽车的成本会上升。"
       }
     }
   ],
   "globalTensions": {
-    "en": "US stocks fell after the hawkish minutes, while mainland and Hong Kong shares had closed higher on Wednesday. Oil fell on the inventory build even as the Cuba dispute stayed open.",
-    "zh": "纪要偏鹰后美股下跌，内地和香港股市周三收高。古巴争端仍未了结，油价却因库存增加而下跌。"
+    "en": "Oil and gold rose after the Iran reports, while US stocks fell and bitcoin gave back its gain above 51,000 dollars. Mainland and Hong Kong shares had closed higher on Thursday.",
+    "zh": "伊朗相关报道后油价和黄金上涨，美股下跌，比特币回吐升破51,000美元的涨幅。内地和香港股市周四收高。"
   },
   "chinaStance": {
-    "en": "Beijing issued delivery-subsidy rules, state buyers restated share purchases, and the finance ministry finished a large bank recapitalisation. Official December PMIs are due this morning.",
-    "zh": "北京出台外卖补贴规则，国家买家重申增持，财政部完成大规模银行注资。官方12月PMI定于今天早上公布。"
+    "en": "Beijing published a December PMI still below 50, held a State Council meeting on employment, and passed a Financial Law that takes effect on 1 April. Mainland markets are closed through 3 January.",
+    "zh": "北京公布的12月PMI仍低于50，召开国常会部署就业，并通过自4月1日起施行的金融法。内地股市休市至1月3日。"
   },
   "chinaChanged": [
     {
       "text": {
-        "en": "Economists expect the December manufacturing PMI to rebound slightly and stay below 50, with the non-manufacturing PMI flat, the morning brief said.",
-        "zh": "财经早茶：经济学家预计12月制造业PMI小幅回升，但仍低于荣枯线，非制造业PMI环比持平。"
+        "en": "The State Council said China would put full employment in a more important place and steadily bring new forms of work into social insurance.",
+        "zh": "国务院常务会议提出，把促进高质量充分就业放在更加重要的位置，并积极稳妥推进新就业群体参加社会保险。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
+          "label": "中国政府网 12月31日国常会",
+          "href": "https://www.gov.cn/yaowen/liebiao/202612/content_7090271.htm"
         }
       ]
     },
     {
       "text": {
-        "en": "MIIT and SAMR sent experts to BYD, Seres, and SAIC to review payment terms and push timely payment of supplier bills, the morning brief said.",
-        "zh": "财经早茶：工信部会同市场监管总局组织专家赴比亚迪、赛力斯、上汽集团等企业调研账期，推动及时支付供应商账款。"
+        "en": "The Financial Law was adopted on 31 December and takes effect on 1 April 2027.",
+        "zh": "金融法于12月31日通过，自2027年4月1日起施行。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
+          "label": "中国政府网 12月31日金融法",
+          "href": "https://www.gov.cn/yaowen/liebiao/202612/content_7090259.htm"
         }
       ]
     },
     {
       "text": {
-        "en": "The HKMA ran another 7-day offshore yuan liquidity tender on Wednesday, and the actual allotment was under 20% of the cap, the morning brief said.",
-        "zh": "财经早茶：香港金管局周三再度开展7天期离岸人民币流动性招标，实际投放规模不到总额度上限的两成。"
+        "en": "Country Garden said it would stop paying principal, redemption amounts, and interest on some offshore debt from 30 December.",
+        "zh": "碧桂园称，自12月30日起不再支付部分境外债务的本金、赎回款项及利息。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
+          "label": "华尔街见闻 12月31日碧桂园",
+          "href": "https://wallstreetcn.com/articles/3789335"
         }
       ]
     },
     {
       "text": {
-        "en": "Fitch said outlooks on the China state-owned developers it rates were all stable, with limited buffers at Yuexiu and Jinmao, the morning brief said.",
-        "zh": "财经早茶：惠誉称其评级覆盖的中国国有房企评级展望均为稳定，越秀地产、中国金茂的评级缓冲空间较为有限。"
+        "en": "Foreign ministry spokesman Mao Ning said China opposed a US bill that would bar Chinese cars from the US market, Wallstreetcn reported.",
+        "zh": "华尔街见闻：外交部发言人毛宁表示，中方反对一项禁止中国汽车进入美国市场的法案。"
       },
       "sources": [
         {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "Yuzhou Group suspended offshore debt payments, said it had a preliminary restructuring plan, and said talks with creditors were still under way, the morning brief said.",
-        "zh": "财经早茶：禹洲集团暂停偿付境外债务，称已制定初步重组方案，与债权人的磋商仍在进行。"
-      },
-      "sources": [
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      ]
-    },
-    {
-      "text": {
-        "en": "The US Justice Department is investigating former WilmerHale lawyer Tingting Liu, and the Chinese embassy said it was unaware of the allegation, the morning brief said.",
-        "zh": "财经早茶：美国司法部正在调查WilmerHale前律师Tingting Liu，中国驻美使馆称不了解相关指控。"
-      },
-      "sources": [
-        {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
         }
       ]
     }
@@ -1270,137 +830,31 @@
   "chinaImplies": [
     {
       "text": {
-        "en": "Payment-term inspections at BYD, Seres, and SAIC would push those carmakers to pay suppliers on time.",
-        "zh": "对比亚迪、赛力斯和上汽的账期调研，会推动这些车企按时支付供应商账款。"
+        "en": "Bringing new-form jobs into social insurance would raise contribution coverage for platform workers.",
+        "zh": "把新就业群体纳入社会保险，会提高平台劳动者的参保覆盖。"
       }
     },
     {
       "text": {
-        "en": "An HKMA cyber-resilience test framework in the coming months would make banks show they can keep services running after an attack.",
-        "zh": "金管局未来数月推出的网络防卫韧性测试框架，会要求银行证明遇袭后仍能维持服务。"
+        "en": "Country Garden's pause on offshore payments keeps developer funding stress in view while mainland markets are shut.",
+        "zh": "碧桂园暂停偿付境外债务，内地休市期间房企融资压力仍在。"
       }
     }
   ],
   "chinaDivergences": {
-    "en": "Mainland and Hong Kong shares rose on Wednesday, while China ADRs in New York closed at a more than one-month low.",
-    "zh": "周三内地和香港股市上涨，纽约中概股收于逾一个月最低。"
+    "en": "Mainland and Hong Kong shares rose on Thursday, while US stocks fell for a fourth session. The December factory PMI stayed below 50 even as A-shares closed higher.",
+    "zh": "周四内地和香港股市上涨，美股连续第四个交易日下跌。A股收高，12月工厂PMI仍低于50。"
   },
   "signals": [],
   "eventCalendar": {
-    "windowStart": "2026-12-31",
+    "windowStart": "2027-01-01",
     "windowEnd": "2027-01-08",
     "watchItems": [],
     "note": {
-      "en": "Dates run from this briefing, 31 December, through Friday 8 January. Rows marked China are mainland China only. December and January are on US eastern standard time, so 10:00 ET is 23:00 Beijing the same day, and 08:30 ET is 21:30 Beijing the same day. Times taken from the morning brief are already in Beijing time.",
-      "zh": "日期从本期简报的12月31日到周五1月8日。标为中国的，只包括中国内地。12月和1月美国使用东部标准时间，美东10:00对应北京时间当日23:00，美东08:30对应北京时间当日21:30。下面来自早茶的时间已经是北京时间。"
+      "en": "Dates run from this briefing, 1 January, through Friday 8 January. Rows marked China are mainland China only. January is on US eastern standard time, so 10:00 ET is 23:00 Beijing the same day.",
+      "zh": "日期从本期简报的1月1日到周五1月8日。标为中国的，只包括中国内地。1月美国使用东部标准时间，美东10:00对应北京时间当日23:00。"
     },
     "events": [
-      {
-        "id": "china-pmi-2026-12-31",
-        "date": "2026-12-31",
-        "timeBeijing": "09:30",
-        "region": "China",
-        "category": "data",
-        "event": {
-          "en": "China publishes the December official manufacturing and services PMIs.",
-          "zh": "中国公布12月官方制造业和服务业PMI。"
-        },
-        "source": {
-          "label": "彭博财经早茶 Dec 31",
-          "href": "https://www.bloomberg.com/asia"
-        }
-      },
-      {
-        "id": "hk-half-day-2026-12-31",
-        "date": "2026-12-31",
-        "timeBeijing": "12:00",
-        "region": "Hong Kong",
-        "category": "holiday",
-        "event": {
-          "en": "Hong Kong stocks close after a morning-only session.",
-          "zh": "港股半日市，午后休市。"
-        },
-        "source": {
-          "label": "港交所 2026假期",
-          "href": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf"
-        }
-      },
-      {
-        "id": "japan-holiday-2026-12-31",
-        "date": "2026-12-31",
-        "timing": "all-day",
-        "region": "Japan",
-        "category": "holiday",
-        "event": {
-          "en": "Tokyo markets are closed for the New Year holiday.",
-          "zh": "东京市场因新年假期休市。"
-        },
-        "source": {
-          "label": "日本交易所休市",
-          "href": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
-        }
-      },
-      {
-        "id": "korea-holiday-2026-12-31",
-        "date": "2026-12-31",
-        "timing": "all-day",
-        "region": "Korea",
-        "category": "holiday",
-        "event": {
-          "en": "Seoul markets are closed for the New Year holiday.",
-          "zh": "首尔市场因新年假期休市。"
-        },
-        "source": {
-          "label": "联合通讯社 12月30日韩国",
-          "href": "https://en.yna.co.kr/view/AEN20261230005100320"
-        }
-      },
-      {
-        "id": "us-jobless-claims-2026-12-31",
-        "date": "2026-12-31",
-        "timeBeijing": "21:30",
-        "region": "US",
-        "category": "data",
-        "event": {
-          "en": "The US publishes weekly initial jobless claims.",
-          "zh": "美国公布每周首次申领失业救济人数。"
-        },
-        "source": {
-          "label": "美国劳工部申领",
-          "href": "https://www.dol.gov/ui/data.pdf"
-        }
-      },
-      {
-        "id": "chip-bill-2027-01-01",
-        "date": "2027-01-01",
-        "timing": "all-day",
-        "region": "US",
-        "category": "policy",
-        "themeId": "chip-controls",
-        "event": {
-          "en": "The US chip-export bill is set to become law.",
-          "zh": "美国芯片出口法案定于成为法律。"
-        },
-        "source": {
-          "label": "财新 12月28日芯片",
-          "href": "https://international.caixin.com/2026-12-28/102519445.html"
-        }
-      },
-      {
-        "id": "china-tariffs-2027-01-01",
-        "date": "2027-01-01",
-        "timing": "all-day",
-        "region": "China",
-        "category": "policy",
-        "event": {
-          "en": "China's lower provisional import tariffs on 936 items take effect.",
-          "zh": "中国对936项商品的进口暂定税率开始实施。"
-        },
-        "source": {
-          "label": "央视 12月29日关税",
-          "href": "https://news.cctv.com/2026/12/29/ARTIgYyYdjhkm1M5TXswkM6c261229.shtml"
-        }
-      },
       {
         "id": "china-new-year-2027-01-01",
         "date": "2027-01-01",
@@ -1443,7 +897,7 @@
         },
         "source": {
           "label": "纽约证券交易所休市",
-          "href": "https://ir.theice.com/press/news-details/2026/NYSE-Group-Announces-2027-2028-and-2029-Holiday-and-Early-Closings-Calendar/default.aspx"
+          "href": "https://www.nyse.com/trade/hours-calendars"
         }
       },
       {
@@ -1462,14 +916,62 @@
         }
       },
       {
-        "id": "china-caixin-pmi-2027-01-04",
+        "id": "chip-bill-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "US",
+        "category": "policy",
+        "themeId": "chip-controls",
+        "event": {
+          "en": "The US chip-export bill is set to become law.",
+          "zh": "美国芯片出口法案定于成为法律。"
+        },
+        "source": {
+          "label": "财新 12月28日芯片",
+          "href": "https://international.caixin.com/2026-12-28/102519445.html"
+        }
+      },
+      {
+        "id": "china-tariffs-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "China",
+        "category": "policy",
+        "event": {
+          "en": "China's lower provisional import tariffs on 936 items take effect.",
+          "zh": "中国对936项商品的进口暂定税率开始实施。"
+        },
+        "source": {
+          "label": "央视 12月29日关税",
+          "href": "https://news.cctv.com/2026/12/29/ARTIgYyYdjhkm1M5TXswkM6c261229.shtml"
+        }
+      },
+      {
+        "id": "copper-tariff-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "US",
+        "category": "policy",
+        "themeId": "copper-tariff",
+        "event": {
+          "en": "The 15% US tariff on refined copper imports takes effect.",
+          "zh": "美国对精炼铜进口征收的15%关税开始实施。"
+        },
+        "source": {
+          "label": "CNBC 12月31日美股",
+          "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        }
+      },
+      {
+        "id": "china-ratingdog-pmi-2027-01-04",
         "date": "2027-01-04",
         "timeBeijing": "09:45",
         "region": "China",
         "category": "data",
+        "themeId": "china-pmi",
         "event": {
-          "en": "China publishes the December Caixin manufacturing PMI.",
-          "zh": "中国公布12月财新制造业PMI。"
+          "en": "China publishes the December RatingDog manufacturing PMI.",
+          "zh": "中国公布12月RatingDog制造业PMI。"
         },
         "source": {
           "label": "标普全球PMI日历",
@@ -1492,14 +994,14 @@
         }
       },
       {
-        "id": "china-caixin-services-2027-01-06",
+        "id": "china-ratingdog-services-2027-01-06",
         "date": "2027-01-06",
         "timeBeijing": "09:45",
         "region": "China",
         "category": "data",
         "event": {
-          "en": "China publishes the December Caixin services PMI.",
-          "zh": "中国公布12月财新服务业PMI。"
+          "en": "China publishes the December RatingDog services PMI.",
+          "zh": "中国公布12月RatingDog服务业PMI。"
         },
         "source": {
           "label": "标普全球PMI日历",
@@ -1524,7 +1026,7 @@
     ]
   },
   "marketDashboard": {
-    "asOf": "2026-12-31T01:13:47.708Z",
+    "asOf": "2027-01-01T01:14:52.975Z",
     "note": {
       "en": "Equities, FX, gold futures, and Brent futures use the latest Yahoo daily bar; a session still open at the snapshot is intraday, not a close (Brent row is Yahoo BZ=F — not the same print as the CNBC settle); US Treasuries use the official daily yield curve (bp vs prior print); BTC is CoinGecko 24h change; funding compares adjacent OKX prints. Snapshot captured at generate time — not live on the page.",
       "zh": "股票、外汇、黄金期货和布伦特期货采用 Yahoo 最近日线柱；快照时尚未收盘的时段是盘中，不是收盘（布伦特一行是 Yahoo BZ=F，与 CNBC 结算价不是同一报价）；美国国债采用官方日度收益率曲线（相对前值的基点）；比特币为 CoinGecko 的 24 小时变动；资金费率比较相邻的 OKX 报价。快照取自生成时点，不是本页实时行情。"
@@ -1537,10 +1039,10 @@
           {
             "id": "spx",
             "asset": "S&P 500",
-            "latest": "7,331.44",
-            "change": "−0.84%",
+            "latest": "7,265.61",
+            "change": "−0.90%",
             "changeDirection": "down",
-            "asOfDate": "2026-12-30",
+            "asOfDate": "2026-12-31",
             "source": {
               "label": "Yahoo Finance (^GSPC)",
               "href": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -1549,10 +1051,10 @@
           {
             "id": "nasdaq",
             "asset": "Nasdaq Composite",
-            "latest": "24,729.82",
-            "change": "−0.83%",
+            "latest": "24,493.17",
+            "change": "−0.96%",
             "changeDirection": "down",
-            "asOfDate": "2026-12-30",
+            "asOfDate": "2026-12-31",
             "source": {
               "label": "Yahoo Finance (^IXIC)",
               "href": "https://finance.yahoo.com/quote/%5EIXIC/"
@@ -1561,10 +1063,10 @@
           {
             "id": "vix",
             "asset": "VIX",
-            "latest": "16.82",
-            "change": "+8.17%",
+            "latest": "17.69",
+            "change": "+5.17%",
             "changeDirection": "up",
-            "asOfDate": "2026-12-30",
+            "asOfDate": "2026-12-31",
             "source": {
               "label": "Yahoo Finance (^VIX)",
               "href": "https://finance.yahoo.com/quote/%5EVIX/"
@@ -1597,10 +1099,10 @@
           {
             "id": "hsi",
             "asset": "Hang Seng",
-            "latest": "22,723.81",
-            "change": "+1.01%",
+            "latest": "22,773.48",
+            "change": "+0.22%",
             "changeDirection": "up",
-            "asOfDate": "2026-12-30",
+            "asOfDate": "2026-12-31",
             "source": {
               "label": "Yahoo Finance (^HSI)",
               "href": "https://finance.yahoo.com/quote/%5EHSI/"
@@ -1609,10 +1111,10 @@
           {
             "id": "hstech",
             "asset": "Hang Seng Tech",
-            "latest": "3,525.40",
-            "change": "+0.37%",
+            "latest": "3,528.55",
+            "change": "+0.09%",
             "changeDirection": "up",
-            "asOfDate": "2026-12-30",
+            "asOfDate": "2026-12-31",
             "source": {
               "label": "Yahoo Finance (HSTECH.HK)",
               "href": "https://finance.yahoo.com/quote/HSTECH.HK/"
@@ -1621,10 +1123,10 @@
           {
             "id": "shanghai",
             "asset": "Shanghai Composite",
-            "latest": "3,583.57",
-            "change": "+0.59%",
+            "latest": "3,610.97",
+            "change": "+0.76%",
             "changeDirection": "up",
-            "asOfDate": "2026-12-30",
+            "asOfDate": "2026-12-31",
             "source": {
               "label": "Yahoo Finance (000001.SS)",
               "href": "https://finance.yahoo.com/quote/000001.SS/"
@@ -1639,10 +1141,10 @@
           {
             "id": "us02y",
             "asset": "US 2Y yield",
-            "latest": "4.83%",
-            "change": "−2.0 bp",
-            "changeDirection": "down",
-            "asOfDate": "2026-12-30",
+            "latest": "4.98%",
+            "change": "+15.0 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
             "source": {
               "label": "U.S. Treasury",
               "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
@@ -1651,10 +1153,10 @@
           {
             "id": "us05y",
             "asset": "US 5Y yield",
-            "latest": "4.87%",
-            "change": "−2.0 bp",
-            "changeDirection": "down",
-            "asOfDate": "2026-12-30",
+            "latest": "5.04%",
+            "change": "+17.0 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
             "source": {
               "label": "U.S. Treasury",
               "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
@@ -1663,10 +1165,10 @@
           {
             "id": "us10y",
             "asset": "US 10Y yield",
-            "latest": "5.06%",
-            "change": "−1.0 bp",
-            "changeDirection": "down",
-            "asOfDate": "2026-12-30",
+            "latest": "5.21%",
+            "change": "+15.0 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
             "source": {
               "label": "U.S. Treasury",
               "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
@@ -1675,10 +1177,10 @@
           {
             "id": "us30y",
             "asset": "US 30Y yield",
-            "latest": "5.47%",
-            "change": "+1.0 bp",
+            "latest": "5.59%",
+            "change": "+12.0 bp",
             "changeDirection": "up",
-            "asOfDate": "2026-12-30",
+            "asOfDate": "2026-12-31",
             "source": {
               "label": "U.S. Treasury",
               "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
@@ -1693,8 +1195,8 @@
           {
             "id": "usdjpy",
             "asset": "USD/JPY",
-            "latest": "162.3100",
-            "change": "−0.26%",
+            "latest": "162.4270",
+            "change": "−0.19%",
             "changeDirection": "down",
             "asOfDate": "2026-12-31",
             "source": {
@@ -1706,9 +1208,9 @@
             "id": "usdcny",
             "asset": "USD/CNY",
             "latest": "6.7052",
-            "change": "+0.35%",
+            "change": "+0.64%",
             "changeDirection": "up",
-            "asOfDate": "2026-12-30",
+            "asOfDate": "2026-12-31",
             "source": {
               "label": "Yahoo Finance (CNY=X)",
               "href": "https://finance.yahoo.com/quote/CNY%3DX/"
@@ -1717,9 +1219,9 @@
           {
             "id": "gold",
             "asset": "Gold (futures)",
-            "latest": "$3,530.10",
-            "change": "−0.96%",
-            "changeDirection": "down",
+            "latest": "$3,588.90",
+            "change": "+1.56%",
+            "changeDirection": "up",
             "asOfDate": "2026-12-31",
             "source": {
               "label": "Yahoo Finance (GC=F)",
@@ -1727,49 +1229,49 @@
             },
             "contract": "2027-02",
             "printNote": {
-              "en": "CNBC reported February gold futures settled at 3,533.60 dollars on 30 December. This row is the Yahoo GC=F bar.",
-              "zh": "CNBC报2月黄金期货12月30日结算价为3,533.60美元。这一行是Yahoo的GC=F行情。"
+              "en": "Yicai reported February gold futures settled at 3,591.10 dollars on 31 December. This row is the Yahoo GC=F bar.",
+              "zh": "第一财经报2月黄金期货12月31日结算价为3,591.10美元。这一行是Yahoo的GC=F行情。"
             }
           },
           {
             "id": "brent",
             "asset": "Brent futures (Yahoo)",
-            "latest": "$85.30",
-            "change": "−4.55%",
-            "changeDirection": "down",
+            "latest": "$90.26",
+            "change": "+3.71%",
+            "changeDirection": "up",
             "asOfDate": "2026-12-31",
             "source": {
               "label": "Yahoo Finance (BZ=F)",
               "href": "https://finance.yahoo.com/quote/BZ%3DF/"
             },
             "printNote": {
-              "en": "CNBC reported Brent settled at 87.03 dollars on 30 December. This row is the Yahoo BZ=F bar.",
-              "zh": "CNBC报布伦特12月30日结算价为87.03美元。这一行是Yahoo的BZ=F行情。"
+              "en": "CNBC reported Brent settled at 90.33 dollars on 31 December. This row is the Yahoo BZ=F bar.",
+              "zh": "CNBC报布伦特12月31日结算价为90.33美元。这一行是Yahoo的BZ=F行情。"
             }
           },
           {
             "id": "btc",
             "asset": "BTC/USD",
-            "latest": "$51,477",
-            "change": "+7.19%",
-            "changeDirection": "up",
-            "asOfDate": "2026-12-31",
+            "latest": "$49,176",
+            "change": "−4.31%",
+            "changeDirection": "down",
+            "asOfDate": "2027-01-01",
             "source": {
               "label": "CoinGecko",
               "href": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true"
             },
             "printNote": {
-              "en": "BSCN reported bitcoin at 50,881 dollars at 00:45 UTC on 31 December. This row is the CoinGecko quote.",
-              "zh": "BSCN报比特币在协调世界时12月31日00:45为50,881美元。这一行是CoinGecko行情。"
+              "en": "Cointelegraph reported bitcoin reached 51,648 dollars on 31 December, and Wallstreetcn reported it later near 49,400 dollars. This row is the CoinGecko quote.",
+              "zh": "Cointelegraph报比特币12月31日升至51,648美元，华尔街见闻报随后约49,400美元。这一行是CoinGecko行情。"
             }
           },
           {
             "id": "btc-funding",
             "asset": "BTC funding rate",
-            "latest": "0.0043%",
-            "change": "+0.042 bp",
-            "changeDirection": "up",
-            "asOfDate": "2026-12-31",
+            "latest": "0.0042%",
+            "change": "−0.582 bp",
+            "changeDirection": "down",
+            "asOfDate": "2027-01-01",
             "source": {
               "label": "OKX funding API",
               "href": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP"
@@ -1779,5 +1281,5 @@
       }
     ]
   },
-  "slug": "2026-12-31"
+  "slug": "2027-01-01"
 }

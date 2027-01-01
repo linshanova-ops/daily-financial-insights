@@ -150,29 +150,47 @@ function yearsInUrl(href) {
   return [...years];
 }
 
-function officialUrlYearTrust(href, briefingYear) {
+/** January briefings cover late December, so prior-year sources stay in window. */
+function yearFloor(briefingYear, briefingDate) {
+  if (briefingYear == null) return null;
+  return String(briefingDate || "").slice(5, 7) === "01"
+    ? briefingYear - 1
+    : briefingYear;
+}
+
+function officialUrlYearTrust(href, briefingYear, briefingDate) {
   if (briefingYear == null) return false;
   if (!OFFICIAL_URL_YEAR_TRUST.some((re) => re.test(href))) return false;
   const years = yearsInUrl(href);
-  return years.includes(briefingYear);
+  const floor = yearFloor(briefingYear, briefingDate);
+  return years.some((y) => y >= floor && y <= briefingYear);
 }
 
 /** True when URL path embeds briefing year as a dated article path. */
-function datedArticleYearTrust(href, briefingYear) {
+function datedArticleYearTrust(href, briefingYear, briefingDate) {
   if (briefingYear == null) return false;
+  const floor = yearFloor(briefingYear, briefingDate);
   const slash = href.match(DATED_ARTICLE_PATH);
-  if (slash && Number(slash[1]) === briefingYear) return true;
+  if (slash && Number(slash[1]) >= floor && Number(slash[1]) <= briefingYear) {
+    return true;
+  }
   // NBS-style compact /YYYYMM/ (e.g. /PressRelease/202607/…)
   const compact = href.match(COMPACT_MONTH_PATH);
-  if (compact && Number(compact[1]) === briefingYear) return true;
+  if (
+    compact &&
+    Number(compact[1]) >= floor &&
+    Number(compact[1]) <= briefingYear
+  ) {
+    return true;
+  }
   return false;
 }
 
 /** Combined soft trust when a live fetch is blocked in CI. */
-function urlYearTrust(href, briefingYear) {
+function urlYearTrust(href, briefingYear, briefingDate) {
   return (
-    officialUrlYearTrust(href, briefingYear) ||
-    datedArticleYearTrust(href, briefingYear)
+    officialUrlYearTrust(href, briefingYear, briefingDate) ||
+    datedArticleYearTrust(href, briefingYear, briefingDate)
   );
 }
 
@@ -249,7 +267,7 @@ function briefingDateFromWhere(where) {
   return m?.[1] || null;
 }
 
-function staticProblems(href, briefingYear) {
+function staticProblems(href, briefingYear, briefingDate) {
   const problems = [];
   const lower = href.toLowerCase();
   for (const sub of deniedSubstrings) {
@@ -264,8 +282,9 @@ function staticProblems(href, briefingYear) {
     problems.push(`denylisted BlockBeats flash id ${bId}`);
   }
   if (briefingYear != null) {
+    const floor = yearFloor(briefingYear, briefingDate);
     for (const y of yearsInUrl(href)) {
-      if (y < briefingYear) {
+      if (y < floor) {
         problems.push(`URL embeds year ${y} but briefing year is ${briefingYear}`);
       }
     }
@@ -872,19 +891,24 @@ function pageHasAnchor(pageText, anchor) {
   return false;
 }
 
-function collectHrefs(value, where, out, briefingYear) {
+function collectHrefs(value, where, out, briefingYear, briefingDate) {
   if (Array.isArray(value)) {
     value.forEach((item, i) =>
-      collectHrefs(item, `${where}[${i}]`, out, briefingYear),
+      collectHrefs(item, `${where}[${i}]`, out, briefingYear, briefingDate),
     );
     return;
   }
   if (value && typeof value === "object") {
     for (const [key, child] of Object.entries(value)) {
       if (key === "href" && typeof child === "string" && child.trim()) {
-        out.push({ href: child.trim(), where: `${where}.href`, briefingYear });
+        out.push({
+          href: child.trim(),
+          where: `${where}.href`,
+          briefingYear,
+          briefingDate,
+        });
       } else {
-        collectHrefs(child, `${where}.${key}`, out, briefingYear);
+        collectHrefs(child, `${where}.${key}`, out, briefingYear, briefingDate);
       }
     }
   }
@@ -898,8 +922,15 @@ function loadBriefingLinks() {
     const raw = fs.readFileSync(path.join(contentDir, file), "utf8");
     const { data } = matter(raw);
     if (!data?.date) continue;
-    const year = Number(String(data.date).slice(0, 4));
-    collectHrefs(data, file, hits, Number.isFinite(year) ? year : undefined);
+    const date = String(data.date);
+    const year = Number(date.slice(0, 4));
+    collectHrefs(
+      data,
+      file,
+      hits,
+      Number.isFinite(year) ? year : undefined,
+      date,
+    );
   }
   return hits;
 }
@@ -942,7 +973,8 @@ function loadClaimGroups() {
     const raw = fs.readFileSync(path.join(contentDir, file), "utf8");
     const { data } = matter(raw);
     if (!data?.date) continue;
-    const briefingYear = Number(String(data.date).slice(0, 4));
+    const briefingDate = String(data.date);
+    const briefingYear = Number(briefingDate.slice(0, 4));
 
     const addGroup = (where, text, sources, extra = {}) => {
       if (!text || !Array.isArray(sources) || !sources.length) return;
@@ -950,7 +982,7 @@ function loadClaimGroups() {
         .map((s) => (s && typeof s.href === "string" ? s.href.trim() : ""))
         .filter(Boolean);
       if (!hrefs.length) return;
-      groups.push({ file, where, text, hrefs, briefingYear, ...extra });
+      groups.push({ file, where, text, hrefs, briefingYear, briefingDate, ...extra });
     };
 
     const factArrays = [
@@ -1120,6 +1152,13 @@ function selfCheck() {
   if (isArchivedOnlyHref("https://example.test/today", archivedMap, "2026-09-17")) {
     throw new Error("[scan-links] self-check failed: live href treated as archived");
   }
+  const decUrl = "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html";
+  if (staticProblems(decUrl, 2027, "2027-01-01").length) {
+    throw new Error("[scan-links] self-check failed: January briefing rejected a December source");
+  }
+  if (!staticProblems(decUrl, 2027, "2027-02-01").length) {
+    throw new Error("[scan-links] self-check failed: February briefing accepted a prior-year URL");
+  }
 }
 
 async function main() {
@@ -1133,7 +1172,7 @@ async function main() {
 
   // --- Pass 1: static checks on every href ---
   for (const hit of linkHits) {
-    for (const p of staticProblems(hit.href, hit.briefingYear)) {
+    for (const p of staticProblems(hit.href, hit.briefingYear, hit.briefingDate)) {
       failures.push(`${hit.where}\n    ${hit.href}\n    · ${p}`);
     }
   }
@@ -1178,11 +1217,16 @@ async function main() {
   // --- Pass 2: fetch each unique href ---
   /** @type {Map<string, Awaited<ReturnType<typeof fetchSource>>>} */
   const cache = new Map();
-  const yearByHref = new Map(
-    linkHits
-      .filter((h) => h.briefingYear != null)
-      .map((h) => [h.href, h.briefingYear]),
-  );
+  const yearByHref = new Map();
+  const dateByHref = new Map();
+  for (const h of linkHits) {
+    if (h.briefingYear == null) continue;
+    const prev = dateByHref.get(h.href);
+    if (!prev || (h.briefingDate && h.briefingDate >= prev)) {
+      yearByHref.set(h.href, h.briefingYear);
+      dateByHref.set(h.href, h.briefingDate);
+    }
+  }
   const latestStem = latestBriefingDateStem();
   /** @type {Map<string, Set<string>>} */
   const hrefBriefingDates = new Map();
@@ -1205,24 +1249,26 @@ async function main() {
 
   for (const href of uniqueHrefs) {
     const briefingYear = yearByHref.get(href);
+    const briefingDate = dateByHref.get(href);
     const fetched = cache.get(href);
     const hub = isHubUrl(href);
+    const floor = yearFloor(briefingYear, briefingDate);
 
-    if (staticProblems(href, briefingYear).length) continue; // already failed
+    if (staticProblems(href, briefingYear, briefingDate).length) continue; // already failed
 
     if (fetched?.ok) {
       if (briefingYear != null && fetched.years.length) {
-        const hasBriefingYear = fetched.years.includes(briefingYear);
-        const onlyOlder = fetched.years.every((y) => y < briefingYear);
+        const hasAllowedYear = fetched.years.some((y) => y >= floor && y <= briefingYear);
+        const onlyOlder = fetched.years.every((y) => y < floor);
         // wallstreetcn / dated articles: fail if publication year is older
         if (wallstreetcnArticleId(href) || blockbeatsFlashId(href)) {
           const pubYear = fetched.years[0];
-          if (pubYear != null && pubYear < briefingYear) {
+          if (pubYear != null && pubYear < floor) {
             failures.push(
               `${href}\n    · fetched publication year ${pubYear} < briefing ${briefingYear} (via ${fetched.via})`,
             );
           }
-        } else if (onlyOlder && !hasBriefingYear && !hub) {
+        } else if (onlyOlder && !hasAllowedYear && !hub) {
           failures.push(
             `${href}\n    · page dates only predate briefing year ${briefingYear} (found ${fetched.years.join(",")})`,
           );
@@ -1236,7 +1282,7 @@ async function main() {
       warnings.push(`hub unreachable (non-fatal): ${href} (${fetched?.error})`);
       continue;
     }
-    if (urlYearTrust(href, briefingYear)) {
+    if (urlYearTrust(href, briefingYear, briefingDate)) {
       warnings.push(
         `fetch blocked; URL year trusted (${briefingYear}): ${href} (${fetched?.error || fetched?.status})`,
       );
@@ -1291,12 +1337,12 @@ async function main() {
     const softBlocked = [];
 
     for (const href of claim.hrefs) {
-      if (staticProblems(href, claim.briefingYear).length) continue;
+      if (staticProblems(href, claim.briefingYear, claim.briefingDate).length) continue;
       const fetched = cache.get(href);
       if (fetched?.ok && fetched.text) {
         anyFetchable = true;
         pageTexts.push(fetched.text);
-      } else if (urlYearTrust(href, claim.briefingYear)) {
+      } else if (urlYearTrust(href, claim.briefingYear, claim.briefingDate)) {
         anyYearTrust = true;
         softBlocked.push(href);
       }
@@ -1350,9 +1396,9 @@ async function main() {
     // No fetchable body — URL-year trust on dated/official sources
     if (anyYearTrust && claim.hrefs.every(
       (h) =>
-        urlYearTrust(h, claim.briefingYear) ||
+        urlYearTrust(h, claim.briefingYear, claim.briefingDate) ||
         isHubUrl(h) ||
-        staticProblems(h, claim.briefingYear).length,
+        staticProblems(h, claim.briefingYear, claim.briefingDate).length,
     )) {
       warnings.push(
         `${claim.where}: evidence via URL-year trust only (pages bot-blocked in this environment)`,

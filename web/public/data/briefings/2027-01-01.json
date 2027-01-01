@@ -1,0 +1,1285 @@
+{
+  "date": "2027-01-01",
+  "title": {
+    "en": "Daily Financial Briefing",
+    "zh": "每日金融简报"
+  },
+  "spine": {
+    "en": "Iran Oil Jump, Year-End Selloff",
+    "zh": "伊朗油价大涨年末下跌"
+  },
+  "coverageWindow": {
+    "en": "December 31, 2026 – January 1, 2027",
+    "zh": "2026年12月31日至2027年1月1日"
+  },
+  "publishedAt": "2027-01-01T01:14:52.975Z",
+  "marketTone": {
+    "en": "US stocks fell for a fourth session as oil jumped on reports that Washington was weighing new strikes on Iran. US, mainland, Hong Kong, Tokyo, and Seoul markets are closed for New Year's Day.",
+    "zh": "美股连续第四个交易日下跌，因有关美国考虑再袭伊朗的报道推高油价。美国、内地、香港、东京和首尔市场因元旦休市。"
+  },
+  "keySources": [
+    {
+      "label": "CNBC 12月31日美股",
+      "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "books": [
+        "us-equities",
+        "commodities"
+      ],
+      "influence": {
+        "en": "CNBC. US cash closes on 31 December, the copper tariff, and the Iran strike reports.",
+        "zh": "CNBC。12月31日美股收盘、铜关税，以及有关伊朗打击的报道。"
+      }
+    },
+    {
+      "label": "第一财经 1月1日美股",
+      "href": "https://www.yicai.com/news/103516257.html",
+      "books": [
+        "us-equities",
+        "commodities",
+        "rates"
+      ],
+      "influence": {
+        "en": "Yicai (1 January). US closes, chip shares, copper miners, February gold, and oil on 31 December.",
+        "zh": "第一财经（1月1日）。12月31日美股收盘、芯片股、铜矿股、2月黄金和原油。"
+      }
+    },
+    {
+      "label": "CNBC 12月31日原油",
+      "href": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "books": [
+        "commodities"
+      ],
+      "influence": {
+        "en": "CNBC. Brent and WTI settles on 31 December after the Iran strike reports.",
+        "zh": "CNBC。有关伊朗打击的报道后，12月31日布伦特和WTI结算价。"
+      }
+    },
+    {
+      "label": "CNBC 12月31日美债",
+      "href": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "CNBC. Treasury market yields on 31 December as oil rallied.",
+        "zh": "CNBC。油价上涨时，12月31日美债市场收益率。"
+      }
+    },
+    {
+      "label": "美国财政部收益率",
+      "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_yield_curve",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "US Treasury. Official par yields for December 2026.",
+        "zh": "美国财政部。2026年12月官方票面收益率。"
+      }
+    },
+    {
+      "label": "华尔街见闻 1月1日早餐",
+      "href": "https://wallstreetcn.com/articles/3789352",
+      "books": [
+        "us-equities",
+        "asia-equities",
+        "commodities",
+        "fx",
+        "crypto"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (1 January). The morning wrap, including A-share and Hong Kong closes, copper, and the Iran headlines.",
+        "zh": "华尔街见闻（1月1日）。早盘综述，包括A股和港股收盘、铜，以及伊朗相关消息。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月31日高盛",
+      "href": "https://wallstreetcn.com/articles/3789329",
+      "books": [
+        "rates",
+        "us-equities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (31 December). Goldman Sachs said a January increase could be the last hike of this cycle.",
+        "zh": "华尔街见闻（12月31日）。高盛称1月加息可能是本轮最后一次。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月31日碧桂园",
+      "href": "https://wallstreetcn.com/articles/3789335",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (31 December). Country Garden stopped paying some offshore debt principal and interest.",
+        "zh": "华尔街见闻（12月31日）。碧桂园暂停偿付部分境外债务本息。"
+      }
+    },
+    {
+      "label": "第一财经 12月31日A股",
+      "href": "https://www.yicai.com/news/103515504.html",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Yicai. Mainland cash closes on 31 December.",
+        "zh": "第一财经。12月31日A股收盘。"
+      }
+    },
+    {
+      "label": "新华社 12月31日港股",
+      "href": "https://www.news.cn/20261231/ed4f83337a2c4829877c51d3ca01ea03/c.html",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Xinhua. Hang Seng, HSCEI, and Hang Seng Tech closes on 31 December.",
+        "zh": "新华社。12月31日恒生指数、国企指数和恒生科技指数收盘。"
+      }
+    },
+    {
+      "label": "国家统计局 12月31日PMI",
+      "href": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966219.html",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "NBS. China's December official manufacturing and non-manufacturing PMIs.",
+        "zh": "国家统计局。中国12月官方制造业和非制造业PMI。"
+      }
+    },
+    {
+      "label": "中国政府网 12月31日PMI",
+      "href": "https://english.www.gov.cn/archive/statistics/202612/31/content_WS6b360818c6d00ca5f9a0f2cd.html",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "gov.cn. The December manufacturing PMI and the prior reading.",
+        "zh": "中国政府网。12月制造业PMI及前值。"
+      }
+    },
+    {
+      "label": "中金 12月31日PMI",
+      "href": "https://mp.weixin.qq.com/s?__biz=MzU0MTkwMTczOQ==&mid=2247515570&idx=1&sn=8e9b9944025563fc2d3a42e4bc1b2b37",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "CICC (31 December). December PMI comment on stronger supply and weaker demand.",
+        "zh": "中金（12月31日）。12月PMI点评，供强需弱。"
+      }
+    },
+    {
+      "label": "中国政府网 12月31日国常会",
+      "href": "https://www.gov.cn/yaowen/liebiao/202612/content_7090271.htm",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "The State Council. The 31 December meeting on employment and major projects.",
+        "zh": "国务院。12月31日会议，涉及就业和重大项目。"
+      }
+    },
+    {
+      "label": "中国政府网 12月31日金融法",
+      "href": "https://www.gov.cn/yaowen/liebiao/202612/content_7090259.htm",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "The State Council. The Financial Law takes effect on 1 April 2027.",
+        "zh": "国务院。金融法自2027年4月1日起施行。"
+      }
+    },
+    {
+      "label": "财新 12月28日芯片",
+      "href": "https://international.caixin.com/2026-12-28/102519445.html",
+      "books": [
+        "us-equities",
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Caixin (28 December). The chip-export bill is set to become law on 1 January.",
+        "zh": "财新（12月28日）。芯片出口法案定于1月1日成为法律。"
+      }
+    },
+    {
+      "label": "Cointelegraph 12月31日比特币",
+      "href": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session",
+      "books": [
+        "crypto"
+      ],
+      "influence": {
+        "en": "Cointelegraph. Bitcoin reached 51,648 dollars on 31 December.",
+        "zh": "Cointelegraph。比特币在12月31日升至51,648美元。"
+      }
+    },
+    {
+      "label": "CoinDesk 12月31日比特币",
+      "href": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "books": [
+        "crypto",
+        "commodities",
+        "rates"
+      ],
+      "influence": {
+        "en": "CoinDesk. The 15% copper tariff starts on 1 January.",
+        "zh": "CoinDesk。15%铜关税自1月1日起实施。"
+      }
+    },
+    {
+      "label": "律动 1月1日快讯",
+      "href": "https://www.theblockbeats.info/newsflash",
+      "books": [
+        "crypto",
+        "us-equities",
+        "rates"
+      ],
+      "influence": {
+        "en": "BlockBeats (1 January). Bitcoin, Trump on Iran, the Canada auto tariff, and Virginia's cyber emergency.",
+        "zh": "律动（1月1日）。比特币、特朗普谈伊朗、加拿大汽车关税，以及弗吉尼亚州网络紧急状态。"
+      }
+    },
+    {
+      "label": "Glassnode 12月29日",
+      "href": "https://research.glassnode.com/the-week-onchain-week-52-2026/",
+      "books": [
+        "crypto"
+      ],
+      "influence": {
+        "en": "Glassnode (29 December). Sell orders above 50,000 dollars were still capping bitcoin.",
+        "zh": "Glassnode（12月29日）。50,000美元上方的卖单仍压着比特币。"
+      }
+    },
+    {
+      "label": "CNBC TV18 12月31日申领",
+      "href": "https://www.cnbctv18.com/world/us-initial-jobless-claims-rise-by-6000-to-188000-in-week-ended-december-26-20063699.htm",
+      "books": [
+        "rates",
+        "us-equities"
+      ],
+      "influence": {
+        "en": "CNBC TV18. Weekly jobless claims for the week ended 26 December.",
+        "zh": "CNBC TV18。截至12月26日当周的首次申领失业救济人数。"
+      }
+    },
+    {
+      "label": "央视 12月29日关税",
+      "href": "https://news.cctv.com/2026/12/29/ARTIgYyYdjhkm1M5TXswkM6c261229.shtml",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "CCTV (29 December). Lower provisional import tariffs on 936 items start on 1 January.",
+        "zh": "央视（12月29日）。936项商品的进口暂定税率自1月1日起实施。"
+      }
+    },
+    {
+      "label": "纽约证券交易所休市",
+      "href": "https://www.nyse.com/trade/hours-calendars",
+      "books": [
+        "us-equities"
+      ],
+      "influence": {
+        "en": "NYSE. The 1 January 2027 market holiday.",
+        "zh": "纽约证券交易所。2027年1月1日休市。"
+      }
+    },
+    {
+      "label": "证券时报 2027休市",
+      "href": "https://www.stcn.com/xinpi/jg-detail.html?id=10140063",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Securities Times. Shenzhen Stock Exchange notice: mainland markets close from 1 to 3 January 2027.",
+        "zh": "证券时报。深交所通知：2027年1月1日至3日休市。"
+      }
+    },
+    {
+      "label": "港交所 2026假期",
+      "href": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "HKEX. Hong Kong is closed on 1 January.",
+        "zh": "港交所。香港1月1日休市。"
+      }
+    },
+    {
+      "label": "日本交易所休市",
+      "href": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "JPX. Tokyo is closed on 1 January.",
+        "zh": "日本交易所。东京1月1日休市。"
+      }
+    },
+    {
+      "label": "ISM 2027日历",
+      "href": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "books": [
+        "us-equities",
+        "rates"
+      ],
+      "influence": {
+        "en": "ISM. December manufacturing PMI is due 5 January and services PMI on 7 January.",
+        "zh": "ISM。12月制造业PMI定于1月5日公布，服务业PMI定于1月7日公布。"
+      }
+    },
+    {
+      "label": "标普全球PMI日历",
+      "href": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates?language=en",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "S&P Global. China RatingDog manufacturing PMI is due 4 January.",
+        "zh": "标普全球。中国RatingDog制造业PMI定于1月4日公布。"
+      }
+    }
+  ],
+  "summary": [
+    {
+      "text": {
+        "en": "The Dow fell 0.88% to 49,520.78 on Thursday, the S&P 500 fell 0.90% to 7,265.61, and the Nasdaq fell 0.96% to 24,493.17, CNBC reported.",
+        "zh": "CNBC：道指周四下跌0.88%，至49,520.78；标普500下跌0.90%，至7,265.61；纳斯达克下跌0.96%，至24,493.17。"
+      },
+      "sources": [
+        {
+          "label": "CNBC 12月31日美股",
+          "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "第一财经 1月1日美股",
+          "href": "https://www.yicai.com/news/103516257.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Shanghai Composite rose 0.76% to 3,610.97 on Thursday, the Shenzhen Component rose 1.68% to 10,497.77, and the ChiNext rose 1.45% to 2,227.2, Yicai reported.",
+        "zh": "第一财经：上证指数周四上涨0.76%，至3,610.97；深证成指上涨1.68%，至10,497.77；创业板指上涨1.45%，至2,227.2。"
+      },
+      "sources": [
+        {
+          "label": "第一财经 12月31日A股",
+          "href": "https://www.yicai.com/news/103515504.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Hang Seng rose 0.22% to 22,773.48 in a half-day session, and the Hang Seng Tech rose 0.09% to 3,528.55, Xinhua reported. Tokyo and Seoul were closed.",
+        "zh": "新华社：港股半日市，恒生指数上涨0.22%，至22,773.48；恒生科技指数上涨0.09%，至3,528.55。东京和首尔休市。"
+      },
+      "sources": [
+        {
+          "label": "新华社 12月31日港股",
+          "href": "https://www.news.cn/20261231/ed4f83337a2c4829877c51d3ca01ea03/c.html"
+        },
+        {
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Brent settled at 90.33 dollars a barrel on Thursday, and WTI settled at 80.87 dollars, CNBC reported. The snapshot Brent row is the Yahoo BZ=F bar.",
+        "zh": "CNBC：布伦特周四结算价为每桶90.33美元，WTI结算价为80.87美元。快照布伦特一行是Yahoo的BZ=F行情。"
+      },
+      "sources": [
+        {
+          "label": "CNBC 12月31日原油",
+          "href": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "On the Treasury par curve the 2-year yield was 4.98%, the 10-year was 5.21%, and the 30-year was 5.59% on 31 December.",
+        "zh": "财政部票面曲线上，12月31日2年期收益率为4.98%，10年期为5.21%，30年期为5.59%。"
+      },
+      "sources": [
+        {
+          "label": "美国财政部收益率",
+          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_yield_curve"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Bitcoin reached 51,648 dollars on Thursday, Cointelegraph reported, and later traded near 49,400 dollars, Wallstreetcn reported. The snapshot bitcoin row is the CoinGecko quote.",
+        "zh": "Cointelegraph：比特币周四升至51,648美元。华尔街见闻：随后报约49,400美元。快照比特币一行是CoinGecko行情。"
+      },
+      "sources": [
+        {
+          "label": "Cointelegraph 12月31日比特币",
+          "href": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
+        },
+        {
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
+        }
+      ]
+    }
+  ],
+  "signal": {
+    "en": "Reports that Washington was weighing new Iran strikes lifted oil and Treasury yields, and US stocks closed out 2026 with a fourth straight loss.",
+    "zh": "有关美国考虑再袭伊朗的报道推高油价和美债收益率，美股以四连跌结束2026年。"
+  },
+  "watch": {
+    "en": "US, mainland, Hong Kong, Tokyo, and Seoul markets are closed today. Mainland markets stay closed through 3 January. China publishes the RatingDog manufacturing PMI on 4 January. The US publishes the December ISM manufacturing PMI on 5 January.",
+    "zh": "美国、内地、香港、东京和首尔市场今天休市。内地股市休市至1月3日。中国在1月4日公布RatingDog制造业PMI。美国在1月5日公布12月ISM制造业PMI。"
+  },
+  "themeCards": [
+    {
+      "id": "oil",
+      "title": {
+        "en": "Crude jumped after reports of possible new Iran strikes",
+        "zh": "有关可能再袭伊朗的报道后，原油大涨"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "Crude",
+          "zh": "原油"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "Brent settled at 90.33 dollars a barrel on Thursday, and WTI settled at 80.87 dollars. The White House was weighing a fresh round of major strikes on Iran.",
+        "zh": "布伦特周四结算价为每桶90.33美元，WTI结算价为80.87美元。白宫正在考虑对伊朗发动新一轮大规模打击。"
+      },
+      "factSources": [
+        {
+          "label": "CNBC 12月31日原油",
+          "href": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "label": "第一财经 1月1日美股",
+          "href": "https://www.yicai.com/news/103516257.html"
+        },
+        {
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
+        }
+      ],
+      "mechanism": {
+        "en": "The strike reports put a supply risk back into crude, so oil settled sharply higher and US stocks fell with it. Trump later said he had not decided whether to resume large-scale action.",
+        "zh": "打击报道把供应风险重新放进原油，油价结算明显走高，美股随之走低。特朗普随后称尚未决定是否恢复大规模行动。"
+      }
+    },
+    {
+      "id": "fed-hike",
+      "title": {
+        "en": "Treasury yields jumped as oil rose on the last trading day",
+        "zh": "最后一个交易日油价上涨，美债收益率上升"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "US rates",
+          "zh": "美国利率"
+        },
+        {
+          "en": "US stocks",
+          "zh": "美股"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "On 31 December the 2-year par yield was 4.98%, the 10-year was 5.21%, and the 30-year was 5.59%. US stocks fell for a fourth session.",
+        "zh": "12月31日，2年期票面收益率为4.98%，10年期为5.21%，30年期为5.59%。美股连续第四个交易日下跌。"
+      },
+      "factSources": [
+        {
+          "label": "美国财政部收益率",
+          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_yield_curve"
+        },
+        {
+          "label": "CNBC 12月31日美债",
+          "href": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+        },
+        {
+          "label": "CNBC 12月31日美股",
+          "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "华尔街见闻 12月31日高盛",
+          "href": "https://wallstreetcn.com/articles/3789329"
+        }
+      ],
+      "mechanism": {
+        "en": "Higher oil revived inflation worry, so Treasury yields rose and US stocks fell again. Goldman Sachs (30 December): the Fed may raise rates once more in January and then stop, with the first cut in November.",
+        "zh": "油价上升重新唤起通胀担忧，美债收益率走高，美股再度下跌。高盛（12月30日）：美联储可能在1月再加息一次后止步，并在11月首次降息。"
+      }
+    },
+    {
+      "id": "copper-tariff",
+      "title": {
+        "en": "A 15% US tariff on refined copper starts today",
+        "zh": "美国对精炼铜征收15%关税，今天开始实施"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "Copper",
+          "zh": "铜"
+        },
+        {
+          "en": "Copper miners",
+          "zh": "铜矿股"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "The 15% tariff on refined copper imports starts on 1 January and rises to 30% on 1 January 2028. Copper futures jumped 10%, and Freeport-McMoRan rose 12.5%.",
+        "zh": "精炼铜进口15%关税自1月1日起实施，2028年1月1日起升至30%。铜期货上涨10%，自由港麦克莫兰上涨12.5%。"
+      },
+      "factSources": [
+        {
+          "label": "CNBC 12月31日美股",
+          "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "第一财经 1月1日美股",
+          "href": "https://www.yicai.com/news/103516257.html"
+        },
+        {
+          "label": "CoinDesk 12月31日比特币",
+          "href": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
+        }
+      ],
+      "mechanism": {
+        "en": "The tariff raises the cost of imported refined copper from today, so copper futures and US copper miners rose on the last session of 2026.",
+        "zh": "关税从今天起抬高进口精炼铜的成本，铜期货和美国铜矿股在2026年最后一个交易日上涨。"
+      }
+    },
+    {
+      "id": "gold",
+      "title": {
+        "en": "Gold rose on the last session after a weak year",
+        "zh": "黄金在疲弱的一年后于最后一个交易日上涨"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Gold",
+          "zh": "黄金"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "February gold futures settled at 3,591.10 dollars an ounce on Thursday, up 1.63%. The metal still finished 2026 with a loss of about 16%. The snapshot gold row is the Yahoo GC=F bar.",
+        "zh": "2月黄金期货周四结算价为每盎司3,591.10美元，上涨1.63%。黄金2026年仍收跌约16%。快照黄金一行是Yahoo的GC=F行情。"
+      },
+      "factSources": [
+        {
+          "label": "第一财经 1月1日美股",
+          "href": "https://www.yicai.com/news/103516257.html"
+        }
+      ],
+      "mechanism": {
+        "en": "Gold rose after the Iran reports, a one-day rebound after a year in which the metal lost about 16%.",
+        "zh": "伊朗相关报道后黄金上涨。这是金价全年下跌约16%之后的单日反弹。"
+      }
+    },
+    {
+      "id": "bitcoin",
+      "title": {
+        "en": "Bitcoin gave back a rally above 51,000 dollars",
+        "zh": "比特币回吐升破51,000美元的涨幅"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Bitcoin",
+          "zh": "比特币"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "Bitcoin reached 51,648 dollars on Thursday, then traded near 49,400 dollars. Sell orders above 50,000 dollars had been capping the price.",
+        "zh": "比特币周四升至51,648美元，随后报约49,400美元。50,000美元上方的卖单此前一直压着价格。"
+      },
+      "factSources": [
+        {
+          "label": "Cointelegraph 12月31日比特币",
+          "href": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
+        },
+        {
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
+        },
+        {
+          "label": "Glassnode 12月29日",
+          "href": "https://research.glassnode.com/the-week-onchain-week-52-2026/"
+        }
+      ],
+      "mechanism": {
+        "en": "The rally to 51,648 dollars did not hold once Treasury yields jumped. Glassnode (29 December): sell orders above 50,000 dollars were still capping the price.",
+        "zh": "美债收益率上升后，升至51,648美元的涨势没有守住。Glassnode（12月29日）：50,000美元上方的卖单仍压着价格。"
+      }
+    },
+    {
+      "id": "chip-controls",
+      "title": {
+        "en": "Chip shares fell as the export bill takes effect today",
+        "zh": "出口法案今天生效，芯片股下跌"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Chip shares",
+          "zh": "芯片股"
+        },
+        {
+          "en": "US stocks",
+          "zh": "美股"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "The Philadelphia semiconductor index fell 1.60% on Thursday, and Micron fell 2.61%. The chip-export bill is set to become law on 1 January.",
+        "zh": "费城半导体指数周四下跌1.60%，美光科技下跌2.61%。芯片出口法案定于1月1日成为法律。"
+      },
+      "factSources": [
+        {
+          "label": "第一财经 1月1日美股",
+          "href": "https://www.yicai.com/news/103516257.html"
+        },
+        {
+          "label": "财新 12月28日芯片",
+          "href": "https://international.caixin.com/2026-12-28/102519445.html"
+        }
+      ],
+      "mechanism": {
+        "en": "The export bill takes effect today, and US chip shares fell again on the last session of 2026.",
+        "zh": "出口法案今天生效，美国芯片股在2026年最后一个交易日再度下跌。"
+      }
+    },
+    {
+      "id": "china-pmi",
+      "title": {
+        "en": "China's factory PMI stayed below 50 as services returned to the line",
+        "zh": "中国工厂PMI仍低于50，服务业回到荣枯线"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "China stocks",
+          "zh": "中国股票"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "The December manufacturing PMI rose to 49.5 from 49.4, with production at 51.2 and new orders at 49.3. The non-manufacturing PMI rose to 50.0.",
+        "zh": "12月制造业PMI从49.4升至49.5，生产指数为51.2，新订单指数为49.3。非制造业PMI升至50.0。"
+      },
+      "factSources": [
+        {
+          "label": "国家统计局 12月31日PMI",
+          "href": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966219.html"
+        },
+        {
+          "label": "中国政府网 12月31日PMI",
+          "href": "https://english.www.gov.cn/archive/statistics/202612/31/content_WS6b360818c6d00ca5f9a0f2cd.html"
+        },
+        {
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
+        }
+      ],
+      "mechanism": {
+        "en": "Factory output improved, but new orders stayed in contraction, so the manufacturing reading remained below 50. CICC (31 December): the small rise was led by production, and weak demand left firms drawing down existing orders.",
+        "zh": "工厂产出改善，但新订单仍在收缩，制造业读数仍低于50。中金（12月31日）：这次小幅回升主要由生产带动，需求偏弱让企业更多消耗存量订单。"
+      }
+    }
+  ],
+  "globalRegime": {
+    "en": "US stocks fell for a fourth session as oil and Treasury yields jumped on Iran strike reports. Cash markets in the US, mainland China, Hong Kong, Tokyo, and Seoul are closed today.",
+    "zh": "有关伊朗打击的报道推高油价和美债收益率，美股连续第四个交易日下跌。美国、中国内地、香港、东京和首尔现货市场今天休市。"
+  },
+  "globalChanged": [
+    {
+      "text": {
+        "en": "Initial jobless claims rose to 188,000 in the week ended 26 December from a revised 182,000, CNBC TV18 reported.",
+        "zh": "CNBC TV18：截至12月26日当周，首次申领失业救济人数升至18.8万，前值修正为18.2万。"
+      },
+      "sources": [
+        {
+          "label": "CNBC TV18 12月31日申领",
+          "href": "https://www.cnbctv18.com/world/us-initial-jobless-claims-rise-by-6000-to-188000-in-week-ended-december-26-20063699.htm"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Trump signed a notice raising the tariff on Canadian passenger cars from 25% to 35%, BlockBeats reported.",
+        "zh": "律动：特朗普签署公告，将加拿大产乘用车进口关税从25%上调至35%。"
+      },
+      "sources": [
+        {
+          "label": "律动 1月1日快讯",
+          "href": "https://www.theblockbeats.info/newsflash"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Virginia declared a 45-day emergency after cyberattacks on state systems, BlockBeats reported.",
+        "zh": "律动：弗吉尼亚州在州政府系统遭网络攻击后宣布为期45天的紧急状态。"
+      },
+      "sources": [
+        {
+          "label": "律动 1月1日快讯",
+          "href": "https://www.theblockbeats.info/newsflash"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Tanker explosions near the Strait of Hormuz added to the oil jump, Wallstreetcn reported.",
+        "zh": "华尔街见闻：霍尔木兹海峡附近的油轮爆炸，加重了油价涨势。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
+        }
+      ]
+    }
+  ],
+  "globalImplies": [
+    {
+      "text": {
+        "en": "A confirmed decision on new Iran strikes could put another supply shock into crude after Thursday's jump.",
+        "zh": "若再袭伊朗的决定得到确认，周四油价大涨之后，原油可能再计入一次供应冲击。"
+      }
+    },
+    {
+      "text": {
+        "en": "The Canada auto tariff, once the Commerce Department sets the start date, would raise the cost of those imported cars.",
+        "zh": "加拿大汽车关税一旦由商务部确定生效日，这些进口汽车的成本会上升。"
+      }
+    }
+  ],
+  "globalTensions": {
+    "en": "Oil and gold rose after the Iran reports, while US stocks fell and bitcoin gave back its gain above 51,000 dollars. Mainland and Hong Kong shares had closed higher on Thursday.",
+    "zh": "伊朗相关报道后油价和黄金上涨，美股下跌，比特币回吐升破51,000美元的涨幅。内地和香港股市周四收高。"
+  },
+  "chinaStance": {
+    "en": "Beijing published a December PMI still below 50, held a State Council meeting on employment, and passed a Financial Law that takes effect on 1 April. Mainland markets are closed through 3 January.",
+    "zh": "北京公布的12月PMI仍低于50，召开国常会部署就业，并通过自4月1日起施行的金融法。内地股市休市至1月3日。"
+  },
+  "chinaChanged": [
+    {
+      "text": {
+        "en": "The State Council said China would put full employment in a more important place and steadily bring new forms of work into social insurance.",
+        "zh": "国务院常务会议提出，把促进高质量充分就业放在更加重要的位置，并积极稳妥推进新就业群体参加社会保险。"
+      },
+      "sources": [
+        {
+          "label": "中国政府网 12月31日国常会",
+          "href": "https://www.gov.cn/yaowen/liebiao/202612/content_7090271.htm"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Financial Law was adopted on 31 December and takes effect on 1 April 2027.",
+        "zh": "金融法于12月31日通过，自2027年4月1日起施行。"
+      },
+      "sources": [
+        {
+          "label": "中国政府网 12月31日金融法",
+          "href": "https://www.gov.cn/yaowen/liebiao/202612/content_7090259.htm"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Country Garden said it would stop paying principal, redemption amounts, and interest on some offshore debt from 30 December.",
+        "zh": "碧桂园称，自12月30日起不再支付部分境外债务的本金、赎回款项及利息。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月31日碧桂园",
+          "href": "https://wallstreetcn.com/articles/3789335"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Foreign ministry spokesman Mao Ning said China opposed a US bill that would bar Chinese cars from the US market, Wallstreetcn reported.",
+        "zh": "华尔街见闻：外交部发言人毛宁表示，中方反对一项禁止中国汽车进入美国市场的法案。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 1月1日早餐",
+          "href": "https://wallstreetcn.com/articles/3789352"
+        }
+      ]
+    }
+  ],
+  "chinaImplies": [
+    {
+      "text": {
+        "en": "Bringing new-form jobs into social insurance would raise contribution coverage for platform workers.",
+        "zh": "把新就业群体纳入社会保险，会提高平台劳动者的参保覆盖。"
+      }
+    },
+    {
+      "text": {
+        "en": "Country Garden's pause on offshore payments keeps developer funding stress in view while mainland markets are shut.",
+        "zh": "碧桂园暂停偿付境外债务，内地休市期间房企融资压力仍在。"
+      }
+    }
+  ],
+  "chinaDivergences": {
+    "en": "Mainland and Hong Kong shares rose on Thursday, while US stocks fell for a fourth session. The December factory PMI stayed below 50 even as A-shares closed higher.",
+    "zh": "周四内地和香港股市上涨，美股连续第四个交易日下跌。A股收高，12月工厂PMI仍低于50。"
+  },
+  "signals": [],
+  "eventCalendar": {
+    "windowStart": "2027-01-01",
+    "windowEnd": "2027-01-08",
+    "watchItems": [],
+    "note": {
+      "en": "Dates run from this briefing, 1 January, through Friday 8 January. Rows marked China are mainland China only. January is on US eastern standard time, so 10:00 ET is 23:00 Beijing the same day.",
+      "zh": "日期从本期简报的1月1日到周五1月8日。标为中国的，只包括中国内地。1月美国使用东部标准时间，美东10:00对应北京时间当日23:00。"
+    },
+    "events": [
+      {
+        "id": "china-new-year-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "China",
+        "category": "holiday",
+        "event": {
+          "en": "Mainland stock markets are closed for New Year's Day through 3 January.",
+          "zh": "内地股市因元旦休市，直至1月3日。"
+        },
+        "source": {
+          "label": "证券时报 2027休市",
+          "href": "https://www.stcn.com/xinpi/jg-detail.html?id=10140063"
+        }
+      },
+      {
+        "id": "hk-new-year-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "Hong Kong",
+        "category": "holiday",
+        "event": {
+          "en": "Hong Kong stock markets are closed for New Year's Day.",
+          "zh": "香港股市因元旦休市。"
+        },
+        "source": {
+          "label": "港交所 2026假期",
+          "href": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf"
+        }
+      },
+      {
+        "id": "us-new-year-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "US",
+        "category": "holiday",
+        "event": {
+          "en": "US stock markets are closed for New Year's Day.",
+          "zh": "美国股市因元旦休市。"
+        },
+        "source": {
+          "label": "纽约证券交易所休市",
+          "href": "https://www.nyse.com/trade/hours-calendars"
+        }
+      },
+      {
+        "id": "japan-new-year-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "Japan",
+        "category": "holiday",
+        "event": {
+          "en": "Tokyo markets are closed for New Year's Day.",
+          "zh": "东京市场因元旦休市。"
+        },
+        "source": {
+          "label": "日本交易所休市",
+          "href": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
+        }
+      },
+      {
+        "id": "chip-bill-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "US",
+        "category": "policy",
+        "themeId": "chip-controls",
+        "event": {
+          "en": "The US chip-export bill is set to become law.",
+          "zh": "美国芯片出口法案定于成为法律。"
+        },
+        "source": {
+          "label": "财新 12月28日芯片",
+          "href": "https://international.caixin.com/2026-12-28/102519445.html"
+        }
+      },
+      {
+        "id": "china-tariffs-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "China",
+        "category": "policy",
+        "event": {
+          "en": "China's lower provisional import tariffs on 936 items take effect.",
+          "zh": "中国对936项商品的进口暂定税率开始实施。"
+        },
+        "source": {
+          "label": "央视 12月29日关税",
+          "href": "https://news.cctv.com/2026/12/29/ARTIgYyYdjhkm1M5TXswkM6c261229.shtml"
+        }
+      },
+      {
+        "id": "copper-tariff-2027-01-01",
+        "date": "2027-01-01",
+        "timing": "all-day",
+        "region": "US",
+        "category": "policy",
+        "themeId": "copper-tariff",
+        "event": {
+          "en": "The 15% US tariff on refined copper imports takes effect.",
+          "zh": "美国对精炼铜进口征收的15%关税开始实施。"
+        },
+        "source": {
+          "label": "CNBC 12月31日美股",
+          "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        }
+      },
+      {
+        "id": "china-ratingdog-pmi-2027-01-04",
+        "date": "2027-01-04",
+        "timeBeijing": "09:45",
+        "region": "China",
+        "category": "data",
+        "themeId": "china-pmi",
+        "event": {
+          "en": "China publishes the December RatingDog manufacturing PMI.",
+          "zh": "中国公布12月RatingDog制造业PMI。"
+        },
+        "source": {
+          "label": "标普全球PMI日历",
+          "href": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates?language=en"
+        }
+      },
+      {
+        "id": "us-ism-mfg-2027-01-05",
+        "date": "2027-01-05",
+        "timeBeijing": "23:00",
+        "region": "US",
+        "category": "data",
+        "event": {
+          "en": "The US publishes the December ISM manufacturing PMI.",
+          "zh": "美国公布12月ISM制造业PMI。"
+        },
+        "source": {
+          "label": "ISM 2027日历",
+          "href": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+        }
+      },
+      {
+        "id": "china-ratingdog-services-2027-01-06",
+        "date": "2027-01-06",
+        "timeBeijing": "09:45",
+        "region": "China",
+        "category": "data",
+        "event": {
+          "en": "China publishes the December RatingDog services PMI.",
+          "zh": "中国公布12月RatingDog服务业PMI。"
+        },
+        "source": {
+          "label": "标普全球PMI日历",
+          "href": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates?language=en"
+        }
+      },
+      {
+        "id": "us-ism-svc-2027-01-07",
+        "date": "2027-01-07",
+        "timeBeijing": "23:00",
+        "region": "US",
+        "category": "data",
+        "event": {
+          "en": "The US publishes the December ISM services PMI.",
+          "zh": "美国公布12月ISM服务业PMI。"
+        },
+        "source": {
+          "label": "ISM 2027日历",
+          "href": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+        }
+      }
+    ]
+  },
+  "marketDashboard": {
+    "asOf": "2027-01-01T01:14:52.975Z",
+    "note": {
+      "en": "Equities, FX, gold futures, and Brent futures use the latest Yahoo daily bar; a session still open at the snapshot is intraday, not a close (Brent row is Yahoo BZ=F — not the same print as the CNBC settle); US Treasuries use the official daily yield curve (bp vs prior print); BTC is CoinGecko 24h change; funding compares adjacent OKX prints. Snapshot captured at generate time — not live on the page.",
+      "zh": "股票、外汇、黄金期货和布伦特期货采用 Yahoo 最近日线柱；快照时尚未收盘的时段是盘中，不是收盘（布伦特一行是 Yahoo BZ=F，与 CNBC 结算价不是同一报价）；美国国债采用官方日度收益率曲线（相对前值的基点）；比特币为 CoinGecko 的 24 小时变动；资金费率比较相邻的 OKX 报价。快照取自生成时点，不是本页实时行情。"
+    },
+    "groups": [
+      {
+        "id": "global-equities",
+        "title": "Global equities",
+        "rows": [
+          {
+            "id": "spx",
+            "asset": "S&P 500",
+            "latest": "7,265.61",
+            "change": "−0.90%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "Yahoo Finance (^GSPC)",
+              "href": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          },
+          {
+            "id": "nasdaq",
+            "asset": "Nasdaq Composite",
+            "latest": "24,493.17",
+            "change": "−0.96%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "Yahoo Finance (^IXIC)",
+              "href": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          },
+          {
+            "id": "vix",
+            "asset": "VIX",
+            "latest": "17.69",
+            "change": "+5.17%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "Yahoo Finance (^VIX)",
+              "href": "https://finance.yahoo.com/quote/%5EVIX/"
+            }
+          },
+          {
+            "id": "nikkei",
+            "asset": "Nikkei 225",
+            "latest": "61,060.46",
+            "change": "+0.50%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-30",
+            "source": {
+              "label": "Yahoo Finance (^N225)",
+              "href": "https://finance.yahoo.com/quote/%5EN225/"
+            }
+          },
+          {
+            "id": "kospi",
+            "asset": "Kospi",
+            "latest": "5,177.80",
+            "change": "−1.16%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-30",
+            "source": {
+              "label": "Yahoo Finance (^KS11)",
+              "href": "https://finance.yahoo.com/quote/%5EKS11/"
+            }
+          },
+          {
+            "id": "hsi",
+            "asset": "Hang Seng",
+            "latest": "22,773.48",
+            "change": "+0.22%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "Yahoo Finance (^HSI)",
+              "href": "https://finance.yahoo.com/quote/%5EHSI/"
+            }
+          },
+          {
+            "id": "hstech",
+            "asset": "Hang Seng Tech",
+            "latest": "3,528.55",
+            "change": "+0.09%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "Yahoo Finance (HSTECH.HK)",
+              "href": "https://finance.yahoo.com/quote/HSTECH.HK/"
+            }
+          },
+          {
+            "id": "shanghai",
+            "asset": "Shanghai Composite",
+            "latest": "3,610.97",
+            "change": "+0.76%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "Yahoo Finance (000001.SS)",
+              "href": "https://finance.yahoo.com/quote/000001.SS/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "us-treasuries",
+        "title": "US Treasuries",
+        "rows": [
+          {
+            "id": "us02y",
+            "asset": "US 2Y yield",
+            "latest": "4.98%",
+            "change": "+15.0 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us05y",
+            "asset": "US 5Y yield",
+            "latest": "5.04%",
+            "change": "+17.0 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us10y",
+            "asset": "US 10Y yield",
+            "latest": "5.21%",
+            "change": "+15.0 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us30y",
+            "asset": "US 30Y yield",
+            "latest": "5.59%",
+            "change": "+12.0 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fx-commodities-crypto",
+        "title": "FX / Commodities / Crypto",
+        "rows": [
+          {
+            "id": "usdjpy",
+            "asset": "USD/JPY",
+            "latest": "162.4270",
+            "change": "−0.19%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "Yahoo Finance (JPY=X)",
+              "href": "https://finance.yahoo.com/quote/JPY%3DX/"
+            }
+          },
+          {
+            "id": "usdcny",
+            "asset": "USD/CNY",
+            "latest": "6.7052",
+            "change": "+0.64%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "Yahoo Finance (CNY=X)",
+              "href": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          },
+          {
+            "id": "gold",
+            "asset": "Gold (futures)",
+            "latest": "$3,588.90",
+            "change": "+1.56%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "Yahoo Finance (GC=F)",
+              "href": "https://finance.yahoo.com/quote/GC%3DF/"
+            },
+            "contract": "2027-02",
+            "printNote": {
+              "en": "Yicai reported February gold futures settled at 3,591.10 dollars on 31 December. This row is the Yahoo GC=F bar.",
+              "zh": "第一财经报2月黄金期货12月31日结算价为3,591.10美元。这一行是Yahoo的GC=F行情。"
+            }
+          },
+          {
+            "id": "brent",
+            "asset": "Brent futures (Yahoo)",
+            "latest": "$90.26",
+            "change": "+3.71%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-31",
+            "source": {
+              "label": "Yahoo Finance (BZ=F)",
+              "href": "https://finance.yahoo.com/quote/BZ%3DF/"
+            },
+            "printNote": {
+              "en": "CNBC reported Brent settled at 90.33 dollars on 31 December. This row is the Yahoo BZ=F bar.",
+              "zh": "CNBC报布伦特12月31日结算价为90.33美元。这一行是Yahoo的BZ=F行情。"
+            }
+          },
+          {
+            "id": "btc",
+            "asset": "BTC/USD",
+            "latest": "$49,176",
+            "change": "−4.31%",
+            "changeDirection": "down",
+            "asOfDate": "2027-01-01",
+            "source": {
+              "label": "CoinGecko",
+              "href": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true"
+            },
+            "printNote": {
+              "en": "Cointelegraph reported bitcoin reached 51,648 dollars on 31 December, and Wallstreetcn reported it later near 49,400 dollars. This row is the CoinGecko quote.",
+              "zh": "Cointelegraph报比特币12月31日升至51,648美元，华尔街见闻报随后约49,400美元。这一行是CoinGecko行情。"
+            }
+          },
+          {
+            "id": "btc-funding",
+            "asset": "BTC funding rate",
+            "latest": "0.0042%",
+            "change": "−0.582 bp",
+            "changeDirection": "down",
+            "asOfDate": "2027-01-01",
+            "source": {
+              "label": "OKX funding API",
+              "href": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "slug": "2027-01-01"
+}
