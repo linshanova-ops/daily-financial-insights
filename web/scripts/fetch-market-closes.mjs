@@ -210,7 +210,7 @@ async function fetchBtcRow() {
     asOfDate,
     source: {
       label: "CoinGecko",
-      href: "https://www.coingecko.com/en/coins/bitcoin",
+      href: "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true",
     },
   };
 }
