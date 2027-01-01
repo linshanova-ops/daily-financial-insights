@@ -1,0 +1,1517 @@
+{
+  "date": "2026-12-02",
+  "title": {
+    "en": "Daily Financial Briefing",
+    "zh": "每日金融简报"
+  },
+  "spine": {
+    "en": "Chips Up, Oil Higher",
+    "zh": "芯片续涨与油价上行"
+  },
+  "coverageWindow": {
+    "en": "December 1–2, 2026",
+    "zh": "2026年12月1日至2日"
+  },
+  "publishedAt": "2026-12-02T01:16:39.301Z",
+  "marketTone": {
+    "en": "US stocks rose for a third day as chip shares led, and crude futures jumped on attacks against tankers in the Gulf.",
+    "zh": "美股连续第三天上涨，芯片股领涨。原油期货因波斯湾油轮遇袭而大涨。"
+  },
+  "keySources": [
+    {
+      "label": "CNBC live blog",
+      "href": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+      "books": [
+        "us-equities"
+      ],
+      "influence": {
+        "en": "CNBC live blog. Tuesday's closes for the Dow, the S&P 500, and the Nasdaq.",
+        "zh": "CNBC 直播。道指、标普500和纳斯达克的周二收盘。"
+      }
+    },
+    {
+      "label": "CNBC 12月1日原油",
+      "href": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+      "books": [
+        "commodities"
+      ],
+      "influence": {
+        "en": "CNBC (1 December). Tuesday's Brent and WTI settles after attacks on tankers in the Gulf.",
+        "zh": "CNBC（12月1日）。波斯湾油轮遇袭之后，布伦特和WTI的周二结算。"
+      }
+    },
+    {
+      "label": "CNBC 12月1日职位",
+      "href": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "CNBC (1 December). October job openings, the highest since May 2024.",
+        "zh": "CNBC（12月1日）。10月职位空缺，为2024年5月以来最高。"
+      }
+    },
+    {
+      "label": "美国财政部 12月1日",
+      "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "US Treasury daily par yields (1 December). The two-year and the 10-year.",
+        "zh": "美国财政部日度面值收益率（12月1日）。2年期和10年期。"
+      }
+    },
+    {
+      "label": "欧盟统计局 12月1日",
+      "href": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "Eurostat (1 December). The November inflation flash, core inflation, and energy inflation.",
+        "zh": "欧盟统计局（12月1日）。11月通胀初值、核心通胀和能源通胀。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月2日早餐",
+      "href": "https://wallstreetcn.com/articles/3787131",
+      "books": [
+        "asia-equities",
+        "fx",
+        "rates",
+        "commodities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn breakfast (2 December). Tuesday's mainland and Hong Kong closes, the yen, the manufacturing index, and Nomura on the Bank of Japan.",
+        "zh": "华尔街见闻早餐（12月2日）。周二内地和香港收盘、日元、制造业指数，以及野村对日本央行的看法。"
+      }
+    },
+    {
+      "label": "第一财经 12月1日逆回购",
+      "href": "https://www.yicai.com/news/103461141.html",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "Yicai (1 December). Monday's overnight reverse repo and the 1.25% rate.",
+        "zh": "第一财经（12月1日）。周一隔夜逆回购和1.25%的利率。"
+      }
+    },
+    {
+      "label": "中国金融信息网 12月1日",
+      "href": "https://www.cnfin.com/yw-lb/detail/20261201/4503033_1.html",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "China Financial Information Network (1 December). The overnight reverse repo, the amount maturing, and the net injection.",
+        "zh": "中国金融信息网（12月1日）。隔夜逆回购、到期量和净投放。"
+      }
+    },
+    {
+      "label": "律动 12月1日",
+      "href": "https://www.theblockbeats.info/flash/380278",
+      "books": [
+        "crypto"
+      ],
+      "influence": {
+        "en": "BlockBeats (1 December). Wintermute on a fifth week of bitcoin fund outflows.",
+        "zh": "律动（12月1日）。Wintermute谈比特币基金连续第五周净流出。"
+      }
+    },
+    {
+      "label": "CICC 11月1日",
+      "href": "http://mp.weixin.qq.com/s?__biz=Mzg4OTY5NzE3Ng==&mid=2247512885&idx=1&sn=b7fe570659b34898f6a8f88c88bd289c",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "CICC FX monthly (1 November). High energy prices and a December ECB rate increase.",
+        "zh": "中金外汇月报（11月1日）。能源价格偏高，以及欧洲央行12月加息。"
+      }
+    },
+    {
+      "label": "美联储日程",
+      "href": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "Federal Reserve calendar. The December meeting runs 8-9 December, and the decision is due at 03:00 Beijing on 10 December.",
+        "zh": "美联储日程。12月会议在12月8日至9日，决定在北京时间12月10日03:00。"
+      }
+    },
+    {
+      "label": "彭博财经早茶 Dec 2",
+      "href": "https://www.bloomberg.com/asia",
+      "books": [
+        "us-equities",
+        "rates",
+        "fx",
+        "commodities",
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Markets Daily China (2 December). Markets at a glance, the international and China desk items, and the inflation chart.",
+        "zh": "财经早茶（12月2日）。市场一览、国际要闻、大中华，以及通胀图。"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "id": "bloomberg-chart-of-day",
+      "title": {
+        "en": "Euro-area inflation slowed for the first time in five months",
+        "zh": "欧元区通胀五个月来第一次放缓"
+      },
+      "kind": "insight",
+      "imageSrc": "/inbox-charts/bloomberg-2026-12-02.png",
+      "imageSrcEn": "/inbox-charts/bloomberg-2026-12-02-en.png",
+      "analysis": {
+        "en": "The headline line turns down at the right-hand edge after rising through the autumn, and the core line stays closer to the 2% goal. Eurostat's flash puts November headline inflation at 3.7% after 4.0% in October, core inflation at 2.4% after 2.6%, and energy inflation at 18.1% after 21.0%. A slower headline that remains far above the goal, with energy still the fast part of the basket, leaves European government bond yields open to another rate increase.",
+        "zh": "整体通胀线在秋季一路走高之后，在右端转而下行，核心线则更靠近2%的目标。欧盟统计局初值：11月整体通胀为3.7%，10月为4.0%，核心通胀为2.4%，10月为2.6%，能源通胀为18.1%，10月为21.0%。整体读数放缓了，但仍远高于目标，能源仍是篮子里涨得快的部分，欧洲国债收益率仍面对再次加息。"
+      },
+      "source": {
+        "label": "彭博财经早茶 Dec 2",
+        "href": "https://www.bloomberg.com/asia"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        },
+        {
+          "label": "欧盟统计局 12月1日",
+          "href": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "text": {
+        "en": "The S&P 500 rose 0.81% to 7,404.20, the Nasdaq rose 1.31% to 24,800.05, and the Dow rose 0.22% to 50,935.33 on Tuesday, CNBC reported.",
+        "zh": "CNBC：标普500周二上涨0.81%至7,404.20，纳斯达克上涨1.31%至24,800.05，道指上涨0.22%至50,935.33。"
+      },
+      "sources": [
+        {
+          "label": "CNBC live blog",
+          "href": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Brent crude futures settled 4.35 dollars higher, or 4.81%, at 94.79 dollars a barrel, and West Texas Intermediate crude gained 4.01 dollars, or 4.87%, to 86.41 dollars, CNBC reported.",
+        "zh": "CNBC：布伦特原油期货结算上涨4.35美元，涨幅4.81%，至每桶94.79美元；西得克萨斯中质原油上涨4.01美元，涨幅4.87%，至86.41美元。"
+      },
+      "sources": [
+        {
+          "label": "CNBC 12月1日原油",
+          "href": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html"
+        },
+        {
+          "label": "华尔街见闻 12月2日早餐",
+          "href": "https://wallstreetcn.com/articles/3787131"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Treasury par curve on 1 December put the two-year yield at 4.84% and the 10-year yield at 5.06%.",
+        "zh": "美国财政部日度面值曲线：12月1日2年期收益率为4.84%，10年期为5.06%。"
+      },
+      "sources": [
+        {
+          "label": "美国财政部 12月1日",
+          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Eurostat's flash put euro-area inflation at 3.7% in November after 4.0% in October, with core inflation at 2.4% after 2.6% and energy inflation at 18.1% after 21.0%.",
+        "zh": "欧盟统计局初值：11月欧元区通胀为3.7%，10月为4.0%，核心通胀为2.4%，10月为2.6%，能源通胀为18.1%，10月为21.0%。"
+      },
+      "sources": [
+        {
+          "label": "欧盟统计局 12月1日",
+          "href": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+        }
+      ]
+    }
+  ],
+  "signal": {
+    "en": "US stocks rose for a third day as chip shares led, and the 10-year Treasury yield was 5.06% on 1 December. Crude futures jumped on attacks in the Gulf, and euro-area inflation slowed to 3.7% while staying well above 2%.",
+    "zh": "美股连续第三天上涨，芯片股领涨，12月1日10年期美国国债收益率为5.06%。原油期货因波斯湾遇袭而大涨。欧元区通胀放缓至3.7%，仍明显高于2%。"
+  },
+  "watch": {
+    "en": "Lagarde speaks at 16:40 Beijing. Euro-area unemployment is at 18:00. US ADP employment is at 21:15. US crude inventories are at 23:30. The Fed decision is due at 03:00 Beijing on 10 December.",
+    "zh": "拉加德在北京时间16:40讲话。欧元区失业率在18:00。美国ADP就业在21:15。美国原油库存在23:30。美联储决定在北京时间12月10日03:00。"
+  },
+  "themeCards": [
+    {
+      "id": "us-ai-rebound",
+      "title": {
+        "en": "Chip shares rose for a third day after the closed-door hearing",
+        "zh": "闭门听证之后，芯片股连涨第三天"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "US stocks",
+          "zh": "美股"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "The S&P 500 rose 0.81% to 7,404.20, the Nasdaq rose 1.31% to 24,800.05, and the Dow rose 0.22% to 50,935.33 on Tuesday, CNBC reported.",
+        "zh": "CNBC：标普500周二上涨0.81%至7,404.20，纳斯达克上涨1.31%至24,800.05，道指上涨0.22%至50,935.33。"
+      },
+      "factSources": [
+        {
+          "label": "CNBC live blog",
+          "href": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        }
+      ],
+      "mechanism": {
+        "en": "A third straight day of gains in chip shares, after a closed-door hearing, means the rebound did not need a quiet session. UBS (2 December): hedge-fund short positions are crowded, so a further rise in US stocks can draw covering. US stocks are the market that covering would reach.",
+        "zh": "闭门听证之后芯片股连涨第三天，说明这轮上涨并不需要一个安静的交易日。瑞银（12月2日）：对冲基金的空头仓位已经很挤，美股若再涨，可能引出回补。美股是这轮回补会落到的市场。"
+      }
+    },
+    {
+      "id": "oil",
+      "title": {
+        "en": "Gulf tanker attacks lifted crude after November's drop",
+        "zh": "波斯湾油轮遇袭，原油在11月下跌之后上涨"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "Crude",
+          "zh": "原油"
+        },
+        {
+          "en": "European bonds",
+          "zh": "欧洲国债"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "Brent crude futures settled 4.35 dollars higher, or 4.81%, at 94.79 dollars a barrel on Tuesday, and West Texas Intermediate crude gained 4.01 dollars, or 4.87%, to 86.41 dollars, CNBC reported.",
+        "zh": "CNBC：布伦特原油期货周二结算上涨4.35美元，涨幅4.81%，至每桶94.79美元；西得克萨斯中质原油上涨4.01美元，涨幅4.87%，至86.41美元。"
+      },
+      "factSources": [
+        {
+          "label": "CNBC 12月1日原油",
+          "href": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html"
+        },
+        {
+          "label": "华尔街见闻 12月2日早餐",
+          "href": "https://wallstreetcn.com/articles/3787131"
+        }
+      ],
+      "mechanism": {
+        "en": "Attacks on tankers in the Gulf were large enough to lift crude after November's monthly drop. 财经早茶 (2 December): those attacks outweighed worry about a surplus and pushed German government bond prices to their biggest drop since September. Crude and German government bonds are the markets those attacks moved.",
+        "zh": "波斯湾油轮遇袭的冲击，已经大到让原油在11月下跌之后上涨。财经早茶（12月2日）：这些袭击盖过了供应过剩的担忧，并推动德国国债创下9月以来最大跌幅。原油和德国国债是这些袭击推动的市场。"
+      }
+    },
+    {
+      "id": "fed-hike",
+      "title": {
+        "en": "Strong factory and hiring data landed on a higher Treasury curve",
+        "zh": "工厂和招聘数据偏强，美国国债收益率走高"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "Treasuries",
+          "zh": "美国国债"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "The Treasury par curve on 1 December put the two-year yield at 4.84% and the 10-year yield at 5.06%. The ISM manufacturing index was 55.4% in November after 55.5% in October, above a 55.0% forecast, 华尔街见闻 reported, and job openings were 7.74 million in October, the highest since May 2024, CNBC reported.",
+        "zh": "美国财政部日度面值曲线：12月1日2年期收益率为4.84%，10年期为5.06%。华尔街见闻：11月ISM制造业指数为55.4%，10月为55.5%，高于55.0%的预测。CNBC：10月职位空缺为774万个，是2024年5月以来最高。"
+      },
+      "factSources": [
+        {
+          "label": "美国财政部 12月1日",
+          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+        },
+        {
+          "label": "华尔街见闻 12月2日早餐",
+          "href": "https://wallstreetcn.com/articles/3787131"
+        },
+        {
+          "label": "CNBC 12月1日职位",
+          "href": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+        }
+      ],
+      "mechanism": {
+        "en": "A manufacturing sector that is still expanding, with more open jobs, gives Treasury prices a reason to stay heavy. Apollo (2 December): US inflation has already peaked, and a December rate increase would be a mistake. Treasury yields are the rates that argument is about.",
+        "zh": "制造业仍在扩张，职位空缺也更多，国债价格因此有理由承压。Apollo（12月2日）：美国通胀已经见顶，12月加息将是一个错误。美国国债收益率是这番判断对应的利率。"
+      }
+    },
+    {
+      "id": "ecb-hike",
+      "title": {
+        "en": "Euro-area inflation slowed and is still far above the target",
+        "zh": "欧元区通胀放缓，仍远高于目标"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "European bonds",
+          "zh": "欧洲国债"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "Eurostat's flash estimate put euro-area inflation at 3.7% in November, down from 4.0% in October. Core inflation was 2.4% after 2.6%, and energy inflation was 18.1% after 21.0%.",
+        "zh": "欧盟统计局初值：11月欧元区通胀为3.7%，10月为4.0%。核心通胀为2.4%，此前为2.6%，能源通胀为18.1%，此前为21.0%。"
+      },
+      "factSources": [
+        {
+          "label": "欧盟统计局 12月1日",
+          "href": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+        }
+      ],
+      "mechanism": {
+        "en": "The first slower headline in five months still sits well above the 2% target, and energy is still the fast component. CICC (1 November): energy prices that stay high continue to support expectations of a December rate increase. European government bonds are the rates that increase would move.",
+        "zh": "五个月来第一次放缓的整体通胀，仍明显高于2%的目标，能源仍是涨得快的部分。中金（11月1日）：能源价格若维持高位，会继续支持12月加息的预期。欧洲国债是这次加息会碰到的利率。"
+      }
+    },
+    {
+      "id": "boj-hike",
+      "title": {
+        "en": "The yen weakened past 160 per dollar as hike odds recovered",
+        "zh": "日元兑美元弱过160，加息概率回升"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Yen",
+          "zh": "日元"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "The dollar rose to 160.84 yen, 华尔街见闻 reported. Nomura said the priced chance of a December Bank of Japan rate increase had recovered to 87% from 53% on 26 November.",
+        "zh": "华尔街见闻：美元兑日元升至160.84。野村称，12月日本央行加息的定价概率已从11月26日的53%回升至87%。"
+      },
+      "factSources": [
+        {
+          "label": "华尔街见闻 12月2日早餐",
+          "href": "https://wallstreetcn.com/articles/3787131"
+        }
+      ],
+      "mechanism": {
+        "en": "A yen weaker than 160 per dollar is the level where traders look for official buying of the yen. Nomura (2 December): unless a major financial shock hits, the Bank of Japan can raise rates in December. The yen is the currency that chance moves.",
+        "zh": "日元弱过1美元兑160，是交易员留意官方买入日元的位置。野村（12月2日）：除非出现重大金融冲击，日本央行可以在12月加息。日元是这个概率对应的货币。"
+      }
+    },
+    {
+      "id": "china-equity-support",
+      "title": {
+        "en": "Authorities told funds not to sell into Tuesday's drop",
+        "zh": "有关部门提示机构，不要在周二的下跌里大举卖出"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "China equities",
+          "zh": "中国股市"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "The Shanghai Composite fell 0.58% to 3653.22 on Tuesday, the ChiNext fell 2.88% to 2469.09, the Hang Seng fell 0.44% to 22800.89, and the Hang Seng Tech Index fell 2.31% to 3587.07, 华尔街见闻 reported. Authorities told quant funds, insurers, and other managers to avoid heavy net selling, 财经早茶 reported.",
+        "zh": "华尔街见闻：上证指数周二下跌0.58%至3653.22，创业板指下跌2.88%至2469.09，恒生指数下跌0.44%至22800.89，恒生科技指数下跌2.31%至3587.07。财经早茶：有关部门提示量化、保险和其他资管机构避免大举净卖出。"
+      },
+      "factSources": [
+        {
+          "label": "华尔街见闻 12月2日早餐",
+          "href": "https://wallstreetcn.com/articles/3787131"
+        },
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "Tuesday's drop is the session the warning was aimed at. 财经早茶 (2 December): the instruction was to avoid heavy net selling after the market fell. Chinese equities are the market that instruction reaches.",
+        "zh": "周二的下跌，就是这则提示对着的那一天。财经早茶（12月2日）：指示是在市场下跌之后避免大举净卖出。中国股市是这则指示到达的市场。"
+      }
+    },
+    {
+      "id": "china-liquidity",
+      "title": {
+        "en": "The central bank added overnight cash at an unchanged rate",
+        "zh": "央行以不变利率净投放隔夜资金"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "China rates",
+          "zh": "中国利率"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "The People's Bank of China conducted CNY1397bn (13970亿元) of overnight reverse repos on 1 December at 1.25%, against CNY1083.5bn (10835亿元) maturing, for a net injection of CNY313.5bn (3135亿元), China Financial Information Network reported.",
+        "zh": "中国金融信息网：央行12月1日开展13970亿元隔夜逆回购，利率1.25%，当日有10835亿元到期，净投放3135亿元，也就是CNY1397bn、CNY1083.5bn和CNY313.5bn。"
+      },
+      "factSources": [
+        {
+          "label": "中国金融信息网 12月1日",
+          "href": "https://www.cnfin.com/yw-lb/detail/20261201/4503033_1.html"
+        },
+        {
+          "label": "第一财经 12月1日逆回购",
+          "href": "https://www.yicai.com/news/103461141.html"
+        }
+      ],
+      "mechanism": {
+        "en": "Adding cash at the same 1.25% overnight rate keeps funding available as December starts. China Financial Information Network (1 December): short-end repo rates fell after the injection. China rates are the market this add reaches.",
+        "zh": "以同样的1.25%隔夜利率投放资金，12月开始时资金仍然够用。中国金融信息网（12月1日）：投放之后短端回购利率下行。中国利率是这次投放到达的市场。"
+      }
+    },
+    {
+      "id": "btc-drawdown",
+      "title": {
+        "en": "Bitcoin funds kept seeing outflows while US stocks rose",
+        "zh": "美股上涨时，比特币基金仍在流出"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Bitcoin",
+          "zh": "比特币"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "US spot bitcoin ETFs have seen net outflows for a fifth straight week, and November's outflow set a record, BlockBeats reported, citing Wintermute.",
+        "zh": "律动引述Wintermute：美国现货比特币ETF已连续第五周净流出，11月流出规模创纪录。"
+      },
+      "factSources": [
+        {
+          "label": "律动 12月1日",
+          "href": "https://www.theblockbeats.info/flash/380278"
+        }
+      ],
+      "mechanism": {
+        "en": "Bitcoin stayed on the defensive while US technology shares rose. Wintermute (1 December): without fresh money from funds and stablecoins, a further dip is still a risk. Bitcoin is the asset that risk sits on.",
+        "zh": "美国科技股上涨时，比特币仍处在防守。Wintermute（12月1日）：基金和稳定币没有新的资金进来，价格仍有再下一档的风险。比特币是这个风险落在上面的资产。"
+      }
+    }
+  ],
+  "marketOverview": {
+    "items": [
+      {
+        "label": {
+          "en": "US stocks",
+          "zh": "美国股市"
+        },
+        "text": {
+          "en": "The S&P 500 rose for a third straight day, and chip shares including Nvidia were strong.",
+          "zh": "标普500指数三连涨，包括英伟达在内的芯片股表现强劲。"
+        }
+      },
+      {
+        "label": {
+          "en": "China ADRs",
+          "zh": "中概股"
+        },
+        "text": {
+          "en": "The Nasdaq Golden Dragon China Index was roughly flat, and Nio and JD were the biggest drags.",
+          "zh": "金龙中国指数基本持平，蔚来和京东对指数拖累最大。"
+        }
+      },
+      {
+        "label": {
+          "en": "US Treasuries",
+          "zh": "美国债市"
+        },
+        "text": {
+          "en": "Treasury prices kept the morning's decline as a three-day rise in stocks lifted appetite for risk.",
+          "zh": "国债维持早盘跌势，股市三连涨提振了市场风险偏好。"
+        }
+      },
+      {
+        "label": {
+          "en": "FX",
+          "zh": "外汇市场"
+        },
+        "text": {
+          "en": "Strong data pushed the Bloomberg dollar index to another 20-month high, and the yen weakened past 160 per dollar.",
+          "zh": "强劲经济数据推动彭博美元指数续创20个月新高，日元兑美元跌破160。"
+        }
+      },
+      {
+        "label": {
+          "en": "Europe",
+          "zh": "欧洲股债"
+        },
+        "text": {
+          "en": "The jump in oil pushed German government bonds to their biggest drop since September. European stocks rose for a fourth day, led by miners and energy shares.",
+          "zh": "油价飙升推动德国国债创9月以来最大跌幅。欧洲股市连续第四日上涨，矿业股和能源股领涨。"
+        }
+      },
+      {
+        "label": {
+          "en": "Energy",
+          "zh": "能源"
+        },
+        "text": {
+          "en": "Crude futures jumped as attacks on tankers in the Gulf kept increasing and outweighed worry about a surplus.",
+          "zh": "原油期货大涨，波斯湾油轮遇袭事件不断增加，盖过供应过剩担忧。"
+        }
+      },
+      {
+        "label": {
+          "en": "Metals",
+          "zh": "金属"
+        },
+        "text": {
+          "en": "London nickel rose after a report that Indonesia plans to cut nickel ore output next year to lift the price. Expectations of a Federal Reserve rate increase weighed on gold.",
+          "zh": "伦敦期镍上涨，印尼据报计划明年降低镍矿产量以提振价格。美联储加息预期拖累金价下跌。"
+        }
+      }
+    ],
+    "source": {
+      "label": "彭博 Markets Daily China / 财经早茶",
+      "href": "https://www.bloomberg.com/asia"
+    }
+  },
+  "globalRegime": {
+    "en": "US stocks rose for a third day as chip shares led, and the 10-year yield was 5.06% on 1 December. Crude jumped on tanker attacks in the Gulf. Euro-area inflation slowed to 3.7% and is still far above 2%.",
+    "zh": "美股连续第三天上涨，芯片股领涨，12月1日10年期收益率为5.06%。原油因波斯湾油轮遇袭而大涨。欧元区通胀放缓至3.7%，仍远高于2%。"
+  },
+  "globalChanged": [
+    {
+      "text": {
+        "en": "Jensen Huang told members of Congress he had not given Alice Huang sensitive information, and that Nvidia had followed export-control and national-security laws, 财经早茶 reported.",
+        "zh": "财经早茶：黄仁勋在闭门听证会上向美国国会议员表示，他没有向Alice Huang提供过敏感信息，英伟达遵守了出口管制和国家安全法律。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A US senator said the Commerce Department appeared not to be enforcing chip export controls on China. Secretary Lutnick declined to attend the Nvidia hearing, and Secretary Rubio said the possible diversion of advanced Nvidia chips to China should be investigated, 财经早茶 reported.",
+        "zh": "财经早茶：美国参议员称商务部似乎未执行对华芯片出口管制，部长卢特尼克拒绝出席有关英伟达的听证会，国务卿卢比奥表示应该调查英伟达高端芯片被转运至中国的问题。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Trump praised Huang's testimony and urged lawmakers to let him get back to work. He has privately raised a government stake in Nvidia but has not put that idea to the company, 财经早茶 reported.",
+        "zh": "财经早茶：特朗普称赞黄仁勋的证词，敦促议员让他回去忙正事。特朗普曾私下提出入股英伟达的可能性，但尚未直接向该公司提出。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "At its GTC event Nvidia showed a data-center computer designed for space and announced a push for manufacturing in the United States, 财经早茶 reported.",
+        "zh": "财经早茶：英伟达在GTC大会上展示专为外太空设计的数据中心计算机，并宣布了一项促进美国本土制造的举措。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Nvidia's chief financial officer played down the export-control risk, said momentum was intact after the recent turmoil, and said chip demand still exceeds supply, 财经早茶 reported.",
+        "zh": "财经早茶：英伟达首席财务官淡化出口管制风险，称公司发展势头未受近期动荡影响，芯片需求仍然超过供应。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The yen weakened past 160 per dollar, the weakest since July, and traders are watching for intervention, 财经早茶 reported.",
+        "zh": "财经早茶：日元兑美元跌破160，至7月以来最低，交易员密切关注东京当局干预汇市的可能性。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Chuck Schumer was re-elected Senate Democratic leader, defeating a progressive challenger, 财经早茶 reported.",
+        "zh": "财经早茶：舒默连任美国参议院民主党领袖，击败了主张以更强硬姿态对抗特朗普的进步派挑战者。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "US manufacturing kept expanding in November as new orders and hiring picked up, and October job openings rose to the highest in more than two years while layoffs fell, 财经早茶 reported.",
+        "zh": "财经早茶：得益于新订单和招聘回升，美国制造业11月延续扩张，10月职位空缺升至两年多来最高，裁员减少。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The ISM manufacturing index was 55.4% in November after 55.5% in October, above a 55.0% forecast, 华尔街见闻 reported. Job openings were 7.74 million in October, the highest since May 2024, CNBC reported.",
+        "zh": "华尔街见闻：11月ISM制造业指数为55.4%，10月为55.5%，高于55.0%的预测。CNBC：10月职位空缺为774万个，是2024年5月以来最高。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月2日早餐",
+          "href": "https://wallstreetcn.com/articles/3787131"
+        },
+        {
+          "label": "CNBC 12月1日职位",
+          "href": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The US population may fall this year for the first time, earlier than previously expected, because of immigration policy, 财经早茶 reported.",
+        "zh": "财经早茶：受移民政策影响，今年美国人口可能出现历史上首次下降，比此前预期的时间更早。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Amazon plans to raise 13 billion dollars by selling a three-year convertible preferred, which would be the largest plain convertible issue this year, 财经早茶 reported.",
+        "zh": "财经早茶：亚马逊拟通过发售3年期可转换优先债券筹集130亿美元，将成为今年规模最大的普通可转债发行。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Amazon will launch a faster AI chip and compete with Cerebras, 财经早茶 reported.",
+        "zh": "财经早茶：亚马逊将推出一款速度更快的AI芯片，与Cerebras展开竞争。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Information reported that OpenAI's cash use sped up in the second half and is expected to reach 45 billion dollars this year, 财经早茶 reported.",
+        "zh": "财经早茶引述The Information：OpenAI的现金消耗在下半年急剧加速，预计今年全年达到450亿美元。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Apollo's chief economist said US inflation has peaked and that a December rate increase would be a mistake, 财经早茶 reported.",
+        "zh": "财经早茶：Apollo首席经济学家表示，美国通胀已经见顶，美联储12月加息将酿成大错。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Euro-area inflation slowed in November for the first time in five months, and that may not be enough to stop a further ECB rate increase, 财经早茶 reported.",
+        "zh": "财经早茶：11月欧元区通胀五个月来首次放缓，但可能仍不足以阻止欧洲央行进一步加息。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Eurostat's flash put euro-area inflation at 3.7% in November after 4.0% in October, with core inflation at 2.4% after 2.6% and energy inflation at 18.1% after 21.0%.",
+        "zh": "欧盟统计局初值：11月欧元区通胀为3.7%，10月为4.0%，核心通胀为2.4%，10月为2.6%，能源通胀为18.1%，10月为21.0%。"
+      },
+      "sources": [
+        {
+          "label": "欧盟统计局 12月1日",
+          "href": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The World Economic Forum is set to loosen its term rules, and Christine Lagarde, who is due to leave the ECB, could be named chair this week, 财经早茶 reported.",
+        "zh": "财经早茶：世界经济论坛将松绑任期规定，即将卸任欧洲央行行长的拉加德有望本周获任命为主席。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Israeli opposition leader Eisenkot held a first call with Trump and pledged to strengthen the alliance, 财经早茶 reported.",
+        "zh": "财经早茶：以色列反对党领导人艾森科特与特朗普进行首次通话，承诺加强两国联盟。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Warren Buffett, honorary chairman of Berkshire Hathaway, died on 1 December at the age of 96, 财经早茶 reported.",
+        "zh": "财经早茶：柏克夏名誉董事长沃伦·巴菲特12月1日逝世，享年96岁。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "LME copper rose 170 dollars to 12265 dollars a tonne, 华尔街见闻 reported.",
+        "zh": "华尔街见闻：伦铜上涨170美元，至每吨12265美元。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月2日早餐",
+          "href": "https://wallstreetcn.com/articles/3787131"
+        }
+      ]
+    }
+  ],
+  "globalImplies": [
+    {
+      "text": {
+        "en": "If attacks on Gulf tankers continue, crude can stay above the levels left by November's drop.",
+        "zh": "若波斯湾油轮遇袭继续，原油可能维持在11月下跌之后的更高位置。"
+      }
+    },
+    {
+      "text": {
+        "en": "If the 10-year yield stays at 5.06% while factories keep expanding, a December rate increase remains the path the data describe.",
+        "zh": "若10年期收益率维持在5.06%，同时工厂继续扩张，12月加息仍是这组数据描述的路径。"
+      }
+    },
+    {
+      "text": {
+        "en": "If the yen stays weaker than 160 per dollar, traders can keep looking for official buying of the yen.",
+        "zh": "若日元继续弱于1美元兑160，交易员可能继续留意官方买入日元。"
+      }
+    }
+  ],
+  "globalTensions": {
+    "en": "US stocks and crude rose together, while the yen weakened past 160 per dollar and bitcoin funds were still seeing outflows. Euro-area inflation slowed to 3.7%, and oil still pushed German government bond prices down.",
+    "zh": "美股和原油一起上涨，日元弱过1美元兑160，比特币基金仍在流出。欧元区通胀放缓至3.7%，油价仍推动德国国债价格下跌。"
+  },
+  "chinaStance": {
+    "en": "Authorities told funds and insurers to avoid heavy net selling after Tuesday's drop in mainland and Hong Kong shares. The central bank added overnight cash at an unchanged 1.25% rate, and the RatingDog manufacturing index stayed in expansion at 51.6.",
+    "zh": "有关部门在内地和香港股市周二下跌之后，提示基金和保险机构避免大举净卖出。央行以不变的1.25%利率净投放隔夜资金。RatingDog制造业指数维持扩张，为51.6。"
+  },
+  "chinaChanged": [
+    {
+      "text": {
+        "en": "In recent weeks authorities told quant funds, insurers, and other asset managers to avoid heavy stock selling, 财经早茶 reported.",
+        "zh": "财经早茶：近几周有关部门接连向量化机构、保险机构及其他资产管理机构发出提示，要求避免大举卖出股票。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The National Radio and Television Administration will tighten rules on online micro-dramas, curb vulgar content, and require platforms to drop watch-for-cash rewards by year-end, 财经早茶 reported.",
+        "zh": "财经早茶：广电总局将加强网络微短剧监管，纠治低俗内容，要求各平台年底前取消看剧送现金功能。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "US senators said a bill to bar Chinese connected cars from the US market is expected to get a vote next week and has broad Senate support, 财经早茶 reported.",
+        "zh": "财经早茶：美国参议员表示，禁止中国网联汽车进入美国市场的法案预计下周表决，该法案在参议院获得广泛支持。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "China's commerce ministry rejected a US government business-risk advisory on China and said the US restrictions hurt companies, 财经早茶 reported.",
+        "zh": "财经早茶：中国商务部驳斥美国政府机构的涉华商业风险提示，指责美方限制措施损害企业利益。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Nomura expects the yuan to rise further and said the authorities may allow a gain of as much as 10% against the dollar, 财经早茶 reported.",
+        "zh": "财经早茶：野村看好人民币进一步升值，认为当局有可能允许人民币兑美元最多上涨10%。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "China will extend unilateral visa-free entry for 49 countries, including France, Japan, and the United Kingdom, through 31 December 2028, 财经早茶 reported.",
+        "zh": "财经早茶：中国将对法国、日本、英国等49国的单方面免签政策延长至2028年12月31日。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Standard Chartered cut its 2027 China growth forecast, citing a slower global AI investment cycle and soft domestic demand, 财经早茶 reported.",
+        "zh": "财经早茶：渣打下调中国2027年增长预期，理由是全球AI投资周期可能放缓，国内需求持续疲软。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Youibot Robotics is seeking a Hong Kong IPO and aims to start the share sale before year-end, 财经早茶 reported.",
+        "zh": "财经早茶：优艾智合机器人寻求香港IPO，计划在年底前启动股票发行。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Reuters reported that China tested a new space weapon in Earth orbit in October, which alarmed US officials, 财经早茶 reported.",
+        "zh": "财经早茶引述路透：中国10月在地球轨道上测试了新太空武器，引起美国官员警觉。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "China's RatingDog manufacturing PMI was 51.6 in November, a twelfth month of expansion, and business confidence rose to a seven-month high, 华尔街见闻 reported.",
+        "zh": "华尔街见闻：中国11月RatingDog制造业PMI为51.6，连续第12个月处于扩张区间，企业信心升至七个月高点。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月2日早餐",
+          "href": "https://wallstreetcn.com/articles/3787131"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The People's Bank of China conducted CNY1397bn (13970亿元) of overnight reverse repos on 1 December at 1.25%, against CNY1083.5bn (10835亿元) maturing, for a net injection of CNY313.5bn (3135亿元), China Financial Information Network reported.",
+        "zh": "中国金融信息网：央行12月1日开展13970亿元隔夜逆回购，利率1.25%，当日有10835亿元到期，净投放3135亿元，也就是CNY1397bn、CNY1083.5bn和CNY313.5bn。"
+      },
+      "sources": [
+        {
+          "label": "中国金融信息网 12月1日",
+          "href": "https://www.cnfin.com/yw-lb/detail/20261201/4503033_1.html"
+        },
+        {
+          "label": "第一财经 12月1日逆回购",
+          "href": "https://www.yicai.com/news/103461141.html"
+        }
+      ]
+    }
+  ],
+  "chinaImplies": [
+    {
+      "text": {
+        "en": "If the instruction not to sell heavily is followed, Tuesday's drop in mainland and Hong Kong shares can meet official buying interest.",
+        "zh": "若避免大举卖出的提示被执行，内地和香港股市周二的下跌可能遇到官方希望看到的买盘。"
+      }
+    },
+    {
+      "text": {
+        "en": "If the 1.25% overnight rate stays the anchor, short-end funding can keep easing after the net injection.",
+        "zh": "若1.25%的隔夜利率继续作为锚，短端资金在净投放之后可以继续松一点。"
+      }
+    },
+    {
+      "text": {
+        "en": "If the RatingDog index stays at 51.6, factory activity is still expanding even while share prices fell.",
+        "zh": "若RatingDog指数维持在51.6，工厂活动仍在扩张，即便股价下跌。"
+      }
+    }
+  ],
+  "chinaDivergences": {
+    "en": "Mainland and Hong Kong shares fell on Tuesday, while the RatingDog manufacturing index stayed in expansion at 51.6 and the central bank added overnight cash. Authorities told funds not to sell into that drop.",
+    "zh": "内地和香港股市周二下跌，RatingDog制造业指数仍处在51.6的扩张区间，央行净投放了隔夜资金。有关部门提示机构不要在这次下跌里卖出。"
+  },
+  "signals": [],
+  "watchItems": [],
+  "eventCalendar": {
+    "windowStart": "2026-12-02",
+    "windowEnd": "2026-12-11",
+    "note": {
+      "en": "Dates run from this briefing, 2 December, through next Friday, 11 December. Rows marked China are mainland China only. The Federal Reserve meets on 8-9 December, and the decision is due at 03:00 Beijing on 10 December.",
+      "zh": "日期从本期简报的12月2日到下周五12月11日。标为中国的，只包括中国内地。美联储在12月8日至9日开会，决定在北京时间12月10日03:00。"
+    },
+    "events": [
+      {
+        "id": "lagarde-2026-12-02",
+        "date": "2026-12-02",
+        "timeBeijing": "16:40",
+        "region": "EU",
+        "category": "central-bank",
+        "event": {
+          "en": "ECB president Christine Lagarde speaks",
+          "zh": "欧洲央行行长拉加德讲话"
+        },
+        "themeId": "ecb-hike",
+        "source": {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "euro-unemployment-2026-12-02",
+        "date": "2026-12-02",
+        "timeBeijing": "18:00",
+        "region": "EU",
+        "category": "data",
+        "event": {
+          "en": "The euro area publishes the October unemployment rate",
+          "zh": "欧元区公布10月失业率"
+        },
+        "themeId": "ecb-hike",
+        "source": {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "adp-2026-12-02",
+        "date": "2026-12-02",
+        "timeBeijing": "21:15",
+        "region": "US",
+        "category": "data",
+        "event": {
+          "en": "The United States reports the November ADP employment change",
+          "zh": "美国公布11月ADP就业人数变动"
+        },
+        "themeId": "fed-hike",
+        "source": {
+          "label": "华尔街见闻 12月2日早餐",
+          "href": "https://wallstreetcn.com/articles/3787131"
+        }
+      },
+      {
+        "id": "lane-2026-12-02",
+        "date": "2026-12-02",
+        "timeBeijing": "23:00",
+        "region": "EU",
+        "category": "central-bank",
+        "event": {
+          "en": "ECB chief economist Philip Lane speaks",
+          "zh": "欧洲央行首席经济学家Lane讲话"
+        },
+        "themeId": "ecb-hike",
+        "source": {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "eia-crude-2026-12-02",
+        "date": "2026-12-02",
+        "timeBeijing": "23:30",
+        "region": "US",
+        "category": "data",
+        "event": {
+          "en": "The United States reports weekly crude inventories",
+          "zh": "美国公布每周原油库存"
+        },
+        "themeId": "oil",
+        "source": {
+          "label": "华尔街见闻 12月2日早餐",
+          "href": "https://wallstreetcn.com/articles/3787131"
+        }
+      },
+      {
+        "id": "teter-2026-12-02",
+        "date": "2026-12-02",
+        "timing": "tbd",
+        "region": "US",
+        "category": "corporate",
+        "event": {
+          "en": "Nvidia general counsel Tim Teter faces closed-door congressional questioning",
+          "zh": "英伟达总法律顾问Tim Teter接受国会闭门问询"
+        },
+        "themeId": "us-ai-rebound",
+        "source": {
+          "label": "华尔街见闻 12月2日早餐",
+          "href": "https://wallstreetcn.com/articles/3787131"
+        }
+      },
+      {
+        "id": "li-dialogue-2026-12-02",
+        "date": "2026-12-02",
+        "timing": "tbd",
+        "region": "China",
+        "category": "geopolitics",
+        "event": {
+          "en": "Premier Li Qiang holds the 1+10 dialogue with heads of major international economic organisations",
+          "zh": "李强总理与全球主要国际经济组织负责人举行1+10对话会"
+        },
+        "themeId": "china-equity-support",
+        "source": {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "kim-visit-2026-12-02",
+        "date": "2026-12-02",
+        "timing": "unconfirmed",
+        "region": "China",
+        "category": "geopolitics",
+        "event": {
+          "en": "North Korean leader Kim Jong Un is reported to be continuing a visit to China",
+          "zh": "朝鲜领导人金正恩据报继续访华"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "schnabel-2026-12-03",
+        "date": "2026-12-03",
+        "timeBeijing": "00:30",
+        "region": "EU",
+        "category": "central-bank",
+        "event": {
+          "en": "ECB executive board member Isabel Schnabel speaks",
+          "zh": "欧洲央行执委Schnabel讲话"
+        },
+        "themeId": "ecb-hike",
+        "source": {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "moulin-2026-12-03",
+        "date": "2026-12-03",
+        "timeBeijing": "00:30",
+        "region": "EU",
+        "category": "central-bank",
+        "event": {
+          "en": "Banque de France governor Moulin speaks",
+          "zh": "法国央行行长Moulin讲话"
+        },
+        "themeId": "ecb-hike",
+        "source": {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "vujcic-2026-12-03",
+        "date": "2026-12-03",
+        "timeBeijing": "01:30",
+        "region": "EU",
+        "category": "central-bank",
+        "event": {
+          "en": "ECB vice president Vujcic speaks",
+          "zh": "欧洲央行副行长Vujcic讲话"
+        },
+        "themeId": "ecb-hike",
+        "source": {
+          "label": "彭博财经早茶 Dec 2",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "huang-senate-2026-12-03",
+        "date": "2026-12-03",
+        "timing": "tbd",
+        "region": "US",
+        "category": "corporate",
+        "event": {
+          "en": "Jensen Huang attends a public Senate Banking Committee hearing",
+          "zh": "黄仁勋出席参议院银行委员会公开听证"
+        },
+        "themeId": "us-ai-rebound",
+        "source": {
+          "label": "CNBC live blog",
+          "href": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        }
+      },
+      {
+        "id": "fomc-start-2026-12-08",
+        "date": "2026-12-08",
+        "timing": "all-day",
+        "region": "US",
+        "category": "central-bank",
+        "event": {
+          "en": "The Federal Reserve's December meeting begins and runs through 9 December",
+          "zh": "美联储12月会议开始，会期到12月9日"
+        },
+        "themeId": "fed-hike",
+        "source": {
+          "label": "美联储日程",
+          "href": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      },
+      {
+        "id": "fomc-decision-2026-12-10",
+        "date": "2026-12-10",
+        "timeBeijing": "03:00",
+        "region": "US",
+        "category": "central-bank",
+        "event": {
+          "en": "The Federal Reserve's December policy decision is due",
+          "zh": "美联储12月政策决定到期"
+        },
+        "themeId": "fed-hike",
+        "source": {
+          "label": "美联储日程",
+          "href": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      }
+    ]
+  },
+  "marketDashboard": {
+    "asOf": "2026-12-02T01:16:39.301Z",
+    "note": {
+      "en": "Equities, FX, gold futures, and Brent futures use the latest Yahoo daily bar; a session still open at the snapshot is intraday, not a close (Brent row is Yahoo BZ=F — not the same print as the CNBC settle); US Treasuries use the official daily yield curve (bp vs prior print); BTC is CoinGecko 24h change; funding compares adjacent OKX prints. Snapshot captured at generate time — not live on the page.",
+      "zh": "股票、外汇、黄金期货和布伦特期货采用 Yahoo 最近日线柱；快照时尚未收盘的时段是盘中，不是收盘（布伦特一行是 Yahoo BZ=F，与 CNBC 结算价不是同一报价）；美国国债采用官方日度收益率曲线（相对前值的基点）；比特币为 CoinGecko 的 24 小时变动；资金费率比较相邻的 OKX 报价。快照取自生成时点，不是本页实时行情。"
+    },
+    "groups": [
+      {
+        "id": "global-equities",
+        "title": "Global equities",
+        "rows": [
+          {
+            "id": "spx",
+            "asset": "S&P 500",
+            "latest": "7,404.20",
+            "change": "+0.81%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "Yahoo Finance (^GSPC)",
+              "href": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          },
+          {
+            "id": "nasdaq",
+            "asset": "Nasdaq Composite",
+            "latest": "24,800.05",
+            "change": "+1.31%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "Yahoo Finance (^IXIC)",
+              "href": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          },
+          {
+            "id": "vix",
+            "asset": "VIX",
+            "latest": "19.26",
+            "change": "−12.30%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "Yahoo Finance (^VIX)",
+              "href": "https://finance.yahoo.com/quote/%5EVIX/"
+            }
+          },
+          {
+            "id": "nikkei",
+            "asset": "Nikkei 225",
+            "latest": "60,355.85",
+            "change": "+0.47%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "Yahoo Finance (^N225)",
+              "href": "https://finance.yahoo.com/quote/%5EN225/"
+            }
+          },
+          {
+            "id": "kospi",
+            "asset": "Kospi",
+            "latest": "5,284.58",
+            "change": "+1.21%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "Yahoo Finance (^KS11)",
+              "href": "https://finance.yahoo.com/quote/%5EKS11/"
+            }
+          },
+          {
+            "id": "hsi",
+            "asset": "Hang Seng",
+            "latest": "22,800.89",
+            "change": "−0.44%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "Yahoo Finance (^HSI)",
+              "href": "https://finance.yahoo.com/quote/%5EHSI/"
+            }
+          },
+          {
+            "id": "hstech",
+            "asset": "Hang Seng Tech",
+            "latest": "3,587.07",
+            "change": "−2.31%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "Yahoo Finance (HSTECH.HK)",
+              "href": "https://finance.yahoo.com/quote/HSTECH.HK/"
+            }
+          },
+          {
+            "id": "shanghai",
+            "asset": "Shanghai Composite",
+            "latest": "3,653.22",
+            "change": "−0.58%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "Yahoo Finance (000001.SS)",
+              "href": "https://finance.yahoo.com/quote/000001.SS/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "us-treasuries",
+        "title": "US Treasuries",
+        "rows": [
+          {
+            "id": "us02y",
+            "asset": "US 2Y yield",
+            "latest": "4.84%",
+            "change": null,
+            "changeDirection": "flat",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us05y",
+            "asset": "US 5Y yield",
+            "latest": "4.89%",
+            "change": null,
+            "changeDirection": "flat",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us10y",
+            "asset": "US 10Y yield",
+            "latest": "5.06%",
+            "change": null,
+            "changeDirection": "flat",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us30y",
+            "asset": "US 30Y yield",
+            "latest": "5.41%",
+            "change": null,
+            "changeDirection": "flat",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fx-commodities-crypto",
+        "title": "FX / Commodities / Crypto",
+        "rows": [
+          {
+            "id": "usdjpy",
+            "asset": "USD/JPY",
+            "latest": "160.7600",
+            "change": "+0.72%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-02",
+            "source": {
+              "label": "Yahoo Finance (JPY=X)",
+              "href": "https://finance.yahoo.com/quote/JPY%3DX/"
+            },
+            "printNote": {
+              "en": "Wallstreetcn reported the dollar at 160.84 yen. This row is the Yahoo quote.",
+              "zh": "华尔街见闻报美元兑日元160.84。这一行是Yahoo报价。"
+            }
+          },
+          {
+            "id": "usdcny",
+            "asset": "USD/CNY",
+            "latest": "6.6640",
+            "change": "+0.17%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-01",
+            "source": {
+              "label": "Yahoo Finance (CNY=X)",
+              "href": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          },
+          {
+            "id": "gold",
+            "asset": "Gold (futures)",
+            "latest": "$3,609.40",
+            "change": "−0.50%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-02",
+            "source": {
+              "label": "Yahoo Finance (GC=F)",
+              "href": "https://finance.yahoo.com/quote/GC%3DF/"
+            },
+            "contract": "2027-02"
+          },
+          {
+            "id": "brent",
+            "asset": "Brent futures (Yahoo)",
+            "latest": "$92.42",
+            "change": "−3.39%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-02",
+            "source": {
+              "label": "Yahoo Finance (BZ=F)",
+              "href": "https://finance.yahoo.com/quote/BZ%3DF/"
+            },
+            "printNote": {
+              "en": "CNBC reported Brent crude settled 4.35 dollars higher, or 4.81%, at 94.79 dollars a barrel. This row is the Yahoo BZ=F quote.",
+              "zh": "CNBC报布伦特原油期货结算上涨4.35美元，涨幅4.81%，至每桶94.79美元。这一行是Yahoo BZ=F报价。"
+            }
+          },
+          {
+            "id": "btc",
+            "asset": "BTC/USD",
+            "latest": "$59,614",
+            "change": "+0.33%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-02",
+            "source": {
+              "label": "CoinGecko",
+              "href": "https://www.coingecko.com/en/coins/bitcoin"
+            }
+          },
+          {
+            "id": "btc-funding",
+            "asset": "BTC funding rate",
+            "latest": "0.0084%",
+            "change": "+0.063 bp",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-02",
+            "source": {
+              "label": "OKX funding API",
+              "href": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "slug": "2026-12-02"
+}

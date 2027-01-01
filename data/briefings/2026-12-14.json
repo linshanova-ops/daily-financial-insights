@@ -1,0 +1,1482 @@
+{
+  "date": "2026-12-14",
+  "title": {
+    "en": "Daily Financial Briefing",
+    "zh": "每日金融简报"
+  },
+  "spine": {
+    "en": "Crude Slides, Panda Bonds",
+    "zh": "原油大跌与熊猫债"
+  },
+  "coverageWindow": {
+    "en": "December 11–14, 2026",
+    "zh": "2026年12月11日至14日"
+  },
+  "publishedAt": "2026-12-14T01:18:01.317Z",
+  "marketTone": {
+    "en": "US stocks were mixed on Friday, with technology shares higher and the Dow lower, while crude settled sharply lower. Panda-bond issuance in China has reached a record on the year's chart.",
+    "zh": "美股周五涨跌不一，科技股上涨，道指下跌，原油结算价大幅下降。中国熊猫债发行规模在今年的图上创下纪录。"
+  },
+  "keySources": [
+    {
+      "label": "CNBC live blog",
+      "href": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "books": [
+        "us-equities"
+      ],
+      "influence": {
+        "en": "CNBC live blog. Friday's closes: the S&P 500 rose 0.28% to 7,066.17, the Nasdaq rose 1.09% to 23,587.96, and the Dow fell 154.71 points, or 0.31%, to 48,993.88.",
+        "zh": "CNBC直播。周五收盘：标普500上涨0.28%至7,066.17，纳斯达克上涨1.09%至23,587.96，道指下跌154.71点，即0.31%，至48,993.88。"
+      }
+    },
+    {
+      "label": "新华社 12月11日原油",
+      "href": "https://english.news.cn/20261212/74d7b74d5f1b4579a69ae9e45a609256/c.html",
+      "books": [
+        "commodities"
+      ],
+      "influence": {
+        "en": "Xinhua (11 December). January WTI settled 5.75% lower at 77.20 dollars, and February Brent settled 6.0% lower at 84.77 dollars.",
+        "zh": "新华社（12月11日）。WTI 1月合约结算价下跌5.75%至77.20美元，布伦特2月合约结算价下跌6.0%至84.77美元。"
+      }
+    },
+    {
+      "label": "美国财政部 12月11日",
+      "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "US Treasury par curve (11 December). The two-year yield was 4.74% and the 10-year yield was 4.88%.",
+        "zh": "美国财政部面值曲线（12月11日）。2年期收益率4.74%，10年期4.88%。"
+      }
+    },
+    {
+      "label": "时事通信 12月14日短观",
+      "href": "https://jen.jiji.com/business/economy/2026121400285/",
+      "books": [
+        "rates",
+        "fx"
+      ],
+      "influence": {
+        "en": "Jiji Press (14 December). The Tankan large-manufacturers index rose to 27 from 24, and large non-manufacturers rose to 36 from 35.",
+        "zh": "时事通信（12月14日）。短观大型制造业指数从24升至27，大型非制造业从35升至36。"
+      }
+    },
+    {
+      "label": "共同社 12月6日利率",
+      "href": "https://english.kyodonews.net/articles/-/93644",
+      "books": [
+        "rates",
+        "fx"
+      ],
+      "influence": {
+        "en": "Kyodo (6 December). The Bank of Japan is set to raise its policy rate to 1.5% at the 17-18 December meeting.",
+        "zh": "共同社（12月6日）。日本银行预计在12月17至18日的会议上把政策利率上调至1.5%。"
+      }
+    },
+    {
+      "label": "纽约联储 12月购债",
+      "href": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "New York Fed desk. About 10 billion dollars of reserve-management bill purchases and about 12.4 billion dollars of reinvestment purchases are planned from 14 December to 14 January.",
+        "zh": "纽约联储操作台。12月14日至1月14日计划约100亿美元储备管理国库券购买，以及约124亿美元再投资购买。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月14日早餐",
+      "href": "https://wallstreetcn.com/articles/3787950",
+      "books": [
+        "commodities",
+        "rates",
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (14 December). Hopes of a calmer Iran conflict rose after the change of government in Israel, and the IEA expects this year's global oil demand to fall by 2.7 million barrels a day.",
+        "zh": "华尔街见闻（12月14日）。以色列政府更迭之后，伊朗战事缓和的希望上升；国际能源署预计今年全球石油需求减少270万桶/日。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月14日霍尔木兹",
+      "href": "https://wallstreetcn.com/articles/3787996",
+      "books": [
+        "commodities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (14 December). Iran says five tankers have hit mines in the Strait of Hormuz since the evening of 12 December. US Central Command denies that.",
+        "zh": "华尔街见闻（12月14日）。伊朗称12日晚以来有五艘油轮在霍尔木兹海峡触雷。美国中央司令部予以否认。"
+      }
+    },
+    {
+      "label": "华尔街见闻 12月14日昇腾",
+      "href": "https://wallstreetcn.com/articles/3787985",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "Wallstreetcn (14 December). Huawei said 2026 Ascend shipments topped 1 million, with supply still the constraint.",
+        "zh": "华尔街见闻（12月14日）。华为称2026年昇腾发货量突破100万，供应仍是短板。"
+      }
+    },
+    {
+      "label": "第一财经 12月11日货币",
+      "href": "https://www.yicai.com/news/103479109.html",
+      "books": [
+        "asia-equities",
+        "rates"
+      ],
+      "influence": {
+        "en": "Yicai (11 December). The People's Bank named reserve-requirement and rate cuts, and said it will support Central Huijin as a quasi-stabilization fund.",
+        "zh": "第一财经（12月11日）。央行点名降准降息，并称支持中央汇金发挥类平准基金功能。"
+      }
+    },
+    {
+      "label": "律动 12月11日草案",
+      "href": "https://tw.theblockbeats.news/news/64368",
+      "books": [
+        "crypto"
+      ],
+      "influence": {
+        "en": "BlockBeats (11 December). The bitcoin quantum-resistant upgrade was still a draft on the afternoon of 11 December, with no formal BIP number and no activation date.",
+        "zh": "律动（12月11日）。截至12月11日下午，比特币抗量子升级仍是草案，没有正式BIP编号，也没有激活日期。"
+      }
+    },
+    {
+      "label": "CICC 12月2日",
+      "href": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872552&idx=3&sn=538b775c8acff3a9f4809c7c50d95cdf",
+      "books": [
+        "commodities"
+      ],
+      "influence": {
+        "en": "CICC energy note (2 December). If the geopolitical risk eases, the oil market moves into a rebalancing next year.",
+        "zh": "中金能源笔记（12月2日）。若地缘风险缓和，石油市场将在明年进入再平衡。"
+      }
+    },
+    {
+      "label": "CICC 12月10日",
+      "href": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873732&idx=2&sn=2346a566a7fa4d6df97f683c6aaa83dd",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "CICC (10 December). The dots point to two further increases, and the economy cannot support a long series of hikes after the first quarter.",
+        "zh": "中金（12月10日）。点阵图指向再上调两次，经济撑不住一季度之后的长时间连续加息。"
+      }
+    },
+    {
+      "label": "CICC 12月11日",
+      "href": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873977&idx=1&sn=8bd587d9b1868260db4e2598aadd1db7",
+      "books": [
+        "asia-equities"
+      ],
+      "influence": {
+        "en": "CICC (11 December). Writing the steady-market line into the annual plan moves that work toward a standing setup.",
+        "zh": "中金（12月11日）。把稳市写进年度部署，是在把这项工作推向常态安排。"
+      }
+    },
+    {
+      "label": "CICC 12月10日固收",
+      "href": "https://mp.weixin.qq.com/s?__biz=MzAwNzMzODYyNg==&mid=2650610693&idx=1&sn=bd13f61cf7621fe8c23dc6ee051012cf",
+      "books": [
+        "rates"
+      ],
+      "influence": {
+        "en": "CICC fixed income (10 December). Easier money is there to support domestic demand, and reserve-requirement and rate cuts would help bond prices.",
+        "zh": "中金固收（12月10日）。货币宽松用来托住内需，降准降息会对债券价格有帮助。"
+      }
+    },
+    {
+      "label": "日本银行 12月日程",
+      "href": "https://www.boj.or.jp/en/about/calendar/index.htm",
+      "books": [
+        "rates",
+        "fx"
+      ],
+      "influence": {
+        "en": "Bank of Japan calendar. The policy statement is on 18 December, and the time is not set.",
+        "zh": "日本银行日程。政策声明在12月18日，时间未定。"
+      }
+    },
+    {
+      "label": "彭博 Markets Daily China / 财经早茶",
+      "href": "https://www.bloomberg.com/asia",
+      "books": [
+        "us-equities",
+        "asia-equities",
+        "rates",
+        "fx",
+        "commodities"
+      ],
+      "influence": {
+        "en": "Bloomberg Markets Daily China (14 December). The morning brief's markets at a glance, the panda-bond chart, and the desk items that do not carry a second print.",
+        "zh": "彭博财经早茶（12月14日）。早茶的市场一览、熊猫债图表，以及没有第二处来源的条目。"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "id": "bloomberg-chart-of-day",
+      "title": {
+        "en": "Panda-bond issuance has climbed to about 300 billion yuan, a record",
+        "zh": "熊猫债发行规模增至约3000亿元，创纪录新高"
+      },
+      "kind": "insight",
+      "imageSrc": "/inbox-charts/bloomberg-2026-12-14.png",
+      "analysis": {
+        "en": "This is an approximate reading of the morning brief's chart, not a separate official release. The 2026 bar, drawn through 11 December, sits near 300 billion yuan and above every full-year bar back to 2015. Those earlier bars are complete years, so the record is a year-to-date figure set against full-year totals. Foreign borrowers are raising a record amount in yuan, which adds supply in China's onshore bond market.",
+        "zh": "这是早茶图表的约读，不是另一份官方公布。2026年的柱画到12月11日，靠近3000亿元，高于2015年以来每一年的全年柱。更早的柱是完整年度，所以这个纪录是把年初至今的数字和全年总量放在一起看。外国发行人在用人民币做一轮纪录规模的融资，中国在岸债券市场因此多出一块供给。"
+      },
+      "source": {
+        "label": "彭博财经早茶 Dec 14",
+        "href": "https://www.bloomberg.com/asia"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "text": {
+        "en": "The S&P 500 rose 0.28% to 7,066.17 on Friday, the Nasdaq rose 1.09% to 23,587.96, and the Dow fell 154.71 points, or 0.31%, to 48,993.88, CNBC reported.",
+        "zh": "CNBC：标普500周五上涨0.28%至7,066.17，纳斯达克上涨1.09%至23,587.96，道指下跌154.71点，即0.31%，至48,993.88。"
+      },
+      "sources": [
+        {
+          "label": "CNBC live blog",
+          "href": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "January WTI settled 5.75% lower at 77.20 dollars a barrel, and February Brent settled 6.0% lower at 84.77 dollars, Xinhua reported.",
+        "zh": "新华社：WTI 1月合约结算价下跌5.75%至每桶77.20美元，布伦特2月合约结算价下跌6.0%至84.77美元。"
+      },
+      "sources": [
+        {
+          "label": "新华社 12月11日原油",
+          "href": "https://english.news.cn/20261212/74d7b74d5f1b4579a69ae9e45a609256/c.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The 10-year Treasury par yield was 4.88% on 11 December and the two-year yield was 4.74%, the Treasury curve showed.",
+        "zh": "美国财政部曲线：12月11日10年期面值收益率4.88%，2年期4.74%。"
+      },
+      "sources": [
+        {
+          "label": "美国财政部 12月11日",
+          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Jiji Press reported that the Tankan large-manufacturers index rose to 27 in December from 24 in September, and that large non-manufacturers rose to 36 from 35. Kyodo reported the Bank of Japan is set to raise its policy rate to 1.5% at this week's meeting.",
+        "zh": "时事通信：12月短观大型制造业指数从9月的24升至27，大型非制造业从35升至36。共同社：日本银行预计在本周会议上把政策利率上调至1.5%。"
+      },
+      "sources": [
+        {
+          "label": "时事通信 12月14日短观",
+          "href": "https://jen.jiji.com/business/economy/2026121400285/"
+        },
+        {
+          "label": "共同社 12月6日利率",
+          "href": "https://english.kyodonews.net/articles/-/93644"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The New York Fed plans about 10 billion dollars of reserve-management Treasury-bill purchases and about 12.4 billion dollars of reinvestment purchases from 14 December through 14 January.",
+        "zh": "纽约联储计划在12月14日至1月14日购买约100亿美元储备管理国库券，并做约124亿美元再投资购买。"
+      },
+      "sources": [
+        {
+          "label": "纽约联储 12月购债",
+          "href": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The People's Bank said it will use reserve-requirement and rate cuts and support Central Huijin as a quasi-stabilization fund, Yicai reported.",
+        "zh": "第一财经：央行称将运用降准降息，并支持中央汇金发挥类平准基金功能。"
+      },
+      "sources": [
+        {
+          "label": "第一财经 12月11日货币",
+          "href": "https://www.yicai.com/news/103479109.html"
+        }
+      ]
+    }
+  ],
+  "signal": {
+    "en": "US stocks were mixed on Friday. The S&P 500 closed 0.28% higher at 7,066.17. February Brent settled 6.0% lower at 84.77 dollars. The 10-year yield was 4.88%. The Bank of Japan's large-manufacturers index rose to 27.",
+    "zh": "美股周五涨跌不一。标普500收盘上涨0.28%至7,066.17。布伦特2月合约结算价下跌6.0%至84.77美元。10年期收益率4.88%。日本银行大型制造业指数升至27。"
+  },
+  "watch": {
+    "en": "Canada publishes November consumer prices at 21:30 Beijing. US November producer prices are on Tuesday. China publishes November activity data on Tuesday, and the time is not set. The Bank of Japan statement is on 18 December, and the time is not set. The G20 meetings in Miami run through 16 December.",
+    "zh": "加拿大11月消费者价格在北京时间21:30公布。美国11月生产者价格在周二。中国11月经济活动数据在周二，时间未定。日本银行政策声明在12月18日，时间未定。迈阿密二十国集团会议开到12月16日。"
+  },
+  "themeCards": [
+    {
+      "id": "oil",
+      "title": {
+        "en": "Crude gave back the geopolitical premium and settled at a multi-month low",
+        "zh": "原油交回地缘溢价，结算落在数月低位"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "Crude",
+          "zh": "原油"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "Xinhua reported that January WTI settled 5.75% lower at 77.20 dollars a barrel and February Brent settled 6.0% lower at 84.77 dollars. Wallstreetcn reported that hopes of a calmer Iran conflict rose after the change of government in Israel, and that the IEA expects this year's global oil demand to fall by 2.7 million barrels a day.",
+        "zh": "新华社：WTI 1月合约结算价下跌5.75%至每桶77.20美元，布伦特2月合约结算价下跌6.0%至84.77美元。华尔街见闻：以色列政府更迭之后，伊朗战事缓和的希望上升；国际能源署预计今年全球石油需求减少270万桶/日。"
+      },
+      "factSources": [
+        {
+          "label": "新华社 12月11日原油",
+          "href": "https://english.news.cn/20261212/74d7b74d5f1b4579a69ae9e45a609256/c.html"
+        },
+        {
+          "label": "华尔街见闻 12月14日早餐",
+          "href": "https://wallstreetcn.com/articles/3787950"
+        }
+      ],
+      "mechanism": {
+        "en": "Friday's settle followed a calmer reading of the Iran conflict and a weaker demand outlook, so the premium that had held crude up came down in one session. CICC (2 December): if the geopolitical risk eases, the oil market moves into a rebalancing next year. Crude settled lower.",
+        "zh": "周五的结算落在对伊朗冲突更缓和的判断和更弱的需求前景上，所以先前托住原油的那部分溢价在一个交易日里下来了。中金（12月2日）：若地缘风险缓和，石油市场将在明年进入再平衡。原油结算下跌。"
+      }
+    },
+    {
+      "id": "fed-hike",
+      "title": {
+        "en": "A Fed president wants a harder inflation fight, and yields still fell",
+        "zh": "联储官员要更用力抗通胀，收益率仍然下行"
+      },
+      "grade": "STRONG",
+      "assets": [
+        {
+          "en": "US Treasuries",
+          "zh": "美国国债"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "The Treasury par curve put the 10-year yield at 4.88% and the two-year yield at 4.74% on 11 December, after 4.93% and 4.78% on 10 December. Wallstreetcn reported that Chicago Fed president Goolsbee warned the inflation fight may be late and that more aggressive increases may be needed. 财经早茶 reported that medium- and long-term yields fell along with oil.",
+        "zh": "美国财政部面值曲线：12月11日10年期收益率4.88%，2年期4.74%，10日为4.93%和4.78%。华尔街见闻：芝加哥联储行长古尔斯比警告，抗通胀行动可能落后，未来或需更激进的加息。财经早茶：中长期收益率跟随油价下跌。"
+      },
+      "factSources": [
+        {
+          "label": "美国财政部 12月11日",
+          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+        },
+        {
+          "label": "华尔街见闻 12月14日早餐",
+          "href": "https://wallstreetcn.com/articles/3787950"
+        },
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "The hike path is still what officials are describing, and Friday's yield drop came with the oil move. CICC (10 December): the dots point to two further increases, and the economy cannot support a long series of hikes after the first quarter. Treasury yields are the rates set against that path.",
+        "zh": "加息路径仍是官员们在讲的那条，周五收益率的下降是跟着油价走的。中金（12月10日）：点阵图指向再上调两次，经济撑不住一季度之后的长时间连续加息。美国国债收益率是对着这条路径的利率。"
+      }
+    },
+    {
+      "id": "fed-bills",
+      "title": {
+        "en": "The Fed put bill purchases back on the schedule into mid-January",
+        "zh": "美联储把国库券购买重新排进一月中旬"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "US Treasuries",
+          "zh": "美国国债"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "The New York Fed said the desk plans about 12.4 billion dollars of reinvestment purchases and about 10 billion dollars of reserve-management purchases from 14 December to 14 January, after the prior period had no reserve-management purchases.",
+        "zh": "纽约联储：操作台计划在12月14日至1月14日做约124亿美元再投资购买和约100亿美元储备管理购买。上一操作期没有储备管理购买。"
+      },
+      "factSources": [
+        {
+          "label": "纽约联储 12月购债",
+          "href": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+        }
+      ],
+      "mechanism": {
+        "en": "Putting the purchases back on the schedule adds bills demand aimed at keeping reserves ample into the year-end, separate from the rate decision already taken. 财经早茶 (14 December): the Fed is restarting the buying to guard against tight funding around the turn of the year. Treasury bills are the securities this schedule buys.",
+        "zh": "把购买重新排上日程，是在已经做出的利率决定之外，为年末准备一块国库券需求，用来维持准备金充裕。财经早茶（12月14日）：美联储重启购买，是为了防范跨年资金紧张。美国国库券是这份日程要买的证券。"
+      }
+    },
+    {
+      "id": "boj",
+      "title": {
+        "en": "Japan's manufacturers survey improved ahead of this week's rate decision",
+        "zh": "日本大型制造业短观改善，本周利率决定还在前面"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Japanese government bonds",
+          "zh": "日本国债"
+        },
+        {
+          "en": "Yen",
+          "zh": "日元"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "Jiji Press reported that the Tankan large-manufacturers index rose to 27 in December from 24 in September, and that large non-manufacturers rose to 36 from 35. The outlook index is plus 23 for large manufacturers and plus 31 for large non-manufacturers. Kyodo reported the Bank of Japan is set to raise its policy rate to 1.5% at this week's meeting.",
+        "zh": "时事通信：12月短观大型制造业指数从9月的24升至27，大型非制造业从35升至36。大型制造业展望指数为23，大型非制造业为31。共同社：日本银行预计在本周会议上把政策利率上调至1.5%。"
+      },
+      "factSources": [
+        {
+          "label": "时事通信 12月14日短观",
+          "href": "https://jen.jiji.com/business/economy/2026121400285/"
+        },
+        {
+          "label": "共同社 12月6日利率",
+          "href": "https://english.kyodonews.net/articles/-/93644"
+        }
+      ],
+      "mechanism": {
+        "en": "A stronger current reading, with a weaker outlook beside it, gives the Bank of Japan a firmer base for the increase markets already treat as nearly certain. 财经早茶 (14 December): swap markets are almost sure of an increase this week, and officials see conditions for a further increase after the decision. The yen and Japanese government bonds are the markets this decision reaches.",
+        "zh": "当期读数更强，展望更弱，这给日本银行提供了更扎实的底子，而市场已经把这次上调看得很确定。财经早茶（12月14日）：互换市场几乎确定本周上调，官员认为决定之后仍有条件再上调。日元和日本国债是这次决定所打到的市场。"
+      }
+    },
+    {
+      "id": "china-equity-support",
+      "title": {
+        "en": "The steady-market line now names Huijin and the two market tools",
+        "zh": "稳市表述点名了汇金和两项市场工具"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "A-shares",
+          "zh": "A股"
+        }
+      ],
+      "status": "escalated",
+      "fact": {
+        "en": "Yicai reported that the People's Bank will use its two monetary tools for the capital market and support Central Huijin as a quasi-stabilization fund, so that money, bond, stock, and foreign-exchange markets keep operating steadily.",
+        "zh": "第一财经：央行将发挥支持资本市场的两项货币政策工具作用，支持中央汇金发挥类平准基金功能，维护货币、债券、股票、外汇市场稳定运行。"
+      },
+      "factSources": [
+        {
+          "label": "第一财经 12月11日货币",
+          "href": "https://www.yicai.com/news/103479109.html"
+        }
+      ],
+      "mechanism": {
+        "en": "Naming Huijin and the two tools turns last week's steady-market line into a setup with an operator and instruments. CICC (11 December): writing that line into the annual plan moves the work toward a standing arrangement. A-shares are the market this setup supports.",
+        "zh": "点名汇金和两项工具之后，上周的稳市表述有了执行方和工具。中金（12月11日）：把这句话写进年度部署，是在把这项工作推向常态安排。A股是这套安排所托住的市场。"
+      }
+    },
+    {
+      "id": "china-liquidity",
+      "title": {
+        "en": "The central bank again named reserve-requirement and rate cuts",
+        "zh": "央行再次点名降准和降息"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Chinese government bonds",
+          "zh": "中国国债"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "Yicai reported that the People's Bank will keep a moderately loose policy, use tools including reserve-requirement and interest-rate cuts, and keep liquidity ample so that financing and money growth match the goals for growth and prices.",
+        "zh": "第一财经：央行将实施适度宽松的货币政策，综合运用包括降准降息在内的工具，保持流动性充裕，使社会融资和货币供应量增长同经济增长、价格目标相匹配。"
+      },
+      "factSources": [
+        {
+          "label": "第一财经 12月11日货币",
+          "href": "https://www.yicai.com/news/103479109.html"
+        }
+      ],
+      "mechanism": {
+        "en": "Naming the cuts again means the liquidity pledge is still the policy for next year after the Fed's increase. CICC (10 December): easier money is there to support domestic demand, and reserve-requirement and rate cuts would help Chinese government bond prices. Those bonds are the market this pledge reaches.",
+        "zh": "再次点名降准降息，说明在美联储上调之后，流动性承诺仍是明年的政策。中金（12月10日）：货币宽松用来托住内需，降准和降息会对中国国债价格有帮助。中国国债是这份承诺所打到的市场。"
+      }
+    },
+    {
+      "id": "us-china-truce",
+      "title": {
+        "en": "The Miami summit opens with no concession on chip controls",
+        "zh": "迈阿密峰会开场，芯片管制没有让步"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Exports",
+          "zh": "出口"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "President Xi has arrived in Miami for the G20, US officials are playing down a fourth leaders' meeting this year, and Trade Representative Greer said the United States will not concede on chip controls, 财经早茶 reported. The same brief said COFCO has ordered at least two cargoes of US sorghum, read as a goodwill signal.",
+        "zh": "财经早茶：习近平已抵达迈阿密出席二十国集团峰会，美方官员淡化今年第四次元首会晤的期待，贸易代表格里尔称美国不会在芯片管制上让步。同一份早茶称，中粮订购了至少两船美国高粱，此举被看作善意信号。"
+      },
+      "factSources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "The meeting is underway with the chip line held, so the truce is being carried into the summit without a new opening on semiconductors. 财经早茶 (14 December): the sorghum orders are being read as a goodwill signal before the leaders meet. Exports are the flow this meeting keeps in view.",
+        "zh": "会已经开始，芯片管制的线还在，所以休战被带进峰会，半导体方面没有新的开口。财经早茶（12月14日）：高粱订单在元首见面之前被看作善意信号。出口是这次会议仍放在眼前的流量。"
+      }
+    },
+    {
+      "id": "china-ai-chips",
+      "title": {
+        "en": "Huawei put a shipment number on Ascend, and supply is still the limit",
+        "zh": "华为给出昇腾出货数字，供应仍是上限"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "A-shares",
+          "zh": "A股"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "Wallstreetcn reported that Huawei rotating chairman Xu Zhijun said 2026 Ascend shipments topped 1 million, ahead of the start-of-year expectation, and that supply will remain the main constraint for the next few years. 财经早茶 reported that he also said this year's business scale may exceed 1 trillion yuan.",
+        "zh": "华尔街见闻：华为轮值董事长徐直军称，2026年昇腾发货量突破100万，超出年初预期，未来几年主要短板仍是供应不足。财经早茶：他还称，今年业务规模有望超过1万亿元。"
+      },
+      "factSources": [
+        {
+          "label": "华尔街见闻 12月14日昇腾",
+          "href": "https://wallstreetcn.com/articles/3787985"
+        },
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "A published shipment figure shows domestic chips taking the demand that tighter US rules have left in China, and the company says the constraint is how many it can make. Wallstreetcn (14 December): shipments topped 1 million this year, and supply is still short. A-shares in the domestic chip chain are the market this supply story reaches.",
+        "zh": "把出货数字公开出来，说明国产芯片在接美国规则收紧之后留在中国的需求，而公司说上限是自己能造多少。华尔街见闻（12月14日）：今年发货突破100万，供应仍然不足。国产芯片链条上的A股是这个供应故事所打到的市场。"
+      }
+    },
+    {
+      "id": "panda-bonds",
+      "title": {
+        "en": "Foreign borrowers have raised a record amount of yuan bonds this year",
+        "zh": "外国发行人今年的人民币债券融资创下纪录"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Chinese bonds",
+          "zh": "中国债券"
+        }
+      ],
+      "status": "new",
+      "fact": {
+        "en": "The morning brief's chart reads panda-bond issuance in 2026 at about 300 billion yuan through 11 December, above the full-year bars back to 2015. The title calls that a record. The 2026 bar is year-to-date, and the earlier bars are full years.",
+        "zh": "早茶图表把2026年熊猫债发行规模读到截至12月11日约3000亿元，高于回到2015年的各年全年柱。标题称之为纪录新高。2026年的柱是年初至今，更早的柱是全年。"
+      },
+      "factSources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ],
+      "mechanism": {
+        "en": "Foreign borrowers are taking a record amount of onshore yuan funding, so China's bond market is absorbing more overseas issuance than the full years since 2015. 财经早茶 (14 December): the 2026 bar through 11 December is the record on the chart. Chinese bonds are the market this supply reaches.",
+        "zh": "外国发行人在在岸人民币市场做了一轮纪录规模的融资，所以中国债券市场吸收的海外发行超过了2015年以来的全年。财经早茶（12月14日）：图上截至12月11日的2026年柱是那个纪录。中国债券是这块供给所进入的市场。"
+      }
+    },
+    {
+      "id": "btc-quantum",
+      "title": {
+        "en": "The quantum-resistant bitcoin upgrade is still a draft",
+        "zh": "比特币抗量子升级仍停在草案"
+      },
+      "grade": "MODERATE",
+      "assets": [
+        {
+          "en": "Bitcoin",
+          "zh": "比特币"
+        }
+      ],
+      "status": "continuing",
+      "fact": {
+        "en": "BlockBeats reported that as of the afternoon of 11 December the upgrade was still a discussion draft, with no formal BIP number and no activation date. Maintainer Andrew Chow said he does not find the claim that the cryptography is already broken credible.",
+        "zh": "律动：截至12月11日下午，升级仍停留在讨论和草案阶段，没有正式的BIP编号，也没有激活日期。维护者Andrew Chow称，他并不认为密码已经被攻破的说法可信。"
+      },
+      "factSources": [
+        {
+          "label": "律动 12月11日草案",
+          "href": "https://tw.theblockbeats.news/news/64368"
+        }
+      ],
+      "mechanism": {
+        "en": "The argument is over how fast to add a new signature, and the network has no activation date. BlockBeats (11 December): a core maintainer does not treat the broken-cryptography claim as credible, and the work is still a draft. Bitcoin is the asset this argument touches.",
+        "zh": "争论的是要多快加上一种新签名，网络还没有激活日期。律动（12月11日）：一位核心维护者并不把密码已破的说法当作可信，工作仍是草案。比特币是这场争论所打到的资产。"
+      }
+    }
+  ],
+  "marketOverview": {
+    "items": [
+      {
+        "label": {
+          "en": "US stocks",
+          "zh": "美国股市"
+        },
+        "text": {
+          "en": "Technology shares led a rebound in the S&P 500 on Friday, and the sharp drop in oil eased inflation worries.",
+          "zh": "科技股带动标普500指数上周五反弹，油价大跌缓解通胀担忧。"
+        }
+      },
+      {
+        "label": {
+          "en": "China ADRs",
+          "zh": "中概股"
+        },
+        "text": {
+          "en": "The China large-cap index rose. Baidu and JD.com contributed the most to that rise.",
+          "zh": "金龙中国指数上涨，百度和京东对指数涨幅贡献最大。"
+        }
+      },
+      {
+        "label": {
+          "en": "US Treasuries",
+          "zh": "美国债市"
+        },
+        "text": {
+          "en": "Medium- and long-term Treasury yields fell along with oil, and the yield curve flattened.",
+          "zh": "中长期国债收益率跟随油价下跌，收益率曲线趋平。"
+        }
+      },
+      {
+        "label": {
+          "en": "Foreign exchange",
+          "zh": "外汇市场"
+        },
+        "text": {
+          "en": "The Bloomberg dollar index fell on Friday and still rose for a seventh straight week, the longest weekly run since Trump's 2024 election win.",
+          "zh": "彭博美元指数上周五回落，仍连续第七周上涨，创特朗普2024年胜选以来最长连涨纪录。"
+        }
+      },
+      {
+        "label": {
+          "en": "Europe",
+          "zh": "欧洲股债"
+        },
+        "text": {
+          "en": "European government bonds rose as markets scaled back bets on central-bank rate increases. European stocks fell for a second day as the drop in oil hit energy shares.",
+          "zh": "欧洲主权债普涨，市场削减央行加息押注。欧洲股市连续第二天下跌，油价大跌打击能源股。"
+        }
+      },
+      {
+        "label": {
+          "en": "Energy",
+          "zh": "能源"
+        },
+        "text": {
+          "en": "Crude futures fell in thin trading to the lowest level since August. A wave of risk aversion set off algorithmic selling.",
+          "zh": "原油期货在清淡市况下跌至8月以来最低水平，全球市场掀起的避险浪潮引发算法交易抛售。"
+        }
+      },
+      {
+        "label": {
+          "en": "Metals",
+          "zh": "金属"
+        },
+        "text": {
+          "en": "Aluminum fell as traders bet that more supply would ease the near-term tightness. Gold rebounded as the drop in oil eased inflation pressure.",
+          "zh": "铝价下跌，交易员押注供应增加将缓解短期供应紧张局面。金价反弹，油价下挫缓解了通胀压力。"
+        }
+      }
+    ],
+    "source": {
+      "label": "彭博 Markets Daily China / 财经早茶",
+      "href": "https://www.bloomberg.com/asia"
+    }
+  },
+  "globalRegime": {
+    "en": "US stocks were mixed on Friday after Thursday's selloff, and crude settled sharply lower as hopes of a calmer Iran conflict rose. China's central bank again named reserve-requirement and rate cuts and a role for Central Huijin in steadying the stock market. The Bank of Japan's manufacturers survey improved before this week's rate decision.",
+    "zh": "周四大跌之后，美股周五涨跌不一，原油在伊朗冲突缓和的希望上升时大幅结算下跌。中国央行再次点名降准降息，并给中央汇金一个稳住股市的角色。日本银行的制造业调查在本周利率决定之前改善。"
+  },
+  "globalChanged": [
+    {
+      "text": {
+        "en": "President Xi arrived in Miami for the G20. Trump will host him at dinner on Tuesday. US officials are playing down expectations for a fourth leaders' meeting this year, and Trade Representative Greer said the United States will not concede on chip controls, 财经早茶 reported.",
+        "zh": "财经早茶：习近平抵达迈阿密出席二十国集团峰会。特朗普周二将设宴。美方官员淡化今年第四次元首会晤的期待，贸易代表格里尔称美国不会在芯片管制上让步。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Trump said President Putin will join the G20 by video. President Lula will meet Xi during the summit and host a three-way meeting with the leaders of Canada and Mexico, 财经早茶 reported.",
+        "zh": "财经早茶：特朗普称普京将以视频方式出席二十国集团峰会。卢拉将在峰会期间会晤习近平，并主持与加拿大和墨西哥领导人的三边会晤。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Swap markets are almost sure the Bank of Japan will raise rates this week, and officials see conditions for a further increase after the decision, 财经早茶 reported.",
+        "zh": "财经早茶：互换市场几乎确定日本央行本周加息，官员认为本周决定之后仍有条件进一步上调。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Chicago Fed president warned that the inflation fight may be behind the curve and that more aggressive rate increases may be needed, 财经早茶 reported.",
+        "zh": "财经早茶：芝加哥联储行长警告，抗通胀行动可能落后于形势，未来或需更激进的加息。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Fed is restarting reserve-management purchases and plans to buy about 10 billion dollars of Treasury bills in the period through 14 January, to guard against tight year-end funding, 财经早茶 reported.",
+        "zh": "财经早茶：美联储重启储备管理购债，计划在截至1月14日的操作期购买约100亿美元国库券，防范年末资金紧张。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The United States imposed export controls on quantum-computing technology and opened a national-security probe into imports of batteries and their derivatives, 财经早茶 reported.",
+        "zh": "财经早茶：美国对量子计算技术实施出口限制，并以国家安全为由调查电池及其衍生品进口。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Trump signed a memo to expand the use of artificial intelligence in federal cyber defense and to require firms to share more information on cyber incidents, 财经早茶 reported.",
+        "zh": "财经早茶：特朗普签署备忘录，计划扩大人工智能在联邦网络防御中的应用，并要求企业分享更多网络安全事件信息。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "OpenAI released a new model, GPT-6.3 Astra, aimed at coding, visual design, and professional work at a lower cost, 财经早茶 reported.",
+        "zh": "财经早茶：OpenAI推出新模型GPT-6.3 Astra，旨在提升编程、视觉设计和专业工作表现，并降低使用成本。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Trump signed a stopgap spending bill on Saturday that funds most federal agencies through 19 March and avoids a shutdown, 财经早茶 reported.",
+        "zh": "财经早茶：特朗普周六签署临时支出法案，为大部分联邦机构提供资金至3月19日，避免政府停摆。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Le Pen's National Rally said it will not push to bring down the government, so the French budget stalemate may ease, 财经早茶 reported.",
+        "zh": "财经早茶：勒庞所在的国民联盟表示不会推动倒阁，法国预算僵局有望化解。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Former Israeli prime minister Netanyahu is planning a comeback and has vowed to overturn the new government led by Eisenkot, 财经早茶 reported.",
+        "zh": "财经早茶：以色列前总理内塔尼亚胡筹划东山再起，誓言推翻艾森科特领导的新政府。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Russia and Ukraine both support Trump's proposal for a ceasefire over the holidays and agreed to the largest prisoner exchange since the war began. Moscow is not hopeful about peace talks, 财经早茶 reported.",
+        "zh": "财经早茶：俄罗斯和乌克兰都支持特朗普提出的节日停火，并同意进行战争爆发以来最大规模的战俘交换。莫斯科目前对和谈不抱希望。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Prime Minister Takaichi pledged a large increase in Japan's defense spending, 66.3 trillion yen, or 411 billion dollars, over the next five years, 财经早茶 reported.",
+        "zh": "财经早茶：日本首相高市早苗承诺大幅增加防卫开支，未来五年投入66.3万亿日元，即4110亿美元。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Iran's Revolutionary Guard says five tankers have hit mines and caught fire in the Strait of Hormuz since the evening of 12 December. US Central Command says no ship has hit a mine in the international channel and that the channel is clear, Wallstreetcn reported. Those claims refer to the days after Friday's crude settle.",
+        "zh": "华尔街见闻：伊朗革命卫队称，12日晚以来有五艘油轮在霍尔木兹海峡触雷并起火。美国中央司令部称，国际航道上没有船只触雷，航道目前安全。这些说法指的是周五原油结算之后的日子。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月14日霍尔木兹",
+          "href": "https://wallstreetcn.com/articles/3787996"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Wallstreetcn reported that Fed governor Cook said the tightening so far is still short and that two or three further increases are needed, and that Governor Waller said he agreed to last week's quarter-point increase because the dots were hawkish.",
+        "zh": "华尔街见闻：美联储理事库克称，目前的紧缩仍然不够，还需要再加息两到三次。理事沃勒称，他同意上周仅加息25个基点，是因为点阵图偏鹰。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月14日早餐",
+          "href": "https://wallstreetcn.com/articles/3787950"
+        }
+      ]
+    }
+  ],
+  "globalImplies": [
+    {
+      "text": {
+        "en": "If the calmer reading of the Iran conflict holds, crude can stay near Friday's lower settle.",
+        "zh": "若对伊朗冲突更缓和的判断站住，原油可能维持在周五更低的结算附近。"
+      }
+    },
+    {
+      "text": {
+        "en": "If the Bank of Japan raises rates this week, the yen can rise against the dollar and Japanese government bond yields can move up.",
+        "zh": "若日本银行本周上调利率，日元对美元可能上升，日本国债收益率可能上行。"
+      }
+    }
+  ],
+  "globalTensions": {
+    "en": "Friday's crude settle came with hopes of a calmer Iran conflict. Over the weekend Iran and US Central Command gave opposite accounts of tankers in the Strait of Hormuz. The Miami summit opens with the US holding the line on chip controls.",
+    "zh": "周五的原油结算伴随着伊朗冲突缓和的希望。周末伊朗和美国中央司令部对霍尔木兹海峡的油轮给出了相反的说法。迈阿密峰会开场时，美国仍守着芯片管制。"
+  },
+  "chinaStance": {
+    "en": "The People's Bank kept a moderately loose stance and again named reserve-requirement and rate cuts, while also naming Central Huijin and two market tools to steady stocks, bonds, and the yuan. The finance ministry said local special-purpose bonds can be used to clear overdue payments to firms.",
+    "zh": "央行维持适度宽松，并再次点名降准降息，同时点名中央汇金和两项市场工具，用来稳住股市、债市和人民币。财政部称，地方专项债可以用来清理拖欠企业的账款。"
+  },
+  "chinaChanged": [
+    {
+      "text": {
+        "en": "The state-asset regulator urged state firms to help build a new model for real estate. The finance ministry said local special-purpose bonds can be used to clear overdue payments to firms, and that fiscal policy will be more proactive, 财经早茶 reported.",
+        "zh": "财经早茶：国资委敦促国资央企助力构建房地产发展新模式。财政部明确地方专项债可用于清理拖欠企业账款，财政政策将更加积极有效。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Premier Li Qiang chaired a State Council meeting on Friday and said policies should take effect early so that next year's economy stays steady, 财经早茶 reported.",
+        "zh": "财经早茶：李强总理上周五主持国务院常务会议，强调各项政策要靠前发力，保持明年经济平稳运行。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The People's Bank set out next year's work, named reserve-requirement and rate cuts, and said it will support Central Huijin as a quasi-stabilization fund, Yicai reported.",
+        "zh": "第一财经：央行部署明年工作，提出综合运用降准降息，并支持中央汇金发挥类平准基金功能。"
+      },
+      "sources": [
+        {
+          "label": "第一财经 12月11日货币",
+          "href": "https://www.yicai.com/news/103479109.html"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "COFCO has ordered at least two cargoes of US sorghum ahead of the leaders' meeting, read as a goodwill signal from Beijing, 财经早茶 reported.",
+        "zh": "财经早茶：中美元首会晤前夕，中粮据悉订购了至少两船美国高粱，此举被看作北京释放的善意信号。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The commerce ministry recently summoned General Motors and other US automakers and told them not to harm the stability of China-US trade, 财经早茶 reported.",
+        "zh": "财经早茶：商务部近日约谈了通用汽车等美国车企，提醒有关企业不要做有损中美经贸关系稳定的事。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The Times reported that the British government is considering a large increase in tariffs on Chinese cars, which would hit SAIC, BYD, Chery, and Geely in Britain, 财经早茶 reported.",
+        "zh": "财经早茶：据英国《泰晤士报》报道，英国政府考虑大幅提高中国汽车进口关税，上汽、比亚迪、奇瑞和吉利在英国的业务面临冲击。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "CIC has told Blackstone, BlackRock, and other large US asset managers that it will pause new US private-market investments through them and is looking at putting more money in Europe and Asia, 财经早茶 reported.",
+        "zh": "财经早茶：中投公司据悉告知黑石、贝莱德等美国大型资产管理机构，将暂停通过这些机构进行新增涉美私募投资，同时探讨把更多资金转向欧洲和亚洲。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Wallstreetcn reported that Huawei's Xu Zhijun said 2026 Ascend shipments topped 1 million and that supply will remain the main shortfall. 财经早茶 reported that he also said this year's business scale may exceed 1 trillion yuan, a record.",
+        "zh": "华尔街见闻：徐直军称2026年昇腾发货量突破100万，供应仍是主要短板。财经早茶：他还称今年业务规模有望超过1万亿元，创历史新高。"
+      },
+      "sources": [
+        {
+          "label": "华尔街见闻 12月14日昇腾",
+          "href": "https://wallstreetcn.com/articles/3787985"
+        },
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Treasury Secretary Bessent said the US blockade of Iran has in effect cut Tehran's oil exports to China, 财经早茶 reported.",
+        "zh": "财经早茶：美国财长贝森特称，美国对伊朗的封锁实际上已切断德黑兰对中国的石油出口。"
+      },
+      "sources": [
+        {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      ]
+    }
+  ],
+  "chinaImplies": [
+    {
+      "text": {
+        "en": "If Central Huijin and the two market tools are used as described, A-shares have a named backstop when a drop is sharp.",
+        "zh": "若中央汇金和两项市场工具按所说的方式使用，A股在跌势很急的时候就有一个点了名的托底。"
+      }
+    },
+    {
+      "text": {
+        "en": "If reserve-requirement and rate cuts are carried out, Chinese government bond yields can stay low.",
+        "zh": "若降准降息落地，中国国债收益率可能保持在低位。"
+      }
+    }
+  ],
+  "chinaDivergences": {
+    "en": "China again named reserve-requirement and rate cuts and a steadier stock market, while a Chicago Fed president said the US inflation fight may need to be more aggressive. Record panda-bond issuance adds yuan bond supply beside that easier domestic pledge.",
+    "zh": "中国再次点名降准降息和更稳的股市，芝加哥联储行长则说美国的抗通胀可能需要更激进。熊猫债发行创纪录，在国内更松的承诺旁边多出一块人民币债券供给。"
+  },
+  "signals": [],
+  "eventCalendar": {
+    "windowStart": "2026-12-14",
+    "windowEnd": "2026-12-25",
+    "watchItems": [],
+    "note": {
+      "en": "Dates run from this briefing, 14 December, through Friday 25 December. Rows marked China are mainland China only. December is on US eastern standard time, so 14:00 ET is 03:00 Beijing the next day, and 08:30 ET is 21:30 Beijing the same day. Times below that come from the morning brief are already in Beijing time.",
+      "zh": "日期从本期简报的12月14日到周五12月25日。标为中国的，只包括中国内地。12月美国使用东部标准时间，美东14:00对应北京时间次日03:00，美东08:30对应北京时间当日21:30。下面来自早茶的时间已经是北京时间。"
+    },
+    "events": [
+      {
+        "id": "japan-ip-2026-12-14",
+        "date": "2026-12-14",
+        "timeBeijing": "12:30",
+        "region": "Japan",
+        "category": "data",
+        "event": {
+          "en": "Japan publishes the final reading of October industrial production",
+          "zh": "日本公布10月工业生产终值"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "g20-miami-2026-12-14",
+        "date": "2026-12-14",
+        "timing": "all-day",
+        "region": "Global",
+        "category": "geopolitics",
+        "themeId": "us-china-truce",
+        "event": {
+          "en": "G20 leaders meet in Miami, and the meetings run through 16 December",
+          "zh": "二十国集团领导人在迈阿密开会，会议开到12月16日"
+        },
+        "source": {
+          "label": "华尔街见闻 12月14日早餐",
+          "href": "https://wallstreetcn.com/articles/3787950"
+        }
+      },
+      {
+        "id": "canada-cpi-2026-12-14",
+        "date": "2026-12-14",
+        "timeBeijing": "21:30",
+        "region": "Other",
+        "category": "data",
+        "event": {
+          "en": "Canada publishes the November consumer price index",
+          "zh": "加拿大公布11月消费者价格指数"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "musalem-2026-12-14",
+        "date": "2026-12-14",
+        "timeBeijing": "21:30",
+        "region": "US",
+        "category": "central-bank",
+        "themeId": "fed-hike",
+        "event": {
+          "en": "St. Louis Fed president Musalem speaks",
+          "zh": "圣路易斯联储行长穆萨莱姆讲话"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "china-credit-2026-12-15",
+        "date": "2026-12-15",
+        "timing": "tbd",
+        "region": "China",
+        "category": "data",
+        "themeId": "china-liquidity",
+        "event": {
+          "en": "China publishes November credit data, and the release window is 14–15 December",
+          "zh": "中国公布11月信贷数据，发布时间窗口是12月14日至15日"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "china-activity-2026-12-15",
+        "date": "2026-12-15",
+        "timing": "tbd",
+        "region": "China",
+        "category": "data",
+        "event": {
+          "en": "China publishes November industrial production and retail sales, and the time is not set",
+          "zh": "中国公布11月工业增加值和零售销售，时间未定"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "trump-dinner-2026-12-15",
+        "date": "2026-12-15",
+        "timing": "tbd",
+        "region": "Global",
+        "category": "geopolitics",
+        "themeId": "us-china-truce",
+        "event": {
+          "en": "Trump hosts President Xi at dinner, and the time is not set",
+          "zh": "特朗普设宴招待习近平，时间未定"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "us-ppi-2026-12-15",
+        "date": "2026-12-15",
+        "timing": "tbd",
+        "region": "US",
+        "category": "data",
+        "themeId": "fed-hike",
+        "event": {
+          "en": "The United States publishes the November producer price index, and the time is not set",
+          "zh": "美国公布11月生产者价格指数，时间未定"
+        },
+        "source": {
+          "label": "彭博财经早茶 Dec 14",
+          "href": "https://www.bloomberg.com/asia"
+        }
+      },
+      {
+        "id": "boj-decision-2026-12-18",
+        "date": "2026-12-18",
+        "timing": "tbd",
+        "region": "Japan",
+        "category": "central-bank",
+        "themeId": "boj",
+        "event": {
+          "en": "The Bank of Japan publishes its policy statement, and the time is not set",
+          "zh": "日本银行发布政策声明，时间未定"
+        },
+        "source": {
+          "label": "日本银行 12月日程",
+          "href": "https://www.boj.or.jp/en/about/calendar/index.htm"
+        }
+      },
+      {
+        "id": "boj-core-cpi-2026-12-22",
+        "date": "2026-12-22",
+        "timeBeijing": "13:00",
+        "region": "Japan",
+        "category": "data",
+        "themeId": "boj",
+        "event": {
+          "en": "The Bank of Japan publishes its indicators for core CPI at 14:00 Tokyo time",
+          "zh": "日本银行在东京时间14:00公布核心CPI相关指标"
+        },
+        "source": {
+          "label": "日本银行 12月日程",
+          "href": "https://www.boj.or.jp/en/about/calendar/index.htm"
+        }
+      }
+    ]
+  },
+  "marketDashboard": {
+    "asOf": "2026-12-14T01:18:01.317Z",
+    "note": {
+      "en": "Equities, FX, gold futures, and Brent futures use the latest Yahoo daily bar; a session still open at the snapshot is intraday, not a close (Brent row is Yahoo BZ=F — not the same print as the CNBC settle); US Treasuries use the official daily yield curve (bp vs prior print); BTC is CoinGecko 24h change; funding compares adjacent OKX prints. Snapshot captured at generate time — not live on the page.",
+      "zh": "股票、外汇、黄金期货和布伦特期货采用 Yahoo 最近日线柱；快照时尚未收盘的时段是盘中，不是收盘（布伦特一行是 Yahoo BZ=F，与 CNBC 结算价不是同一报价）；美国国债采用官方日度收益率曲线（相对前值的基点）；比特币为 CoinGecko 的 24 小时变动；资金费率比较相邻的 OKX 报价。快照取自生成时点，不是本页实时行情。"
+    },
+    "groups": [
+      {
+        "id": "global-equities",
+        "title": "Global equities",
+        "rows": [
+          {
+            "id": "spx",
+            "asset": "S&P 500",
+            "latest": "7,066.17",
+            "change": "+0.28%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "Yahoo Finance (^GSPC)",
+              "href": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          },
+          {
+            "id": "nasdaq",
+            "asset": "Nasdaq Composite",
+            "latest": "23,587.96",
+            "change": "+1.09%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "Yahoo Finance (^IXIC)",
+              "href": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          },
+          {
+            "id": "vix",
+            "asset": "VIX",
+            "latest": "23.25",
+            "change": "−11.36%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "Yahoo Finance (^VIX)",
+              "href": "https://finance.yahoo.com/quote/%5EVIX/"
+            }
+          },
+          {
+            "id": "nikkei",
+            "asset": "Nikkei 225",
+            "latest": "57,564.61",
+            "change": "−3.76%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "Yahoo Finance (^N225)",
+              "href": "https://finance.yahoo.com/quote/%5EN225/"
+            }
+          },
+          {
+            "id": "kospi",
+            "asset": "Kospi",
+            "latest": "5,064.32",
+            "change": "−5.36%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "Yahoo Finance (^KS11)",
+              "href": "https://finance.yahoo.com/quote/%5EKS11/"
+            }
+          },
+          {
+            "id": "hsi",
+            "asset": "Hang Seng",
+            "latest": "22,227.41",
+            "change": "−0.88%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "Yahoo Finance (^HSI)",
+              "href": "https://finance.yahoo.com/quote/%5EHSI/"
+            }
+          },
+          {
+            "id": "hstech",
+            "asset": "Hang Seng Tech",
+            "latest": "3,560.25",
+            "change": "+0.31%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "Yahoo Finance (HSTECH.HK)",
+              "href": "https://finance.yahoo.com/quote/HSTECH.HK/"
+            }
+          },
+          {
+            "id": "shanghai",
+            "asset": "Shanghai Composite",
+            "latest": "3,629.10",
+            "change": "−0.65%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "Yahoo Finance (000001.SS)",
+              "href": "https://finance.yahoo.com/quote/000001.SS/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "us-treasuries",
+        "title": "US Treasuries",
+        "rows": [
+          {
+            "id": "us02y",
+            "asset": "US 2Y yield",
+            "latest": "4.74%",
+            "change": "−4.0 bp",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us05y",
+            "asset": "US 5Y yield",
+            "latest": "4.73%",
+            "change": "−5.0 bp",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us10y",
+            "asset": "US 10Y yield",
+            "latest": "4.88%",
+            "change": "−5.0 bp",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          },
+          {
+            "id": "us30y",
+            "asset": "US 30Y yield",
+            "latest": "5.26%",
+            "change": "−4.0 bp",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-11",
+            "source": {
+              "label": "U.S. Treasury",
+              "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fx-commodities-crypto",
+        "title": "FX / Commodities / Crypto",
+        "rows": [
+          {
+            "id": "usdjpy",
+            "asset": "USD/JPY",
+            "latest": "161.4150",
+            "change": "−0.09%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-14",
+            "source": {
+              "label": "Yahoo Finance (JPY=X)",
+              "href": "https://finance.yahoo.com/quote/JPY%3DX/"
+            }
+          },
+          {
+            "id": "usdcny",
+            "asset": "USD/CNY",
+            "latest": "6.6803",
+            "change": "+0.03%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-14",
+            "source": {
+              "label": "Yahoo Finance (CNY=X)",
+              "href": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          },
+          {
+            "id": "gold",
+            "asset": "Gold (futures)",
+            "latest": "$3,759.70",
+            "change": "+0.43%",
+            "changeDirection": "up",
+            "asOfDate": "2026-12-14",
+            "source": {
+              "label": "Yahoo Finance (GC=F)",
+              "href": "https://finance.yahoo.com/quote/GC%3DF/"
+            },
+            "contract": "2027-02"
+          },
+          {
+            "id": "brent",
+            "asset": "Brent futures (Yahoo)",
+            "latest": "$83.63",
+            "change": "−1.34%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-14",
+            "source": {
+              "label": "Yahoo Finance (BZ=F)",
+              "href": "https://finance.yahoo.com/quote/BZ%3DF/"
+            },
+            "printNote": {
+              "en": "Xinhua reported the 11 December February Brent settle at 84.77 dollars, down 6.0%. This row is the Yahoo BZ=F quote.",
+              "zh": "新华社报12月11日布伦特2月合约结算价为84.77美元，下跌6.0%。这一行是Yahoo的BZ=F报价。"
+            }
+          },
+          {
+            "id": "btc",
+            "asset": "BTC/USD",
+            "latest": "$47,518",
+            "change": "−0.47%",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-14",
+            "source": {
+              "label": "CoinGecko",
+              "href": "https://www.coingecko.com/en/coins/bitcoin"
+            }
+          },
+          {
+            "id": "btc-funding",
+            "asset": "BTC funding rate",
+            "latest": "-0.0047%",
+            "change": "−0.116 bp",
+            "changeDirection": "down",
+            "asOfDate": "2026-12-14",
+            "source": {
+              "label": "OKX funding API",
+              "href": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "slug": "2026-12-14"
+}

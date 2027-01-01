@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,77924,c=>{c.q("/daily-financial-insights/_next/static/media/avocado-mascot.0e75rglcc49fq.png")}]);
